@@ -105,7 +105,36 @@ Nie obiecuję, że inni się zmienią ani że odmawianie zawsze będzie łatwe. 
 
 Najpierw zauważasz, w których sytuacjach zgadzasz się na coś, czego nie chcesz, i co kieruje Twoją odpowiedzią. Potem odkrywasz inne możliwości, sprawdzasz je w codziennym życiu i uczysz się odpowiadać zgodnie z tym, czego sama chcesz.
 
-Zaczynamy od jednego własnego wyboru w prawdziwej sytuacji. Po 6 tygodniach masz takie wybory w trzech sytuacjach, które wcześniej kończyły się żalem.
+Zaczynamy od jednej sytuacji. Po 6 tygodniach w trzech powtarzających się sytuacjach w domu decydujesz, czy naprawdę czegoś chcesz, zanim powiesz „tak”.
+
+---
+
+## Czym to się różni od innych sposobów *(propozycja)*
+
+| | Co dostajesz | Co zwykle się dzieje |
+|---|---|---|
+| **Aplikacje, grafiki, podział obowiązków** | lepszą organizację | po kilku tygodniach sprawy znów wracają na Twoją głowę, bo „tak” pada tak samo szybko |
+| **Kursy asertywności, gotowe formułki odmowy** | słowa, co powiedzieć | w prawdziwej sytuacji „tak” pada, zanim zdążysz sięgnąć po formułkę |
+| **Ten Proces** | pracę na Twoich 3 prawdziwych sytuacjach: widzisz, co Cię popycha do „tak”, i sprawdzasz nową odpowiedź w domu | decyzja zapada przed „tak”, a nie dopiero po nim |
+
+---
+
+## Pytania i odpowiedzi *(propozycja)*
+
+**Czy muszę przestać pomagać bliskim?**
+Nie. Dalej możesz mówić „tak”, tylko wtedy, kiedy naprawdę chcesz.
+
+**Co, jeśli w ciągu 6 tygodni dana sytuacja się nie powtórzy?**
+Pracujemy na sytuacjach, które powtarzają się często. Jeśli któraś nie wystąpi, wybieramy inną z Twojej listy.
+
+**Ile czasu potrzebuję między spotkaniami?**
+[do wpisania, np. 10–15 minut dziennie albo kilka razy w tygodniu]
+
+**Czy moja rodzina musi w tym uczestniczyć?**
+Nie. Pracujesz nad swoją odpowiedzią, nie nad zmianą innych.
+
+**Co, jeśli po pierwszym spotkaniu uznam, że to nie dla mnie?**
+[do decyzji, patrz notatki robocze: gwarancja / zdjęcie ryzyka]
 
 ---
 

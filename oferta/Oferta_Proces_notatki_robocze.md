@@ -55,6 +55,31 @@ Nie wymyślamy liczb ani opinii.
 - Czy drabinka „po fakcie → w trakcie → przed” to dobry miernik pośredni, czy kurs widzi to inaczej?
 - Czy pomiar po 30 dniach powinien być częścią oferty, czy tylko walidacji?
 
+## 5a. Po notatkach z wideo (6.12): co z kursu dotyczy naszej oferty
+
+**Co już się zgadza:**
+- Typ oferty: **Droga** (klientka chce zmiany, ale nie wie, jak tam dojść).
+- Składniki: element problemu → nazwa → wynik. Wszystkie 5 jest tak zbudowanych.
+- Fazy mierzone tą samą miarą co obietnica (1 → 2 → 3 sytuacje).
+- Miara to efekt, a nie wysiłek. Kurs mówi też o „etapach i kamieniach milowych”, a to pasuje do drabinki „po fakcie → w trakcie → przed”.
+
+**Poprawione od razu:**
+- „W skrócie” powtarza teraz te same słowa co obietnica („decydujesz, czy naprawdę czegoś chcesz, zanim powiesz »tak«”). Kurs wymaga tych samych słów.
+- Dodana tabelka porównania i sekcja pytań i odpowiedzi (z kursu: porównanie, Q&A, dalszy krok). Obie są oznaczone jako propozycja.
+
+**Decyzje dla Ciebie:**
+1. **Gwarancja albo zdjęcie ryzyka** (jeden z 5 warunków). Możliwości:
+   - (a) bez gwarancji, z wyraźną kwalifikacją przed płatnością,
+   - (b) „jeśli po pierwszym spotkaniu uznasz, że to nie dla Ciebie, zwracam [kwota / część]”,
+   - (c) płatność w 2 ratach: druga po 2. spotkaniu.
+   Ja skłaniam się ku (b) albo (c) w pilotażu, bo nie masz jeszcze dowodów od innych klientek, a to zdejmuje ryzyko z nich. Decyzja jest Twoja.
+2. **Bonus, który zwiększa szansę na wynik** (kurs: bonus ma „uzupełniać obrazek”, a nie być „więcej”). Naturalny kandydat: **rozmowa kontrolna 30 dni po zakończeniu**. Pomaga utrwalić zmianę, mierzy efekt opóźniony i daje dane do Dowodu. Trzy korzyści w jednym.
+3. **Minimalny czas zobowiązania:** 6 tygodni, wszystkie 4 spotkania? Wpisz zasady odwołania spotkania.
+
+**Dowód według stopni z kursu:** obietnica → zrobiłam to na sobie (książka) → zrobiłam to u innych w tym samym kontekście → wiele osób. Teraz jesteś na stopniu 2. Pilotaż ma Cię doprowadzić do stopnia 3. Przy każdej opinii zapisuj: efekt + skąd zaczynała + ile włożyła + jej kontekst (np. mama, praca, Essex).
+
+**Poziom Diltsa:** obietnica „decyduję, zanim się zgodzę” to poziom umiejętności i zachowania. „Z kogoś, kto żyje według »powinnam«, w kogoś, kto wybiera z siebie” to tożsamość (pionek → królowa). Pytanie do Izzy'ego: czy w nagłówku postawić tożsamość, a mierzyć zachowanie (moja propozycja z p. 5)?
+
 ## 6. Co zmieniłam względem Twojej wersji
 
 - Notatki robocze przeniesione tutaj, w tekście dla klientki jest jedno zdanie o pilotażu.
