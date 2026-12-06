@@ -79,6 +79,7 @@ To pierwsza edycja tego Procesu. Dlatego jest cena pilotażowa i tylko [liczba] 
 
 - **£247:** 4 spotkania indywidualne, workbook i ćwiczenia między spotkaniami. [Możliwe 2 raty: kwoty i terminy do wpisania.]
 - **6 tygodni**, spotkania [online / na żywo – do wpisania].
+- **W cenie: rozmowa kontrolna 30 dni po ostatnim spotkaniu.** Sprawdzamy razem, jak Twoje nowe wybory trzymają się w codzienności i czy pojawiło się coś nowego. Nie zostajesz sama z tym, co się zmieniło.
 - W zamian proszę Cię o szczerą informację zwrotną po zakończeniu.
 
 Zanim zapłacisz, sprawdzimy razem, czy ten Proces jest dla Ciebie.

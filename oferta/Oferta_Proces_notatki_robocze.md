@@ -73,7 +73,14 @@ Nie wymyślamy liczb ani opinii.
    - (b) „jeśli po pierwszym spotkaniu uznasz, że to nie dla Ciebie, zwracam [kwota / część]”,
    - (c) płatność w 2 ratach: druga po 2. spotkaniu.
    Ja skłaniam się ku (b) albo (c) w pilotażu, bo nie masz jeszcze dowodów od innych klientek, a to zdejmuje ryzyko z nich. Decyzja jest Twoja.
-2. **Bonus, który zwiększa szansę na wynik** (kurs: bonus ma „uzupełniać obrazek”, a nie być „więcej”). Naturalny kandydat: **rozmowa kontrolna 30 dni po zakończeniu**. Pomaga utrwalić zmianę, mierzy efekt opóźniony i daje dane do Dowodu. Trzy korzyści w jednym.
+2. ✅ **DECYZJA 6.12: rozmowa kontrolna 30 dni po zakończeniu, w cenie** (wpisana do tekstu oferty). Po co jest:
+   - utrwala zmianę i mierzy efekt, który przychodzi później (drugi pomiar: w ilu z 3 sytuacji nadal wybiera po swojemu),
+   - daje dane do Dowodu,
+   - jest naturalnym miejscem na **kolejny krok (back end)**: jeśli odkryła się następna warstwa, „jak przy obieraniu cebuli”, albo klientka chce przyjrzeć się jakiejś sytuacji po zmianach, możesz zaproponować kolejną sesję. To dokładnie zasada z kursu: kolejna oferta wchodzi, kiedy pierwsza dowiozła swoje, a rozwiązanie jednego problemu odsłania następny.
+   - Ton: zaproszenie, nie sprzedaż. Najpierw jej wynik, propozycja sesji tylko, jeśli sama widzi coś nowego.
+   - Do ustalenia: czy 30 dni, czy dłużej (np. 6 tygodni); forma (rozmowa 30 min / krótki formularz + rozmowa); cena i forma sesji „po Procesie”.
+
+   *Pierwotna notatka:* **Bonus, który zwiększa szansę na wynik** (kurs: bonus ma „uzupełniać obrazek”, a nie być „więcej”). Naturalny kandydat: **rozmowa kontrolna 30 dni po zakończeniu**. Pomaga utrwalić zmianę, mierzy efekt opóźniony i daje dane do Dowodu. Trzy korzyści w jednym.
 3. **Minimalny czas zobowiązania:** 6 tygodni, wszystkie 4 spotkania? Wpisz zasady odwołania spotkania.
 
 **Dowód według stopni z kursu:** obietnica → zrobiłam to na sobie (książka) → zrobiłam to u innych w tym samym kontekście → wiele osób. Teraz jesteś na stopniu 2. Pilotaż ma Cię doprowadzić do stopnia 3. Przy każdej opinii zapisuj: efekt + skąd zaczynała + ile włożyła + jej kontekst (np. mama, praca, Essex).
