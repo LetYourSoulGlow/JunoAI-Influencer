@@ -1,0 +1,67 @@
+# Oferta Procesu: notatki robocze (tylko dla Joanny)
+
+*6.12. Wszystko, co wyjęłam z tekstu dla klientki, plus decyzje do podjęcia i pytanie do Izzy'ego.*
+
+---
+
+## 1. Co jest jeszcze robocze (do walidacji)
+
+- **Rama:** 6 tygodni, 4 spotkania, mały cel w 1. tygodniu, cel 1 → 2 → 3 sytuacje. Liczby i terminy sprawdzamy w pilotażu.
+- **Cel to cel pracy, nie gwarancja.** W tekście dla klientki stoi „cel”, a nie „gwarantuję”. Nie każda sytuacja zdąży wystąpić w 6 tygodni.
+- **Hipoteza przyczyny (Twoja, jako ekspertki):** utrwalona rola i przekonania o tym, co „powinnam” robić dla innych, mogą uruchamiać reakcję przed świadomym wyborem. Nie zakładamy, że klientka to już rozpoznaje. Nie każda taka trudność ma tę przyczynę. *Do tekstu dla klientki NIE wchodzi.*
+- **Gwarancja:** brak gwarancji konkretnego rezultatu. Ryzyko ograniczamy wstępną kwalifikacją przed płatnością i jasnymi zasadami zakończenia współpracy.
+- **Workbook** jest częścią metody, nie sztucznie wycenionym bonusem. O ewentualnym bonusie decydujemy po dopracowaniu Procesu.
+
+## 2. Check-In (dla Ciebie, przy kwalifikacji)
+
+1. Gotowość do aktywnej pracy indywidualnej.
+2. Trudność wynika przynajmniej częściowo z utrwalonego sposobu reagowania, na który działa Proces.
+
+Sprawdzamy na 2–3 konkretnych sytuacjach z formularza. Pytamy też, czy ma realną możliwość bezpiecznego wyboru w tych sytuacjach.
+
+## 3. Do wpisania przed startem
+
+- [ ] Nazwa Procesu (pole 4). Propozycja: „Życie z większą swobodą”, bo tak już nazywa się Twoja rezerwacja w TidyCal. Pasuje też do wyzwania „5 dni do większej swobody”.
+- [ ] Liczba miejsc w pilotażu
+- [ ] Raty: tak/nie, kwoty, terminy
+- [ ] Spotkania online czy na żywo
+- [ ] W ile dni odpowiadasz na formularz
+- [ ] Zasady odwołania spotkania i rezygnacji
+- [ ] Formularz zgłoszeniowy, link, płatność. Dwa checkboxy zgody: polityka prywatności (obowiązkowy) i newsletter (dobrowolny).
+- [ ] Zgoda 2 klientek z TOP 10% na pokazanie ich efektów (opcjonalnie)
+
+## 4. Co zbieramy w pilotażu (do pola 12 „Dowód”)
+
+Przy każdej klientce:
+- sytuacja wyjściowa (konkretny przykład jej słowami),
+- nakład (spotkania i ćwiczenia),
+- zmiana: liczba sytuacji z własnym wyborem i przykłady reakcji,
+- dobrowolna zgoda na opinię.
+
+Nie wymyślamy liczb ani opinii.
+
+## 5. Pytanie do Izzy'ego na mentoring: jak mierzyć wynik, gdy zmiana jest na poziomie tożsamości i przychodzi z opóźnieniem?
+
+**Moja propozycja do sprawdzenia z nim:**
+
+1. **Obiecujesz na poziomie tożsamości, mierzysz na poziomie zachowania.** Tożsamość to „z kogoś, kto zgadza się automatycznie, w kogoś, kto najpierw sprawdza siebie”. Nie da się jej zmierzyć bezpośrednio, ale widać ją w zachowaniu: w liczbie sytuacji, w których zdecydowała, zanim powiedziała „tak”. To miara, którą klientka sprawdzi sama.
+
+2. **Drabinka w obrębie jednej sytuacji: po fakcie → w trakcie → przed.** Ta sama jednostka (sytuacja), a widać postęp, zanim przyjdzie pełna zmiana. Rozwiązuje też problem opóźnionego efektu: w 2. tygodniu może jeszcze nie zmienić odpowiedzi, ale już zauważa automat w trakcie, a to też jest postęp. *Jedno zdanie o tym wpisałam do tekstu dla klientki, w „Co się zmieni”. Usuń, jeśli nie pasuje.*
+
+3. **Drugi pomiar po 30 dniach od końca.** Krótka rozmowa albo formularz: „w ilu z tych trzech sytuacji nadal wybierasz po swojemu? Czy pojawiły się nowe?”. Mierzy efekt, który przychodzi później, daje dane do pola „Dowód” i jest dla klientki wartością, bo nie zostaje sama po 4. spotkaniu. Decyzja Twoja: czy to włączyć do ceny pilotażu.
+
+**Pytania do Izzy'ego:**
+- Czy w ofercie na poziomie tożsamości wystarczy miernik zachowania (liczba sytuacji)?
+- Czy drabinka „po fakcie → w trakcie → przed” to dobry miernik pośredni, czy kurs widzi to inaczej?
+- Czy pomiar po 30 dniach powinien być częścią oferty, czy tylko walidacji?
+
+## 6. Co zmieniłam względem Twojej wersji
+
+- Notatki robocze przeniesione tutaj, w tekście dla klientki jest jedno zdanie o pilotażu.
+- Pierwsze zdanie: efekt zamiast czynności („nauczysz się decydować…” zamiast „będziesz pracować nad tym, by…”).
+- „Dla kogo” językiem klientki, bez „Check-In” i „utrwalonego sposobu reagowania”.
+- Faza 3 nazywa się „Trzy sytuacje i plan na dalej”, a nie „Kompas Wyboru”. Przy każdej fazie są nazwy składników.
+- „Dlaczego teraz” = pilotaż: cena pilotażowa i ograniczona liczba miejsc w zamian za informację zwrotną.
+- „Rodzinne sytuacje” zmienione na „sytuacje w domu”: tak mówi klientka.
+- Uwaga o przemocy, kryzysie i leczeniu przeniesiona na sam dół, małym drukiem, spokojnym tonem.
+- Dodane: „Nie obiecuję, że inni się zmienią… Obiecuję pracę na Twoich prawdziwych sytuacjach.”
