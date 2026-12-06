@@ -97,3 +97,10 @@ Nie wymyślamy liczb ani opinii.
 - „Rodzinne sytuacje” zmienione na „sytuacje w domu”: tak mówi klientka.
 - Uwaga o przemocy, kryzysie i leczeniu przeniesiona na sam dół, małym drukiem, spokojnym tonem.
 - Dodane: „Nie obiecuję, że inni się zmienią… Obiecuję pracę na Twoich prawdziwych sytuacjach.”
+
+## 7. Decyzja 6.12 wieczorem: zostajemy przy wersji 1
+
+- Wersja 2 (problem „plany schodzą na dalszy plan”, miara „jedno zamierzenie”) odłożona. Z niej zostaje **nazwa „5 Kroków do Swobody”**.
+- Zasada: **problem i miara są w zachowaniu**, jej słowami, zrozumiałe dla zwykłej kobiety. **Tożsamość (pionek → królowa) to kierunek**, który wychodzi później, a nie coś, co obiecujemy zmierzyć.
+- Doświadczenie Joanny: u niej zmiana przychodziła czasem od razu, czasem po 2–3 miesiącach. „Tego, co się zobaczy, nie da się odzobaczyć.” → w Q&A dodane „Kiedy zobaczę efekt?”, a rozmowa po 30 dniach łapie efekt opóźniony.
+- Na mentoring zostaje jedno pytanie: czy obietnica „z kobiety, która zgadza się i potem żałuje, w kobietę, która sama decyduje, co bierze na siebie” to jeszcze tożsamość, czy już aspiracja?

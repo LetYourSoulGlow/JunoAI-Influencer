@@ -1,6 +1,6 @@
-# [Nazwa Procesu – do wpisania, np. „Życie z większą swobodą”]
+# 5 Kroków do Swobody
 
-*Wersja 1, propozycja z 6.12. Tekst dla klientki, bez notatek roboczych (są w osobnym pliku).*
+*Wersja 1.1, propozycja z 6.12 (nazwa z Twojej wersji 2). Tekst dla klientki, bez notatek roboczych (są w osobnym pliku).*
 
 ---
 
@@ -133,6 +133,9 @@ Pracujemy na sytuacjach, które powtarzają się często. Jeśli któraś nie wy
 
 **Czy moja rodzina musi w tym uczestniczyć?**
 Nie. Pracujesz nad swoją odpowiedzią, nie nad zmianą innych.
+
+**Kiedy zobaczę efekt?**
+Pierwszy własny wybór, w jednej sytuacji, robisz już w pierwszym tygodniu. Głębsza zmiana przychodzi u każdej w swoim tempie: u jednych od razu, u innych po kilku tygodniach albo miesiącach. To, co raz zobaczysz, zostaje z Tobą. Dlatego 30 dni po ostatnim spotkaniu mamy jeszcze rozmowę kontrolną.
 
 **Co, jeśli po pierwszym spotkaniu uznam, że to nie dla mnie?**
 [do decyzji, patrz notatki robocze: gwarancja / zdjęcie ryzyka]
