@@ -1,0 +1,252 @@
+// LYSG – Okładki postów, wersja 2 (7.12): całe zdjęcie w papierowej ramce + naklejka z główną myślą
+// WPCode: typ „PHP Snippet”, uruchamianie „Run Everywhere”, Aktywny.
+// Make wysyła: zdjęcie (plik), linia1, linia2, motyw -> strona zwraca gotową okładkę JPG 1080x1350.
+// Test: https://letyoursoulglow.net/?rest_route=/lysg/v1/okladka-test&k=03b3800b2770
+
+if (!defined('LYSG_OK_KEY')) define('LYSG_OK_KEY', '03b3800b2770');
+
+add_action('rest_api_init', function () {
+    register_rest_route('lysg/v1', '/okladka', array(
+        'methods' => 'POST', 'permission_callback' => '__return_true', 'callback' => 'lysg_ok_endpoint'));
+    register_rest_route('lysg/v1', '/okladka-test', array(
+        'methods' => 'GET', 'permission_callback' => '__return_true', 'callback' => 'lysg_ok_test'));
+});
+
+// Czcionki: pobierane raz z Google Fonts (statyczne TTF) i zapisywane w uploads/lysg-fonts
+function lysg_ok_fonts() {
+    $up = wp_upload_dir();
+    $dir = trailingslashit($up['basedir']) . 'lysg-fonts';
+    if (!file_exists($dir)) wp_mkdir_p($dir);
+    $need = array(
+        'bold'   => array('Cormorant+Garamond', '700', 'cg-700-pl.ttf'),
+        'italic' => array('Cormorant+Garamond', '500i', 'cg-500i-pl.ttf'),
+        'sans'   => array('DM+Sans', '500', 'dm-500-pl.ttf'),
+    );
+    $out = array();
+    foreach ($need as $k => $f) {
+        $path = $dir . '/' . $f[2];
+        if (!file_exists($path) || filesize($path) < 10000) {
+            $css = wp_remote_get('https://fonts.googleapis.com/css?family=' . $f[0] . ':' . $f[1] . '&subset=latin,latin-ext',
+                array('timeout' => 20, 'user-agent' => 'Wget/1.0'));
+            if (is_wp_error($css)) return new WP_Error('font', 'Nie udało się pobrać CSS czcionki');
+            if (!preg_match('/url\((https:[^)]+\.ttf)\)/', wp_remote_retrieve_body($css), $m)) return new WP_Error('font', 'Brak TTF w CSS: ' . $f[0]);
+            $ttf = wp_remote_get($m[1], array('timeout' => 30));
+            if (is_wp_error($ttf)) return new WP_Error('font', 'Nie udało się pobrać TTF');
+            file_put_contents($path, wp_remote_retrieve_body($ttf));
+        }
+        $out[$k] = $path;
+    }
+    return $out;
+}
+
+function lysg_ok_hex($im, $hex) {
+    $hex = ltrim($hex, '#');
+    return imagecolorallocate($im, hexdec(substr($hex, 0, 2)), hexdec(substr($hex, 2, 2)), hexdec(substr($hex, 4, 2)));
+}
+
+// zawijanie tekstu do szerokości
+function lysg_ok_wrap($text, $font, $size, $maxw) {
+    $words = preg_split('/\s+/u', trim($text));
+    $lines = array(); $cur = '';
+    foreach ($words as $w) {
+        $try = $cur === '' ? $w : $cur . ' ' . $w;
+        $bb = imagettfbbox($size, 0, $font, $try);
+        if (($bb[2] - $bb[0]) > $maxw && $cur !== '') { $lines[] = $cur; $cur = $w; } else { $cur = $try; }
+    }
+    if ($cur !== '') $lines[] = $cur;
+    return $lines;
+}
+
+function lysg_ok_center($im, $text, $font, $size, $y, $color, $W) {
+    $bb = imagettfbbox($size, 0, $font, $text);
+    $x = (int) (($W - ($bb[2] - $bb[0])) / 2 - $bb[0]);
+    imagettftext($im, $size, 0, $x, $y, $color, $font, $text);
+}
+
+// zawijanie wyrównane: tyle linii co zwykle, ale podobnej długości
+function lysg_ok_bwrap($text, $font, $size, $maxw) {
+    $lines = lysg_ok_wrap($text, $font, $size, $maxw);
+    $n = count($lines);
+    if ($n <= 1) return $lines;
+    $bb = imagettfbbox($size, 0, $font, $text);
+    $lo = ($bb[2] - $bb[0]) / $n; $hi = $maxw; $best = $lines;
+    while ($hi - $lo > 4) {
+        $mid = ($lo + $hi) / 2;
+        $t = lysg_ok_wrap($text, $font, $size, $mid);
+        if (count($t) <= $n) { $best = $t; $hi = $mid; } else { $lo = $mid; }
+    }
+    return $best;
+}
+
+// wielokąt z poszarpanymi brzegami dookoła prostokąta
+function lysg_ok_torn($x0, $y0, $x1, $y1, $amp, $step) {
+    $p = array();
+    for ($x = $x0; $x < $x1; $x += $step) { $p[] = $x; $p[] = $y0 + mt_rand(0, $amp); }
+    for ($y = $y0; $y < $y1; $y += $step) { $p[] = $x1 - mt_rand(0, $amp); $p[] = $y; }
+    for ($x = $x1; $x > $x0; $x -= $step) { $p[] = $x; $p[] = $y1 - mt_rand(0, $amp); }
+    for ($y = $y1; $y > $y0; $y -= $step) { $p[] = $x0 + mt_rand(0, $amp); $p[] = $y; }
+    return $p;
+}
+
+function lysg_ok_text_w($text, $font, $size) {
+    $bb = imagettfbbox($size, 0, $font, $text);
+    return $bb[2] - $bb[0];
+}
+
+// zaokrąglony prostokąt
+function lysg_ok_rrect($im, $x0, $y0, $x1, $y1, $r, $col) {
+    imagefilledrectangle($im, $x0 + $r, $y0, $x1 - $r, $y1, $col);
+    imagefilledrectangle($im, $x0, $y0 + $r, $x1, $y1 - $r, $col);
+    imagefilledellipse($im, $x0 + $r, $y0 + $r, 2 * $r, 2 * $r, $col);
+    imagefilledellipse($im, $x1 - $r, $y0 + $r, 2 * $r, 2 * $r, $col);
+    imagefilledellipse($im, $x0 + $r, $y1 - $r, 2 * $r, 2 * $r, $col);
+    imagefilledellipse($im, $x1 - $r, $y1 - $r, 2 * $r, 2 * $r, $col);
+}
+
+// miękki cień: wielokąty -> maska 1/4 rozmiaru -> rozmycie -> przyciemnienie tła
+function lysg_ok_shadow($im, $polys, $strength) {
+    $W = imagesx($im); $H = imagesy($im); $f = 4;
+    $mw = (int)($W / $f); $mh = (int)($H / $f);
+    $mask = imagecreatetruecolor($mw, $mh);
+    $wh = imagecolorallocate($mask, 255, 255, 255);
+    foreach ($polys as $p) { $q = array(); foreach ($p as $v) $q[] = (int)($v / $f); imagefilledpolygon($mask, $q, $wh); }
+    for ($i = 0; $i < 6; $i++) imagefilter($mask, IMG_FILTER_GAUSSIAN_BLUR);
+    $big = imagecreatetruecolor($W, $H);
+    imagecopyresampled($big, $mask, 0, 0, 0, 0, $W, $H, $mw, $mh);
+    imagedestroy($mask);
+    $minx = $W; $miny = $H; $maxx = 0; $maxy = 0;
+    foreach ($polys as $p) for ($k = 0; $k < count($p); $k += 2) { $minx = min($minx, $p[$k]); $maxx = max($maxx, $p[$k]); $miny = min($miny, $p[$k + 1]); $maxy = max($maxy, $p[$k + 1]); }
+    $minx = max(0, $minx - 40); $miny = max(0, $miny - 40); $maxx = min($W - 1, $maxx + 40); $maxy = min($H - 1, $maxy + 40);
+    for ($y = $miny; $y <= $maxy; $y++) for ($x = $minx; $x <= $maxx; $x++) {
+        $mv = (imagecolorat($big, $x, $y) & 0xFF) / 255;
+        if ($mv < 0.01) continue;
+        $rgb = imagecolorat($im, $x, $y); $k = 1 - $strength * $mv;
+        imagesetpixel($im, $x, $y, ((int)((($rgb >> 16) & 0xFF) * $k) << 16) | ((int)((($rgb >> 8) & 0xFF) * $k) << 8) | (int)(($rgb & 0xFF) * $k));
+    }
+    imagedestroy($big);
+}
+
+// wersja 2 (7.12): całe zdjęcie 4:5 w poszarpanej papierowej ramce, główna myśl jako naklejka
+function lysg_ok_render($imgdata, $l1, $l2, $theme, $fonts) {
+    $T = array(
+        'wisnia' => array('bg' => '#8c1d3f', 'bg2' => '#5e1129', 'paper' => '#fbf6f1', 'st' => '#f1dcae', 'stink' => '#5e1129', 'ink' => '#fbf6f1', 'line' => '#d9b97c'),
+        'krem'   => array('bg' => '#fbf6f1', 'bg2' => '#efdfcc', 'paper' => '#ffffff', 'st' => '#8c1d3f', 'stink' => '#fbf6f1', 'ink' => '#2b1b20', 'line' => '#b8913f'),
+        'granat' => array('bg' => '#1f2d4a', 'bg2' => '#121b2e', 'paper' => '#fbf6f1', 'st' => '#f1dcae', 'stink' => '#1f2d4a', 'ink' => '#f3ede6', 'line' => '#d9b97c'),
+    );
+    $c = isset($T[$theme]) ? $T[$theme] : $T['wisnia'];
+    $W = 1080; $H = 1350;
+    $im = imagecreatetruecolor($W, $H);
+    imagealphablending($im, true);
+    // tło: pionowy gradient
+    $a = sscanf(ltrim($c['bg'], '#'), '%02x%02x%02x'); $b = sscanf(ltrim($c['bg2'], '#'), '%02x%02x%02x');
+    for ($y = 0; $y < $H; $y++) {
+        $t = $y / $H; $t = $t * $t;
+        $col = imagecolorallocate($im, (int)($a[0] + ($b[0] - $a[0]) * $t), (int)($a[1] + ($b[1] - $a[1]) * $t), (int)($a[2] + ($b[2] - $a[2]) * $t));
+        imageline($im, 0, $y, $W, $y, $col);
+    }
+    $src = @imagecreatefromstring($imgdata);
+    if (!$src) return new WP_Error('img', 'Nieprawidłowe zdjęcie');
+    // zdjęcie w formacie 4:5 – całe, bez ucinania kadru (Make daje 1024x1280)
+    $pw = 740; $ph = 925; $px = (int)(($W - $pw) / 2); $py = 64; $m = 22;
+    $sw = imagesx($src); $sh = imagesy($src);
+    $scale = max($pw / $sw, $ph / $sh);
+    $cw = (int)($pw / $scale); $ch = (int)($ph / $scale);
+    // miękki cień pod odbitką (rozmyta maska, przyciemnia tło)
+    mt_srand(3);
+    lysg_ok_shadow($im, array(lysg_ok_torn($px - $m + 8, $py - $m + 14, $px + $pw + $m + 8, $py + $ph + $m + 14, 10, 16)), 0.42);
+    // papier z poszarpanym brzegiem
+    mt_srand(7);
+    $paper = lysg_ok_hex($im, $c['paper']);
+    imagefilledpolygon($im, lysg_ok_torn($px - $m, $py - $m, $px + $pw + $m, $py + $ph + $m, 12, 14), $paper);
+    imagecopyresampled($im, $src, $px, $py, (int)(($sw - $cw) / 2), (int)(($sh - $ch) / 2), $pw, $ph, $cw, $ch);
+    // poszarpanie górnej i dolnej krawędzi zdjęcia
+    mt_srand(11);
+    for ($x = $px; $x <= $px + $pw; $x += 9) imagefilledpolygon($im, array($x, $py, $x + 9, $py, $x + 9, $py + mt_rand(0, 7)), $paper);
+    for ($x = $px; $x <= $px + $pw; $x += 9) imagefilledpolygon($im, array($x, $py + $ph, $x + 9, $py + $ph, $x + 9, $py + $ph - mt_rand(0, 7)), $paper);
+
+    // naklejka z główną myślą
+    $fs = 45; $lh = 70; $padx = 46; $pady = 30;
+    $lines = lysg_ok_bwrap($l1, $fonts['bold'], $fs, 640);
+    $tw = 0; foreach ($lines as $ln) $tw = max($tw, lysg_ok_text_w($ln, $fonts['bold'], $fs));
+    $stw = (int)($tw + 2 * $padx); $sth = (int)(count($lines) * $lh + 2 * $pady);
+    $mk = function ($fill, $withText) use ($stw, $sth, $lines, $fonts, $fs, $lh, $pady, $c) {
+        $s = imagecreatetruecolor($stw + 40, $sth + 40);
+        imagesavealpha($s, true); imagealphablending($s, false);
+        imagefill($s, 0, 0, imagecolorallocatealpha($s, 0, 0, 0, 127));
+        imagealphablending($s, true);
+        lysg_ok_rrect($s, 20, 20, 20 + $stw, 20 + $sth, 26, $fill($s));
+        if ($withText) {
+            $ink = lysg_ok_hex($s, $c['stink']);
+            foreach ($lines as $i => $ln) {
+                $w = lysg_ok_text_w($ln, $fonts['bold'], $fs);
+                imagettftext($s, $fs, 0, (int)(20 + ($stw - $w) / 2), (int)(20 + $pady + $i * $lh + 52), $ink, $fonts['bold'], $ln);
+            }
+        }
+        $r = imagerotate($s, 2.2, imagecolorallocatealpha($s, 0, 0, 0, 127));
+        imagesavealpha($r, true); imagedestroy($s);
+        return $r;
+    };
+    $sticker = $mk(function ($s) use ($c) { return lysg_ok_hex($s, $c['st']); }, true);
+    $cx = (int)($W / 2); $cy = $py + $ph - 30;
+    $rw = imagesx($sticker); $rh = imagesy($sticker);
+    // miękki cień naklejki: obrócony prostokąt
+    $ang = deg2rad(-2.2); $hw = $stw / 2; $hh = $sth / 2; $sp = array();
+    foreach (array(array(-$hw, -$hh), array($hw, -$hh), array($hw, $hh), array(-$hw, $hh)) as $q) {
+        $sp[] = (int)($cx + 5 + $q[0] * cos($ang) - $q[1] * sin($ang)); $sp[] = (int)($cy + 9 + $q[0] * sin($ang) + $q[1] * cos($ang));
+    }
+    lysg_ok_shadow($im, array($sp), 0.38);
+    imagecopy($im, $sticker, $cx - (int)($rw / 2), $cy - (int)($rh / 2), 0, 0, $rw, $rh);
+
+    // druga linia pod naklejką
+    $ink = lysg_ok_hex($im, $c['ink']);
+    $y = $cy + (int)($rh / 2) + 18 + 38;
+    foreach (lysg_ok_bwrap($l2, $fonts['italic'], 30, 860) as $ln) { lysg_ok_center($im, $ln, $fonts['italic'], 30, $y, $ink, $W); $y += 50; }
+
+    // podpis
+    $line = lysg_ok_hex($im, $c['line']);
+    $sig = 'LET YOUR SOUL GLOW'; $sp = 7; $sz = 14;
+    $chars = preg_split('//u', $sig, -1, PREG_SPLIT_NO_EMPTY);
+    $w = 0; foreach ($chars as $ch) $w += lysg_ok_text_w($ch === ' ' ? 'n' : $ch, $fonts['sans'], $sz) + $sp;
+    $w -= $sp; $x = ($W - $w) / 2; $yy = $H - 40;
+    imageline($im, (int)($x - 60), $yy - 8, (int)($x - 18), $yy - 8, $line);
+    imageline($im, (int)($x + $w + 18), $yy - 8, (int)($x + $w + 60), $yy - 8, $line);
+    foreach ($chars as $ch) {
+        if ($ch !== ' ') imagettftext($im, $sz, 0, (int)$x, $yy, $line, $fonts['sans'], $ch);
+        $x += lysg_ok_text_w($ch === ' ' ? 'n' : $ch, $fonts['sans'], $sz) + $sp;
+    }
+    ob_start(); imagejpeg($im, null, 90); $jpg = ob_get_clean();
+    imagedestroy($im); imagedestroy($src); imagedestroy($sticker);
+    return $jpg;
+}
+
+function lysg_ok_endpoint(WP_REST_Request $r) {
+    if ($r->get_param('k') !== LYSG_OK_KEY) return new WP_REST_Response(array('err' => 'brak dostepu'), 403);
+    $files = $r->get_file_params();
+    $data = '';
+    if (!empty($files['plik']['tmp_name'])) $data = file_get_contents($files['plik']['tmp_name']);
+    elseif ($r->get_param('url')) { $g = wp_remote_get($r->get_param('url'), array('timeout' => 30)); if (!is_wp_error($g)) $data = wp_remote_retrieve_body($g); }
+    if (!$data) return new WP_REST_Response(array('err' => 'brak zdjecia'), 400);
+    $fonts = lysg_ok_fonts();
+    if (is_wp_error($fonts)) return new WP_REST_Response(array('err' => $fonts->get_error_message()), 500);
+    $l1 = sanitize_text_field((string) $r->get_param('linia1'));
+    $l2 = sanitize_text_field((string) $r->get_param('linia2'));
+    $jpg = lysg_ok_render($data, $l1, $l2, sanitize_key((string) $r->get_param('motyw')), $fonts);
+    if (is_wp_error($jpg)) return new WP_REST_Response(array('err' => $jpg->get_error_message()), 400);
+    header('Content-Type: image/jpeg');
+    header('Content-Length: ' . strlen($jpg));
+    echo $jpg;
+    exit;
+}
+
+function lysg_ok_test(WP_REST_Request $r) {
+    if ($r->get_param('k') !== LYSG_OK_KEY) return new WP_REST_Response(array('err' => 'brak dostepu'), 403);
+    $gd = function_exists('gd_info') ? gd_info() : array();
+    $fonts = lysg_ok_fonts();
+    $res = array('gd' => !empty($gd), 'freetype' => !empty($gd['FreeType Support']), 'fonts' => is_wp_error($fonts) ? $fonts->get_error_message() : 'ok');
+    if ($r->get_param('podglad') && !is_wp_error($fonts)) {
+        $g = wp_remote_get('https://letyoursoulglow.net/wp-content/uploads/2026/11/andrzejki-01.jpg', array('timeout' => 30));
+        $jpg = lysg_ok_render(wp_remote_retrieve_body($g), '„Jasne, zrobię.”', 'Powiedziała to, zanim zdążyła sprawdzić, czy ma na to siłę.', sanitize_key((string) $r->get_param('motyw')), $fonts);
+        if (!is_wp_error($jpg)) { header('Content-Type: image/jpeg'); echo $jpg; exit; }
+    }
+    return $res;
+}
