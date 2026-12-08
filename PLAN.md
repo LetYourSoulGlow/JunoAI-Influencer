@@ -33,3 +33,6 @@
 - Na stronie 5 Kroków: osobna sekcja z okładką przed formularzem + przycisk pobrania po wysłaniu.
 - Linki: ?src=fb (profil), ?src=fb-grupa (grupa), ?src=mail, ?src=prezent (link z PDF).
 - Po pierwszych odpowiedziach: zliczyć wg źródła + co kobietom brakuje.
+- Licznik wejść (WPCode) aktywny od 8.12 wieczorem – Kokpit → „Licznik wejść”.
+- 9.12: mail rano (?src=mail), post po południu (?src=fb, ?src=fb-grupa). Wieczorem sprawdzamy licznik + zgłoszenia.
+- Jeśli słabo: reklama czwartek–piątek 10–11.12 (?src=fb-reklama), propozycja ok. £10/dzień – tylko po TAK i kwocie od Joanny.
