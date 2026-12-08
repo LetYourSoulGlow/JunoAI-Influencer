@@ -1,0 +1,118 @@
+/*
+ * LYSG – Licznik wejść (cała strona)
+ * WPCode: typ „PHP Snippet”, wstawianie „Auto Insert / Run Everywhere”.
+ * Liczy wyświetlenia stron, źródło (?src=…) i skąd ktoś przyszedł (Facebook, Google…).
+ * Bez IP, bez ciasteczek, bez danych osobowych. Działa także przy cache LiteSpeed (liczy przez JS).
+ * Podgląd: Kokpit → „Licznik wejść”.
+ */
+
+if ( ! defined( 'ABSPATH' ) ) { return; }
+
+function lysg_lw_tabela() { global $wpdb; return $wpdb->prefix . 'lysg_licznik'; }
+
+/* 1. Tabela (tworzy się raz) */
+add_action( 'init', function () {
+	if ( get_option( 'lysg_lw_wersja' ) === '1' ) { return; }
+	global $wpdb;
+	require_once ABSPATH . 'wp-admin/includes/upgrade.php';
+	$t = lysg_lw_tabela();
+	$c = $wpdb->get_charset_collate();
+	dbDelta( "CREATE TABLE $t (
+		dzien date NOT NULL,
+		sciezka varchar(150) NOT NULL,
+		zrodlo varchar(40) NOT NULL DEFAULT '',
+		ref varchar(60) NOT NULL DEFAULT '',
+		ile int unsigned NOT NULL DEFAULT 0,
+		PRIMARY KEY  (dzien,sciezka,zrodlo,ref)
+	) $c;" );
+	update_option( 'lysg_lw_wersja', '1', false );
+} );
+
+/* 2. Mały skrypt na każdej stronie (nie liczy Ciebie, gdy jesteś zalogowana) */
+add_action( 'wp_footer', function () {
+	if ( is_user_logged_in() || is_admin() || is_feed() || is_preview() ) { return; }
+	$url = home_url( '/?rest_route=/lysg/v1/licznik' );
+	$u = wp_json_encode( $url );
+	echo '<script>(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType(\'navigation\')[0];if(n&&n.type===\'reload\')return;
+var m=location.search.match(/[?&]src=([a-z0-9_-]{1,40})/i),r=\'\';try{r=document.referrer?new URL(document.referrer).hostname:\'\'}catch(e){}
+if(r===location.hostname)r=\'\';var d=JSON.stringify({p:location.pathname,s:m?m[1]:\'\',r:r});
+if(navigator.sendBeacon){navigator.sendBeacon('.$u.',new Blob([d],{type:\'application/json\'}))}
+else{fetch('.$u.',{method:\'POST\',headers:{\'Content-Type\':\'application/json\'},body:d,keepalive:true})}}catch(e){}})();</script>';
+}, 99 );
+
+/* 3. Odbiór wejścia */
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'lysg/v1', '/licznik', array(
+		'methods'             => 'POST',
+		'permission_callback' => '__return_true',
+		'callback'            => function ( WP_REST_Request $q ) {
+			$ua = isset( $_SERVER['HTTP_USER_AGENT'] ) ? $_SERVER['HTTP_USER_AGENT'] : '';
+			if ( $ua === '' || preg_match( '/bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lighthouse|monitor/i', $ua ) ) {
+				return new WP_REST_Response( null, 204 );
+			}
+			$b = json_decode( $q->get_body(), true );
+			if ( ! is_array( $b ) ) { return new WP_REST_Response( null, 204 ); }
+			$p = isset( $b['p'] ) ? substr( (string) $b['p'], 0, 150 ) : '';
+			if ( $p === '' || $p[0] !== '/' || strpos( $p, '/wp-' ) === 0 ) { return new WP_REST_Response( null, 204 ); }
+			$p = strtolower( preg_replace( '#[^a-zA-Z0-9/_.-]#', '', rawurldecode( $p ) ) );
+			$s = isset( $b['s'] ) ? strtolower( preg_replace( '/[^a-z0-9_-]/i', '', substr( (string) $b['s'], 0, 40 ) ) ) : '';
+			$r = isset( $b['r'] ) ? strtolower( preg_replace( '/[^a-z0-9.-]/i', '', substr( (string) $b['r'], 0, 60 ) ) ) : '';
+			if ( preg_match( '/(^|\.)(facebook|fb)\.com$|^fb\.me$/', $r ) ) { $r = 'facebook'; }
+			elseif ( preg_match( '/instagram\.com$/', $r ) ) { $r = 'instagram'; }
+			elseif ( preg_match( '/(^|\.)google\./', $r ) ) { $r = 'google'; }
+			elseif ( preg_match( '/youtube\.com$|youtu\.be$/', $r ) ) { $r = 'youtube'; }
+			elseif ( preg_match( '/mail|outlook|systeme/', $r ) ) { $r = 'poczta'; }
+			global $wpdb;
+			$t = lysg_lw_tabela();
+			$wpdb->query( $wpdb->prepare(
+				"INSERT INTO $t (dzien,sciezka,zrodlo,ref,ile) VALUES (%s,%s,%s,%s,1) ON DUPLICATE KEY UPDATE ile=ile+1",
+				current_time( 'Y-m-d' ), $p, $s, $r
+			) );
+			return new WP_REST_Response( null, 204 );
+		},
+	) );
+} );
+
+/* 4. Podgląd w kokpicie */
+add_action( 'admin_menu', function () {
+	add_menu_page( 'Licznik wejść', 'Licznik wejść', 'edit_pages', 'lysg-licznik', 'lysg_lw_strona', 'dashicons-chart-bar', 26 );
+} );
+
+function lysg_lw_strona() {
+	global $wpdb;
+	$t    = lysg_lw_tabela();
+	$dni  = isset( $_GET['dni'] ) ? max( 1, min( 365, (int) $_GET['dni'] ) ) : 7;
+	$od   = date( 'Y-m-d', strtotime( current_time( 'Y-m-d' ) . ' -' . ( $dni - 1 ) . ' days' ) );
+	$fs   = isset( $_GET['strona'] ) ? sanitize_text_field( wp_unslash( $_GET['strona'] ) ) : '';
+	$gdzie = $wpdb->prepare( 'dzien >= %s', $od ) . ( $fs !== '' ? $wpdb->prepare( ' AND sciezka = %s', $fs ) : '' );
+	$suma   = (int) $wpdb->get_var( "SELECT SUM(ile) FROM $t WHERE $gdzie" );
+	$strony = $wpdb->get_results( "SELECT sciezka, SUM(ile) n FROM $t WHERE $gdzie GROUP BY sciezka ORDER BY n DESC LIMIT 30" );
+	$zrodla = $wpdb->get_results( "SELECT zrodlo, SUM(ile) n FROM $t WHERE $gdzie GROUP BY zrodlo ORDER BY n DESC" );
+	$refy   = $wpdb->get_results( "SELECT ref, SUM(ile) n FROM $t WHERE $gdzie GROUP BY ref ORDER BY n DESC" );
+	$dzien  = $wpdb->get_results( "SELECT dzien, SUM(ile) n FROM $t WHERE $gdzie GROUP BY dzien ORDER BY dzien DESC" );
+	$u = admin_url( 'admin.php?page=lysg-licznik' );
+	$tab = function ( $tyt, $rows, $k, $pusty ) {
+		echo '<div style="background:#fff;border:1px solid #e3d5c3;border-radius:10px;padding:14px 18px;min-width:260px;flex:1"><h2 style="margin-top:0">' . esc_html( $tyt ) . '</h2><table class="widefat striped"><tbody>';
+		if ( ! $rows ) { echo '<tr><td>Brak wejść</td></tr>'; }
+		foreach ( $rows as $r ) {
+			$v = $r->$k === '' ? $pusty : $r->$k;
+			echo '<tr><td>' . esc_html( $v ) . '</td><td style="text-align:right"><b>' . (int) $r->n . '</b></td></tr>';
+		}
+		echo '</tbody></table></div>';
+	};
+	echo '<div class="wrap"><h1>Licznik wejść</h1><p>';
+	foreach ( array( 1 => 'Dziś', 7 => '7 dni', 30 => '30 dni', 90 => '90 dni' ) as $d => $l ) {
+		$link = add_query_arg( array( 'dni' => $d, 'strona' => $fs ), $u );
+		echo '<a class="button' . ( $d === $dni ? ' button-primary' : '' ) . '" href="' . esc_url( $link ) . '">' . esc_html( $l ) . '</a> ';
+	}
+	echo '</p><form method="get" style="margin:10px 0"><input type="hidden" name="page" value="lysg-licznik"><input type="hidden" name="dni" value="' . (int) $dni . '">';
+	echo 'Tylko strona: <input type="text" name="strona" value="' . esc_attr( $fs ) . '" placeholder="/5-krokow-do-swobody/" style="width:260px"> <button class="button">Pokaż</button>';
+	if ( $fs !== '' ) { echo ' <a href="' . esc_url( add_query_arg( 'dni', $dni, $u ) ) . '">wszystkie strony</a>'; }
+	echo '</form><p style="font-size:16px">Wyświetlenia w tym okresie: <b style="font-size:22px">' . $suma . '</b> <span style="color:#888">(bez Ciebie, bez robotów i bez odświeżeń)</span></p>';
+	echo '<div style="display:flex;gap:16px;flex-wrap:wrap">';
+	$tab( 'Strony', $strony, 'sciezka', '/' );
+	$tab( 'Źródło (?src=)', $zrodla, 'zrodlo', '(bez oznaczenia)' );
+	$tab( 'Skąd przyszli', $refy, 'ref', '(wpisany adres / aplikacja)' );
+	$tab( 'Dzień po dniu', $dzien, 'dzien', '' );
+	echo '</div></div>';
+}
