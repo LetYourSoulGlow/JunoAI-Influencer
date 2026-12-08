@@ -1,0 +1,73 @@
+/*
+ * LYSG: odpowiedzi z formularza "5 Kroków do Swobody" (walidacja)
+ * WPCode: Dodaj fragment -> PHP Snippet -> Uruchamiaj wszędzie -> Aktywny.
+ * - zapisuje każdą odpowiedź w panelu: menu "Zgłoszenia Proces"
+ * - wysyła Ci maila z odpowiedzią (Odpowiedz = mail kobiety)
+ */
+add_action('init', function () {
+    register_post_type('lysg_zgloszenie', array(
+        'labels'       => array('name' => 'Zgłoszenia Proces', 'singular_name' => 'Zgłoszenie'),
+        'public'       => false,
+        'show_ui'      => true,
+        'menu_icon'    => 'dashicons-heart',
+        'supports'     => array('title', 'editor'),
+        'capability_type' => 'post',
+        'capabilities' => array('create_posts' => 'do_not_allow'),
+        'map_meta_cap' => true,
+    ));
+});
+
+add_action('rest_api_init', function () {
+    register_rest_route('lysg/v1', '/proces-zgloszenie', array(
+        'methods'             => 'POST',
+        'permission_callback' => '__return_true',
+        'callback'            => function ($req) {
+            $d = $req->get_json_params();
+            if (!is_array($d)) return new WP_Error('bad', 'bad', array('status' => 400));
+            if (!empty($d['www'])) return array('ok' => true); // pułapka na boty
+
+            $odp = array(
+                'tak'   => 'Chciałabym dołączyć do pierwszej edycji w przedstawionej cenie.',
+                'info'  => 'Jestem zainteresowana, ale potrzebuję więcej informacji.',
+                'pozn'  => 'Odnajduję siebie w tym opisie, ale obecnie nie zdecydowałabym się na zakup.',
+                'nie'   => 'Ta propozycja nie odpowiada moim potrzebom.',
+            );
+            $dec   = isset($d['dec'], $odp[$d['dec']]) ? $d['dec'] : '';
+            $imie  = sanitize_text_field(substr((string)($d['imie'] ?? ''), 0, 80));
+            $email = sanitize_email((string)($d['email'] ?? ''));
+            $info  = sanitize_textarea_field(substr((string)($d['info'] ?? ''), 0, 1000));
+            $kom   = sanitize_textarea_field(substr((string)($d['kom'] ?? ''), 0, 3000));
+            $zgoda = !empty($d['zgoda']);
+            $news  = !empty($d['news']) ? 'TAK' : 'nie';
+            $skad  = sanitize_key((string)($d['skad'] ?? ''));
+
+            if (!$dec || !is_email($email) || !$zgoda) {
+                return new WP_Error('brak', 'Uzupełnij odpowiedź, e-mail i zgodę.', array('status' => 400));
+            }
+
+            $tekst = "Odpowiedź: " . $odp[$dec] . "\n"
+                   . "Imię: $imie\nE-mail: $email\n"
+                   . "Czego potrzebuje, żeby zdecydować: " . ($info ?: '-') . "\n"
+                   . "Co zainteresowało / czego zabrakło: " . ($kom ?: '-') . "\n"
+                   . "Zgoda na newsletter: $news\n"
+                   . "Skąd: " . ($skad ?: '-') . "\n"
+                   . "Data: " . current_time('Y-m-d H:i');
+
+            $krotko = array('tak' => 'TAK', 'info' => 'WIĘCEJ INFO', 'pozn' => 'NIE TERAZ', 'nie' => 'NIE');
+            wp_insert_post(array(
+                'post_type'    => 'lysg_zgloszenie',
+                'post_status'  => 'private',
+                'post_title'   => $krotko[$dec] . ' · ' . ($imie ?: $email),
+                'post_content' => $tekst,
+            ));
+
+            wp_mail(
+                get_option('admin_email'),
+                '5 Kroków: ' . $krotko[$dec] . ' · ' . ($imie ?: $email),
+                $tekst,
+                array('Reply-To: ' . ($imie ? $imie . ' ' : '') . '<' . $email . '>')
+            );
+            return array('ok' => true);
+        },
+    ));
+});
