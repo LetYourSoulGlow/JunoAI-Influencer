@@ -1,0 +1,34 @@
+/*
+ * LYSG: podgląd linku na Facebooku (Open Graph) dla wybranych stron.
+ * WPCode: Dodaj fragment -> PHP Snippet -> Uruchamiaj wszędzie -> Aktywny.
+ * Nową stronę dopisujesz jako kolejny wiersz w $S (id strony => tytuł, opis, obrazek).
+ */
+add_action('wp_head', function () {
+    if (!is_page()) return;
+    $S = array(
+        1889 => array(
+            'A kiedy w Twoim życiu przyjdzie kolej na Ciebie?',
+            '5 Kroków do Swobody: 6 tygodni indywidualnej pracy dla kobiet, które mają dość odkładania siebie na później. Pierwsza edycja.',
+            '/wp-content/uploads/2026/12/5-krokow-udostepnianie.jpg',
+        ),
+    );
+    $id = get_queried_object_id();
+    if (!isset($S[$id])) return;
+    list($t, $d, $img) = $S[$id];
+    $img = home_url($img);
+    echo "\n<meta property=\"og:type\" content=\"website\">\n";
+    echo '<meta property="og:site_name" content="Let Your Soul Glow">' . "\n";
+    echo '<meta property="og:url" content="' . esc_url(get_permalink($id)) . '">' . "\n";
+    echo '<meta property="og:title" content="' . esc_attr($t) . '">' . "\n";
+    echo '<meta property="og:description" content="' . esc_attr($d) . '">' . "\n";
+    echo '<meta property="og:image" content="' . esc_url($img) . '">' . "\n";
+    echo '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' . "\n";
+    echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
+    echo '<meta name="description" content="' . esc_attr($d) . '">' . "\n";
+}, 1);
+
+/* Ukryj pływający koszyk na stronach bez sklepu (na wypadek, gdyby wtyczka zostala włączona) */
+add_action('wp_head', function () {
+    if (function_exists('is_woocommerce') && (is_woocommerce() || is_cart() || is_checkout())) return;
+    echo '<style>#fkcart-floating-toggler,.fkcart-floating-toggler,.fkcart-mini-toggler{display:none!important}</style>';
+}, 99);

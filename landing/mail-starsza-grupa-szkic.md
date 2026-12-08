@@ -27,7 +27,13 @@ To pierwsza edycja, więc ma cenę pilotażową i tylko kilka miejsc.
 
 Zanim ją otworzę szerzej, chcę usłyszeć Twoje zdanie. Nawet jeśli to nie jest dla Ciebie, Twoja odpowiedź bardzo mi pomoże. Zajmie 2 minuty.
 
-**[Przycisk: Zobacz, czy to dla Ciebie]**
+**[Przycisk: Zobacz, co przygotowałam]**
+
+> Przycisk w Systeme: w edytorze maila przeciągnij element „Przycisk” pod ten akapit.
+> - Tekst: **Zobacz, co przygotowałam** (albo: „Sprawdź, czy to dla Ciebie”)
+> - Link: https://letyoursoulglow.net/5-krokow-do-swobody/?src=mail
+> - Tło: #8c1d3f (wiśnia), tekst: #ffffff, zaokrąglenie: maksymalne, szerokość: ok. 280 px, wyśrodkowany
+> - Pod przyciskiem drobną czcionką sam link, dla osób, którym przycisk się nie wyświetli.
 
 Dziękuję, że jesteś.
 Joanna
