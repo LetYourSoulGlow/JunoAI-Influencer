@@ -65,6 +65,7 @@
 #p5k .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
 #p5k .err{color:#ff9a9a;margin-top:12px;min-height:1em;text-align:center}
 #p5k .ok{display:none;text-align:center;padding:30px 0}#p5k .ok h2:after{margin:18px auto 0}
+#p5k .gift{border:1px dashed rgba(217,185,124,.6);border-radius:18px;padding:22px 24px;margin:26px 0;text-align:center;background:rgba(217,185,124,.06)}#p5k .gift .gi{font-size:12px;letter-spacing:.28em;color:var(--g);font-weight:700}#p5k .gift .gt{font-family:'Cormorant Garamond',serif;font-size:30px;color:#fbf6f1;margin:6px 0 8px}#p5k .gift .gt em{color:var(--g2)}#p5k .gift p{margin:0;opacity:.85;font-size:16px}
 #p5k .lead2{max-width:600px;opacity:.85}
 #p5k .mal{font-size:13.5px;color:rgba(243,233,228,.55);text-align:center;padding:10px 24px 70px;background:var(--k)}
 #p5k .mal .mot{font-family:'Cormorant Garamond',serif;font-size:28px;font-style:italic;color:var(--g2);display:block;margin:26px 0 6px}
@@ -171,6 +172,7 @@
 <section id="formularz" class="dark"><div class="w">
 <div class="orn">✦ ✦ ✦</div><h2>Czy to jest droga, <em>której szukasz?</em></h2>
 <p class="lead2">Zanim nadam temu procesowi ostateczny kształt, chciałabym poznać Twoją perspektywę. Twoja odpowiedź nie zobowiązuje Cię do zakupu. Pomoże mi stworzyć proces odpowiadający na rzeczywiste potrzeby kobiet.</p>
+<div class="gift"><div class="gi">✦ PREZENT DLA CIEBIE ✦</div><div class="gt">Szuflada <em>odłożonych marzeń</em></div><p>W podziękowaniu za odpowiedź, jakakolwiek ona będzie, od razu pobierzesz kilka pytań, które pomogą Ci zajrzeć do swojej szuflady, zanim zamkniesz ten rok, i wybrać jedno marzenie na nowy rok.</p></div>
 <form novalidate>
 <fieldset><legend>Wybierz odpowiedź, która najlepiej oddaje to, co czujesz:</legend>
 <label class="r"><input type="radio" name="dec" value="tak"> <span>Chciałabym dołączyć do pierwszej edycji w przedstawionej cenie.</span></label>
@@ -186,10 +188,10 @@
 <label class="r"><input type="checkbox" name="news"> <span>Chcę też dostawać newsletter Let Your Soul Glow. <span class="opt">(dobrowolne)</span></span></label>
 </fieldset>
 <div class="hp"><input type="text" name="www" tabindex="-1" autocomplete="off"></div>
-<button class="btn d go" type="submit">Prześlij swoją odpowiedź</button>
+<button class="btn d go" type="submit">Prześlij odpowiedź i odbierz prezent</button>
 <div class="err"></div>
 </form>
-<div class="ok"><h2>Dziękuję za <em>Twoją odpowiedź</em></h2><p>Przeczytam ją uważnie i odpiszę Ci osobiście.</p><div class="sig" style="color:#d9b97c">Joanna Dorobisz</div></div>
+<div class="ok"><h2>Dziękuję za <em>Twoją odpowiedź</em></h2><p>Przeczytam ją uważnie i odpiszę Ci osobiście.</p><p style="margin-top:22px">A oto obiecany prezent:</p><a class="btn" href="https://letyoursoulglow.net/wp-content/uploads/2026/12/Szuflada-odlozonych-marzen.pdf" target="_blank" download>Pobierz swoją Szufladę ✦</a><div class="sig" style="color:#d9b97c">Joanna Dorobisz</div></div>
 </div></section>
 
 <div class="mal">Tempo i zakres osiąganych rezultatów mogą być różne. Proces ma charakter rozwojowy i nie zastępuje psychoterapii ani specjalistycznej pomocy w sytuacji przemocy lub kryzysu.<br><br>
@@ -200,4 +202,4 @@ F.addEventListener('submit',function(ev){ev.preventDefault();E.textContent='';va
 var m=location.search.match(/[?&]src=([a-z0-9_-]+)/i);D.skad=m?m[1]:'';
 if(!D.dec){E.textContent='Wybierz jedną odpowiedź, proszę.';return}if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(D.email)){E.textContent='Wpisz proszę swój e-mail, żebym mogła odpisać.';return}if(!D.zgoda){E.textContent='Zaznacz proszę zgodę na kontakt.';return}
 var b=F.querySelector('.go');b.disabled=true;b.textContent='Wysyłam…';
-fetch('/?rest_route=/lysg/v1/proces-zgloszenie',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(D)}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(){F.style.display='none';R.querySelector('.ok').style.display='block'}).catch(function(){b.disabled=false;b.textContent='Prześlij swoją odpowiedź';E.textContent='Coś poszło nie tak. Spróbuj jeszcze raz za chwilę.'})})})();</script></div>
+fetch('/?rest_route=/lysg/v1/proces-zgloszenie',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(D)}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(){F.style.display='none';R.querySelector('.ok').style.display='block'}).catch(function(){b.disabled=false;b.textContent='Prześlij odpowiedź i odbierz prezent';E.textContent='Coś poszło nie tak. Spróbuj jeszcze raz za chwilę.'})})})();</script></div>
