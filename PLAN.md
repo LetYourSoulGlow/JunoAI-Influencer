@@ -1,0 +1,27 @@
+# Plan i decyzje (LYSG)
+
+*Prowadzony w repozytorium od 8.12.2026 (poprzedni plik przepadł przy zmianie środowiska).*
+
+## Decyzje
+
+- **8.12 · Kobiety z Blaskiem**: nazwa ekosystemu/społeczności, która łączy Proces, ustawienia, spotkania i wszystko, co przyjdzie. Hasło: „Bo w Twoim życiu jest miejsce również dla Ciebie” (do ustalenia jedna wersja: „dla Ciebie” czy „na Ciebie”). Wprowadzamy przy okazji przerabiania stron, nie teraz.
+- **8.12 · Ustawienia systemowe** mówimy wprost na stronie Procesu (podstawa pracy), prostym językiem. W reklamach płatnych nadal bez tych słów.
+- **8.12 · Rozmowa kontrolna po 30 dniach**: w cenie, nieobowiązkowa, „jeśli zechcesz”.
+- **8.12 · Strony mają wyglądać premium** (wiśnia, czerń, złote ozdobniki, jak Andrzejki), także proste strony do zapisu.
+- **6.12 · Nazwa Procesu**: 5 Kroków do Swobody. Pilotaż £247.
+
+## Walidacja oferty (start 9.12)
+
+- Strona: https://letyoursoulglow.net/5-krokow-do-swobody/ (id 1889)
+- Odpowiedzi: mail do Joanny + WordPress → „Zgłoszenia Proces” (snippet `landing/WPCode-zgloszenia-proces.txt`)
+- Źródła: `?src=mail` (newsletter, 9.12 rano), `?src=fb` (profil, 9.12 rano), `?src=fb-...` (grupy)
+- Cel mentora: 2–3 „tak” na 10 dopasowanych osób. Liczymy osobno ciepłe i zimne.
+- Do zrobienia po pierwszych odpowiedziach: zestawienie wyników, co kobiety piszą, że im zabrakło.
+
+## Do zrobienia później
+
+- Zaktualizować tekst oferty (v1.1 → v3) i profil Wieloryba pod „czas na własną sprawę”.
+- Słownik klientki (fora).
+- Podgląd na FB dla /cisza-ksiazka/ (ten sam kod `WPCode-podglad-facebook.txt`, dopisać wiersz).
+- Workbooki (5 dni, Proces).
+- Nowy landing Procesu po walidacji (złota ścieżka, kropki) + Kobiety z Blaskiem.
