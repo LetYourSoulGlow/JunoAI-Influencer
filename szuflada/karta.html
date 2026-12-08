@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:'DM Sans',sans-serif;color:#2b1b20;font-size:11.5pt;line-height:1.55}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:#fbf6f1;padding:22mm 20mm}
+.pg:last-child{page-break-after:auto}
+.pg:before{content:"";position:absolute;inset:8mm;border:.6pt solid rgba(217,185,124,.7);border-radius:4mm;pointer-events:none}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;margin:0}
+h2{font-size:30pt;color:#5e1129;line-height:1.1}h2 em{color:#8c1d3f}
+h2:after{content:"";display:block;width:22mm;height:.6pt;margin:4mm 0 5mm;background:linear-gradient(90deg,#d9b97c,transparent)}
+.cz{font-size:8.5pt;letter-spacing:.3em;text-transform:uppercase;color:#b08a45;font-weight:700;margin-bottom:3mm}
+.orn{color:#d9b97c;letter-spacing:.6em;font-size:10pt}
+.q{font-family:'Cormorant Garamond',serif;font-size:15pt;font-weight:600;color:#5e1129;margin:6mm 0 1mm}
+.h{font-size:9.5pt;color:#8a7177;font-style:italic;margin-bottom:2mm}
+.l{border-bottom:.5pt solid rgba(140,29,63,.25);height:8.5mm}
+/* okładka */
+.cov{padding:0;background:#0d090b;color:#fbf6f1}
+.cov:before{border-color:rgba(217,185,124,.55);z-index:3}
+.cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cov .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,9,11,.92) 0%,rgba(13,9,11,.55) 30%,rgba(13,9,11,0) 50%,rgba(13,9,11,0) 75%,rgba(13,9,11,.85) 100%)}
+.cov .t{position:absolute;top:24mm;left:0;right:0;text-align:center;z-index:2;padding:0 18mm}
+.cov h1{font-size:44pt;line-height:1.02;color:#fbf6f1}.cov h1 em{color:#f1dcae}
+.cov .sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19pt;color:#f1dcae;margin-top:4mm}
+.cov .ln{width:30mm;height:.6pt;margin:5mm auto;background:linear-gradient(90deg,transparent,#d9b97c,transparent)}
+.cov .b{position:absolute;bottom:18mm;left:0;right:0;text-align:center;z-index:2;font-size:8.5pt;letter-spacing:.35em;color:#d9b97c}
+.cov .b span{display:block;font-family:'Parisienne',cursive;letter-spacing:0;font-size:17pt;color:#f1dcae;margin-bottom:2mm}
+/* szuflady lista */
+.dr{display:flex;gap:4mm;align-items:flex-end;margin:3.2mm 0}
+.dr .ik{flex:0 0 9mm;height:7mm;border:.7pt solid #d9b97c;border-radius:1.2mm;position:relative;background:#fff}
+.dr .ik:after{content:"";position:absolute;left:3mm;right:3mm;top:3mm;height:1pt;background:#b08a45;border-radius:1pt}
+.dr .f{flex:1;border-bottom:.5pt solid rgba(140,29,63,.25);height:7mm}
+.dr .d{flex:0 0 30mm;border-bottom:.5pt solid rgba(140,29,63,.25);height:7mm;font-size:8pt;color:#a08a8f;display:flex;align-items:flex-end}
+.chk{columns:2;column-gap:8mm;margin:2mm 0}
+.chk div{break-inside:avoid;padding:1.4mm 0 1.4mm 7mm;position:relative;font-size:10.5pt}
+.chk div:before{content:"";position:absolute;left:0;top:2.6mm;width:3.2mm;height:3.2mm;border:.7pt solid #b08a45;border-radius:.6mm}
+.box{background:#fff;border:.6pt solid rgba(217,185,124,.8);border-radius:3mm;padding:5mm 6mm;margin:5mm 0}
+.dark{background:radial-gradient(ellipse at 50% 0%,#3a0d1d 0%,#0d090b 70%);color:#f3e9e4}
+.dark h2{color:#fbf6f1}.dark h2:after{margin-left:auto;margin-right:auto;background:linear-gradient(90deg,transparent,#d9b97c,transparent)}.dark h2 em{color:#f1dcae}
+.card{position:relative;margin:10mm auto 0;width:150mm;border:.8pt solid #d9b97c;border-radius:4mm;padding:12mm 12mm;text-align:center;background:rgba(255,255,255,.03);box-shadow:0 0 18mm -6mm rgba(217,185,124,.35)}
+.card .w{font-family:'Cormorant Garamond',serif;font-size:24pt;color:#fbf6f1;line-height:1.15}.card .w em{color:#f1dcae}
+.card .ll{border-bottom:.6pt solid rgba(217,185,124,.55);height:10mm}
+.cut{font-size:8pt;color:rgba(243,233,228,.45);text-align:center;margin-top:4mm;letter-spacing:.15em}
+.sig{font-family:'Parisienne',cursive;font-size:24pt;color:#8c1d3f}
+.foot{position:absolute;bottom:13mm;left:0;right:0;text-align:center;font-size:7.5pt;letter-spacing:.3em;color:#b08a45}
+a{color:#8c1d3f}
+</style></head><body>
+
+<div class="pg cov"><img src="okladka.jpg"><div class="sh"></div>
+<div class="t"><div class="orn">✦ ✦ ✦</div><div class="ln"></div>
+<h1>Szuflada <em>odłożonych marzeń</em></h1><div class="sub">Zanim zamkniesz ten rok</div></div>
+<div class="b"><span>Joanna Dorobisz</span>LET YOUR SOUL GLOW</div></div>
+
+<div class="pg">
+<div class="cz">Zanim zaczniesz</div>
+<h2>Każda z nas ma <em>taką szufladę</em></h2>
+<p>Wkładamy do niej to, na co „teraz nie ma czasu”. Kurs, który miał się zacząć we wrześniu. Pasję, do której chciałyśmy wrócić. Wyjazd. Pomysł na coś własnego. Popołudnie tylko dla siebie.</p>
+<p>Szuflada się zamyka, a życie toczy się dalej. Czasem otwieramy ją dopiero po latach i dziwimy się, ile się w niej uzbierało.</p>
+<p>Koniec roku to dobry moment, żeby do niej zajrzeć. Nie po to, żeby się rozliczać ani obwiniać. Po to, żeby zobaczyć, co tam leży, i wybrać jedną rzecz, którą weźmiesz ze sobą do nowego roku.</p>
+<div class="box"><b style="color:#8c1d3f">Jak z tego korzystać</b><br>
+✦ Znajdź 20 minut tylko dla siebie. Herbata, cisza, długopis.<br>
+✦ Pisz pierwszą myśl, nie tę „właściwą”. Nikt tego nie sprawdza.<br>
+✦ Jeśli przy jakimś pytaniu pojawi się wzruszenie albo złość, zatrzymaj się na chwilę. To ważna informacja.<br>
+✦ Przejdziesz przez trzy kroki: otwierasz szufladę, sprawdzasz, kto zajął Twoje miejsce, i wyjmujesz jedno marzenie.</div>
+<p style="margin-top:8mm">Z ciepłem,</p><div class="sig">Joanna</div>
+<div class="foot">SZUFLADA ODŁOŻONYCH MARZEŃ · 2</div></div>
+
+<div class="pg">
+<div class="cz">Krok 1 · Otwieram szufladę</div>
+<h2>Co chciałam <em>dla siebie</em> w tym roku?</h2>
+<div class="q">W styczniu obiecywałam sobie, że w tym roku…</div><div class="l"></div><div class="l"></div>
+<div class="q">Co leży w mojej szufladzie?</div>
+<div class="h">Wpisz wszystko, co odłożyłaś na „kiedyś”: małe i duże. Obok zapisz, od kiedy czeka.</div>
+<div class="dr"><div class="ik"></div><div class="f"></div><div class="d">czeka od:</div></div>
+<div class="dr"><div class="ik"></div><div class="f"></div><div class="d">czeka od:</div></div>
+<div class="dr"><div class="ik"></div><div class="f"></div><div class="d">czeka od:</div></div>
+<div class="dr"><div class="ik"></div><div class="f"></div><div class="d">czeka od:</div></div>
+<div class="dr"><div class="ik"></div><div class="f"></div><div class="d">czeka od:</div></div>
+<div class="dr"><div class="ik"></div><div class="f"></div><div class="d">czeka od:</div></div>
+<div class="q">Które z nich, kiedy o nim myślę, wciąż coś we mnie porusza?</div><div class="h">Zakreśl je na liście powyżej. Co czujesz, kiedy na nie patrzysz?</div><div class="l"></div><div class="l"></div>
+<div class="foot">SZUFLADA ODŁOŻONYCH MARZEŃ · 3</div></div>
+
+<div class="pg">
+<div class="cz">Krok 2 · Kto zajął moje miejsce?</div>
+<h2>Kiedy moje plany czekały, <em>czym się zajmowałam?</em></h2>
+<div class="q">Czyje sprawy załatwiałam, kiedy moje leżały w szufladzie?</div><div class="l"></div><div class="l"></div>
+<div class="q">Co mówiłam sobie, kiedy odkładałam swoje?</div><div class="h">Zaznacz te zdania, które brzmią znajomo.</div>
+<div class="chk"><div>„Teraz nie jest dobry moment.”</div><div>„Inni bardziej tego potrzebują.”</div><div>„Jak dzieci podrosną…”</div><div>„To egoistyczne.”</div><div>„Nie stać mnie na to.”</div><div>„Za późno, nie w tym wieku.”</div><div>„Co ludzie powiedzą?”</div><div>„Najpierw muszę wszystko ogarnąć.”</div><div>„Nikt inny tego nie zrobi.”</div><div>„Mnie to nie jest potrzebne.”</div></div>
+<div class="q">Czyj głos słyszę w tych zdaniach?</div><div class="h">Czy to naprawdę moje słowa? A może kogoś, kogo kiedyś słyszałam?</div><div class="l"></div><div class="l"></div>
+<div class="q">Co by się stało, gdybym choć raz wybrała siebie?</div><div class="l"></div><div class="l"></div>
+<div class="foot">SZUFLADA ODŁOŻONYCH MARZEŃ · 4</div></div>
+
+<div class="pg">
+<div class="cz">Krok 3 · Wyjmuję jedno marzenie</div>
+<h2>Jedno. <em>Nie wszystkie.</em></h2>
+<p>Nie musisz w nowym roku spełnić wszystkiego. Wybierz jedno marzenie z szuflady, takie, które najbardziej Cię woła. Resztę możesz na razie zostawić.</p>
+<div class="q">Moje jedno marzenie na nowy rok:</div><div class="l"></div>
+<div class="q">Dlaczego właśnie to?</div><div class="l"></div><div class="l"></div>
+<div class="q">Najmniejszy krok, który zrobię w styczniu</div><div class="h">Coś na 15 minut: telefon, zapis, wyszukanie informacji, pierwsza godzina tylko dla tego.</div><div class="l"></div>
+<div class="q">Kiedy? <span style="font-family:'DM Sans';font-size:10pt;color:#8a7177">(dzień i godzina)</span></div><div class="l"></div>
+<div class="q">Co może mi przeszkodzić i co wtedy zrobię?</div><div class="l"></div><div class="l"></div>
+<div class="foot">SZUFLADA ODŁOŻONYCH MARZEŃ · 5</div></div>
+
+<div class="pg dark" style="padding-top:24mm">
+<div style="text-align:center"><div class="orn">✦ ✦ ✦</div><h2 style="margin-top:4mm">Twoja karta <em>na nowy rok</em></h2>
+<p style="opacity:.8;max-width:140mm;margin:0 auto">Wytnij ją albo zrób zdjęcie i ustaw jako tapetę w telefonie. Niech przypomina Ci, co wybrałaś.</p></div>
+<div class="card"><div class="orn" style="font-size:9pt">✦</div>
+<div class="w" style="margin-top:3mm">W nowym roku jest <em>miejsce dla mnie.</em></div>
+<div style="margin-top:8mm;font-size:9pt;letter-spacing:.3em;color:#d9b97c">WYBIERAM</div><div class="ll"></div><div class="ll"></div>
+<div style="margin-top:7mm;font-size:9pt;letter-spacing:.3em;color:#d9b97c">PIERWSZY KROK</div><div class="ll"></div>
+<div style="font-family:'Parisienne',cursive;font-size:18pt;color:#f1dcae;margin-top:8mm">Wiem, czego chcę. Mogę sama zdecydować.</div></div>
+<div class="cut">✂ - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</div>
+<div class="foot" style="color:#d9b97c">SZUFLADA ODŁOŻONYCH MARZEŃ · 6</div></div>
+
+<div class="pg">
+<div class="cz">Na koniec</div>
+<h2>A jeśli szuflada <em>jest pełna od lat?</em></h2>
+<p>Jeśli przy drugim kroku zobaczyłaś, że Twoje marzenia czekają nie od miesięcy, ale od lat, i że zawsze jest ktoś albo coś ważniejszego, to nie jest kwestia złej organizacji.</p>
+<p>Często stoją za tym przekonania i role, które nosimy od dawna: „najpierw inni”, „muszę wszystko ogarnąć”, „nie wypada”. Właśnie z nimi pracuję.</p>
+<p>Przygotowuję <b>5 Kroków do Swobody</b>, 6-tygodniowy indywidualny proces dla kobiet, które chcą odzyskać miejsce na własne plany bez rezygnowania z troski o bliskich.</p>
+<div class="box">Jeśli chcesz o tym porozmawiać albo masz pytania, napisz do mnie. Odpowiadam osobiście.<br><br>
+<a href="https://letyoursoulglow.net/5-krokow-do-swobody/?src=prezent">letyoursoulglow.net/5-krokow-do-swobody</a></div>
+<p style="margin-top:10mm">Dziękuję, że zajrzałaś do swojej szuflady.</p><div class="sig">Joanna Dorobisz</div>
+<p style="font-size:8.5pt;color:#8a7177;margin-top:14mm">Ten materiał ma charakter rozwojowy i nie zastępuje psychoterapii ani specjalistycznej pomocy.<br>© Let Your Soul Glow · letyoursoulglow.net</p>
+<div class="foot">SZUFLADA ODŁOŻONYCH MARZEŃ · 7</div></div>
+</body></html>
