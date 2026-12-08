@@ -1,6 +1,8 @@
 # Mail do starszej grupy z newslettera (szkic)
 
-*Tylko do osób ze zgodą na newsletter. Wysyłasz sama z Systeme. Przycisk prowadzi do landingu (adres wpiszemy po publikacji).*
+*Tylko do osób ze zgodą na newsletter. Wysyłasz sama z Systeme.*
+
+**Link do przycisku:** https://letyoursoulglow.net/5-krokow-do-swobody/?src=mail
 
 **Temat (do wyboru):**
 - Znowu się zgodziłaś, a Twoje plany poczekały?
