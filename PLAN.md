@@ -4,7 +4,7 @@
 
 ## Decyzje
 
-- **8.12 · Kobiety z Blaskiem**: nazwa ekosystemu/społeczności, która łączy Proces, ustawienia, spotkania i wszystko, co przyjdzie. Hasło: „Bo w Twoim życiu jest miejsce również dla Ciebie” (do ustalenia jedna wersja: „dla Ciebie” czy „na Ciebie”). Wprowadzamy przy okazji przerabiania stron, nie teraz.
+- **8.12 · Kobiety z Blaskiem**: nazwa ekosystemu/społeczności, która łączy Proces, ustawienia, spotkania i wszystko, co przyjdzie. Hasło: „Bo w Twoim życiu jest miejsce również dla Ciebie” (DECYZJA 8.12: „dla Ciebie”, nie „na Ciebie”). Wprowadzamy przy okazji przerabiania stron, nie teraz.
 - **8.12 · Ustawienia systemowe** mówimy wprost na stronie Procesu (podstawa pracy), prostym językiem. W reklamach płatnych nadal bez tych słów.
 - **8.12 · Rozmowa kontrolna po 30 dniach**: w cenie, nieobowiązkowa, „jeśli zechcesz”.
 - **8.12 · Strony mają wyglądać premium** (wiśnia, czerń, złote ozdobniki, jak Andrzejki), także proste strony do zapisu.
@@ -19,6 +19,8 @@
 - Do zrobienia po pierwszych odpowiedziach: zestawienie wyników, co kobiety piszą, że im zabrakło.
 
 ## Do zrobienia później
+
+- Systeme: posprzątać stare tagi (m.in. z kreacji), automatyzacja od tagu „poszukiwaczka” wyłączona 8.12.
 
 - Zaktualizować tekst oferty (v1.1 → v3) i profil Wieloryba pod „czas na własną sprawę”.
 - Słownik klientki (fora).
