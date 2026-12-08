@@ -27,3 +27,9 @@
 - Podgląd na FB dla /cisza-ksiazka/ (ten sam kod `WPCode-podglad-facebook.txt`, dopisać wiersz).
 - Workbooki (5 dni, Proces).
 - Nowy landing Procesu po walidacji (złota ścieżka, kropki) + Kobiety z Blaskiem.
+
+## 8.12 – prezent za odpowiedź
+- „Szuflada odłożonych marzeń – Zanim zamkniesz ten rok” (PDF 7 str., /wp-content/uploads/2026/12/Szuflada-odlozonych-marzen.pdf) – dostaje każda, która wypełni formularz (także „nie”).
+- Na stronie 5 Kroków: osobna sekcja z okładką przed formularzem + przycisk pobrania po wysłaniu.
+- Linki: ?src=fb (profil), ?src=fb-grupa (grupa), ?src=mail, ?src=prezent (link z PDF).
+- Po pierwszych odpowiedziach: zliczyć wg źródła + co kobietom brakuje.
