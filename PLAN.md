@@ -27,7 +27,7 @@
 - Słownik klientki (fora).
 - Podgląd na FB dla /cisza-ksiazka/ (ten sam kod `WPCode-podglad-facebook.txt`, dopisać wiersz).
 - Workbooki (5 dni, Proces).
-- Nowy landing Procesu po walidacji (złota ścieżka, kropki) + Kobiety z Blaskiem.
+- Nowy landing Procesu po walidacji (złota ścieżka, kropki) + Kobiety z Blaskiem. Dodać rozpisanie wartości (value stacking): 4 sesje × 70 £ + materiały ~100 £ + rozmowa kontrolna ~70 £ ≈ 450 £ vs 247 £, plus wartość niematerialna. Połączyć „Po czym poznasz” z „Wyobraź sobie”.
 
 ## 8.12 – prezent za odpowiedź
 - „Szuflada odłożonych marzeń – Zanim zamkniesz ten rok” (PDF 7 str., /wp-content/uploads/2026/12/Szuflada-odlozonych-marzen.pdf) – dostaje każda, która wypełni formularz (także „nie”).
