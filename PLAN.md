@@ -22,6 +22,8 @@
 
 „Królową poznajemy po jej ruchach, a nie po koronie.” – zdanie Joanny, opisuje cały proces (pionek → królowa: nowe ruchy, nowe decyzje). Na razie tylko wewnętrznie. Pomysły: tytuł warsztatu, motto nowego landingu Procesu, zamknięcie workbooka, post/okładka. Nie publikować bez jej decyzji.
 
+Koncepcja szachowa (9.12, do dopracowania): szachy to gra w głowie, a na planszy widać tylko ruchy; tak samo w ustawieniach figurki pokazują to, czego nie widać w głowie. Ma odczarować ustawienia. Uwagi: nie używać tytułu „Gambit Królowej” w marketingu (cudza marka); rodzina to nie przeciwnik, ona nie gra „przeciw” bliskim; w zimnych reklamach bez słowa „ustawienia” i „energia”, na stronie Procesu można. Królowa opisywana „dookoła”: nie władczyni, tylko ta, która ma wiele możliwych ruchów.
+
 ## Do zrobienia później
 
 - Systeme: posprzątać stare tagi (m.in. z kreacji). 10.12: automatyzacje kampanii wyłączone przez Joannę. Tag „Poszukiwaczka” użyty do mailingu ofertowego dla 24 starych kontaktów, więc nie jest już czystym wynikiem quizu. Do mailingów robić osobne tagi.
