@@ -18,6 +18,10 @@
 - Cel mentora: 2–3 „tak” na 10 dopasowanych osób. Liczymy osobno ciepłe i zimne.
 - Do zrobienia po pierwszych odpowiedziach: zestawienie wyników, co kobiety piszą, że im zabrakło.
 
+## Hasło przewodnie (wewnętrzne, 9.12)
+
+„Królową poznajemy po jej ruchach, a nie po koronie.” – zdanie Joanny, opisuje cały proces (pionek → królowa: nowe ruchy, nowe decyzje). Na razie tylko wewnętrznie. Pomysły: tytuł warsztatu, motto nowego landingu Procesu, zamknięcie workbooka, post/okładka. Nie publikować bez jej decyzji.
+
 ## Do zrobienia później
 
 - Systeme: posprzątać stare tagi (m.in. z kreacji). 10.12: automatyzacje kampanii wyłączone przez Joannę. Tag „Poszukiwaczka” użyty do mailingu ofertowego dla 24 starych kontaktów, więc nie jest już czystym wynikiem quizu. Do mailingów robić osobne tagi.
