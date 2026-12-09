@@ -23,6 +23,7 @@
 „Królową poznajemy po jej ruchach, a nie po koronie.” – zdanie Joanny, opisuje cały proces (pionek → królowa: nowe ruchy, nowe decyzje). Na razie tylko wewnętrznie. Pomysły: tytuł warsztatu, motto nowego landingu Procesu, zamknięcie workbooka, post/okładka. Nie publikować bez jej decyzji.
 
 Koncepcja szachowa (9.12, do dopracowania): szachy to gra w głowie, a na planszy widać tylko ruchy; tak samo w ustawieniach figurki pokazują to, czego nie widać w głowie. Ma odczarować ustawienia. Uwagi: nie używać tytułu „Gambit Królowej” w marketingu (cudza marka); rodzina to nie przeciwnik, ona nie gra „przeciw” bliskim; w zimnych reklamach bez słowa „ustawienia” i „energia”, na stronie Procesu można. Królowa opisywana „dookoła”: nie władczyni, tylko ta, która ma wiele możliwych ruchów.
+Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie powiedział, a w które zostałyśmy wkomponowane. Kiedy je poznasz, możesz świadomie się po nich poruszać. Ustawienia = odkrywanie, w co jesteśmy wplątane, żeby to odplątać, puścić albo przejść na inną planszę („na innej planszy zaczyna się inna gra”). Kolejność testu: najpierw wyniki Szuflady (10–11.12), potem wersja szachowa jako osobny test (jedna zmiana naraz).
 
 ## Do zrobienia później
 
