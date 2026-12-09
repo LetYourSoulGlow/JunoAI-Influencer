@@ -20,7 +20,8 @@
 
 ## Do zrobienia później
 
-- Systeme: posprzątać stare tagi (m.in. z kreacji), automatyzacja od tagu „poszukiwaczka” wyłączona 8.12.
+- Systeme: posprzątać stare tagi (m.in. z kreacji). 10.12: automatyzacje kampanii wyłączone przez Joannę. Tag „Poszukiwaczka” użyty do mailingu ofertowego dla 24 starych kontaktów, więc nie jest już czystym wynikiem quizu. Do mailingów robić osobne tagi.
+- Quiz: zostaje (bez promocji), później jako ocieplenie po Szufladzie (mail po kilku dniach).
 
 - Zaktualizować tekst oferty (v1.1 → v3) i profil Wieloryba pod „czas na własną sprawę”.
 - Słownik klientki (fora).
