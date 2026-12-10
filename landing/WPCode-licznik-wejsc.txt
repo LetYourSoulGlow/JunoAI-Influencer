@@ -4,6 +4,7 @@
  * Liczy wyświetlenia stron, źródło (?src=…) i skąd ktoś przyszedł (Facebook, Google…).
  * Bez IP, bez ciasteczek, bez danych osobowych. Działa także przy cache LiteSpeed (liczy przez JS).
  * Podgląd: Kokpit → „Licznik wejść”.
+ * Od 10.12: także „Do którego miejsca czytają” (sekcje strony, czas, kliknięcie w formularz).
  */
 
 if ( ! defined( 'ABSPATH' ) ) { return; }
@@ -28,6 +29,24 @@ add_action( 'init', function () {
 	update_option( 'lysg_lw_wersja', '1', false );
 } );
 
+/* 1b. Tabela czytania (do którego miejsca dochodzą) */
+add_action( 'init', function () {
+	if ( get_option( 'lysg_lw_czyt' ) === '1' ) { return; }
+	global $wpdb;
+	require_once ABSPATH . 'wp-admin/includes/upgrade.php';
+	$t = $wpdb->prefix . 'lysg_czytanie';
+	$c = $wpdb->get_charset_collate();
+	dbDelta( "CREATE TABLE $t (
+		dzien date NOT NULL,
+		sciezka varchar(150) NOT NULL,
+		zrodlo varchar(40) NOT NULL DEFAULT '',
+		punkt varchar(70) NOT NULL,
+		ile int unsigned NOT NULL DEFAULT 0,
+		PRIMARY KEY  (dzien,sciezka,zrodlo,punkt)
+	) $c;" );
+	update_option( 'lysg_lw_czyt', '1', false );
+} );
+
 /* 2. Mały skrypt na każdej stronie (nie liczy Ciebie, gdy jesteś zalogowana) */
 add_action( 'wp_footer', function () {
 	if ( is_user_logged_in() || is_admin() || is_feed() || is_preview() ) { return; }
@@ -38,6 +57,25 @@ var m=location.search.match(/[?&]src=([a-z0-9_-]{1,40})/i),r=\'\';try{r=document
 if(r===location.hostname)r=\'\';var d=JSON.stringify({p:location.pathname,s:m?m[1]:\'\',r:r});
 if(navigator.sendBeacon){navigator.sendBeacon('.$u.',new Blob([d],{type:\'application/json\'}))}
 else{fetch('.$u.',{method:\'POST\',headers:{\'Content-Type\':\'application/json\'},body:d,keepalive:true})}}catch(e){}})();</script>';
+	/* Czytanie: tylko na stronach z sekcjami #p5k (strona 5 Kroków) */
+	$cz = wp_json_encode( home_url( '/?rest_route=/lysg/v1/czytanie' ) );
+	$js = <<<'JS'
+<script>(function(){try{
+var secs=document.querySelectorAll('#p5k section');if(!secs.length)return;
+var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];if(n&&n.type==='reload')return;
+var m=location.search.match(/[?&]src=([a-z0-9_-]{1,40})/i),s=m?m[1]:'',sent={};
+function wyslij(k){if(sent[k])return;sent[k]=1;var d=JSON.stringify({p:location.pathname,s:s,k:k});
+if(navigator.sendBeacon){navigator.sendBeacon(URL_CZ,new Blob([d],{type:'application/json'}))}
+else{fetch(URL_CZ,{method:'POST',headers:{'Content-Type':'application/json'},body:d,keepalive:true})}}
+wyslij('00 Weszła na stronę');
+function etyk(el,i){var h=el.querySelector('h1,h2');var t=h?h.textContent.replace(/\s+/g,' ').trim():'sekcja';return (i<9?'0':'')+(i+1)+' '+t.slice(0,60);}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){wyslij(e.target.getAttribute('data-lysg'));io.unobserve(e.target);}});},{rootMargin:'0px 0px -40% 0px'});
+secs.forEach(function(el,i){el.setAttribute('data-lysg',etyk(el,i));io.observe(el);});}
+var f=document.querySelector('#p5k form');if(f){f.addEventListener('focusin',function(){wyslij('F1 Kliknęła w formularz');});}
+var widz=0;setInterval(function(){if(document.visibilityState==='visible'){widz+=5;if(widz>=30)wyslij('T1 Na stronie 30 s+');if(widz>=120)wyslij('T2 Na stronie 2 min+');if(widz>=300)wyslij('T3 Na stronie 5 min+');}},5000);
+}catch(e){}})();</script>
+JS;
+	echo str_replace( 'URL_CZ', $cz, $js );
 }, 99 );
 
 /* 3. Odbiór wejścia */
@@ -67,6 +105,36 @@ add_action( 'rest_api_init', function () {
 			$wpdb->query( $wpdb->prepare(
 				"INSERT INTO $t (dzien,sciezka,zrodlo,ref,ile) VALUES (%s,%s,%s,%s,1) ON DUPLICATE KEY UPDATE ile=ile+1",
 				current_time( 'Y-m-d' ), $p, $s, $r
+			) );
+			return new WP_REST_Response( null, 204 );
+		},
+	) );
+} );
+
+/* 3b. Odbiór czytania */
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'lysg/v1', '/czytanie', array(
+		'methods'             => 'POST',
+		'permission_callback' => '__return_true',
+		'callback'            => function ( WP_REST_Request $q ) {
+			$ua = isset( $_SERVER['HTTP_USER_AGENT'] ) ? $_SERVER['HTTP_USER_AGENT'] : '';
+			if ( $ua === '' || preg_match( '/bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lighthouse|monitor/i', $ua ) ) {
+				return new WP_REST_Response( null, 204 );
+			}
+			$b = json_decode( $q->get_body(), true );
+			if ( ! is_array( $b ) ) { return new WP_REST_Response( null, 204 ); }
+			$p = isset( $b['p'] ) ? substr( (string) $b['p'], 0, 150 ) : '';
+			if ( $p === '' || $p[0] !== '/' || strpos( $p, '/wp-' ) === 0 ) { return new WP_REST_Response( null, 204 ); }
+			$p = strtolower( preg_replace( '#[^a-zA-Z0-9/_.-]#', '', rawurldecode( $p ) ) );
+			$s = isset( $b['s'] ) ? strtolower( preg_replace( '/[^a-z0-9_-]/i', '', substr( (string) $b['s'], 0, 40 ) ) ) : '';
+			$k = isset( $b['k'] ) ? (string) $b['k'] : '';
+			if ( ! preg_match( '/^(\d\d|F1|T[1-3]) /', $k ) ) { return new WP_REST_Response( null, 204 ); }
+			$k = mb_substr( preg_replace( '/[^\p{L}\p{N} .,?!:+\-–]/u', '', $k ), 0, 70 );
+			global $wpdb;
+			$t = $wpdb->prefix . 'lysg_czytanie';
+			$wpdb->query( $wpdb->prepare(
+				"INSERT INTO $t (dzien,sciezka,zrodlo,punkt,ile) VALUES (%s,%s,%s,%s,1) ON DUPLICATE KEY UPDATE ile=ile+1",
+				current_time( 'Y-m-d' ), $p, $s, $k
 			) );
 			return new WP_REST_Response( null, 204 );
 		},
@@ -114,5 +182,30 @@ function lysg_lw_strona() {
 	$tab( 'Źródło (?src=)', $zrodla, 'zrodlo', '(bez oznaczenia)' );
 	$tab( 'Skąd przyszli', $refy, 'ref', '(wpisany adres / aplikacja)' );
 	$tab( 'Dzień po dniu', $dzien, 'dzien', '' );
-	echo '</div></div>';
+	echo '</div>';
+	lysg_lw_czytanie( $od, $fs );
+	echo '</div>';
+}
+
+function lysg_lw_czytanie( $od, $fs ) {
+	global $wpdb;
+	$t = $wpdb->prefix . 'lysg_czytanie';
+	if ( $fs === '' ) {
+		echo '<p style="margin-top:22px;color:#666">„Do którego miejsca czytają”: wpisz wyżej stronę, np. <b>/5-krokow-do-swobody/</b>, i kliknij Pokaż.</p>';
+		return;
+	}
+	$w = $wpdb->prepare( 'dzien >= %s AND sciezka = %s', $od, $fs );
+	$rows = $wpdb->get_results( "SELECT punkt, SUM(ile) n, SUM(CASE WHEN zrodlo='fb-reklama' THEN ile ELSE 0 END) r FROM $t WHERE $w GROUP BY punkt ORDER BY punkt" );
+	echo '<div style="background:#fff;border:1px solid #e3d5c3;border-radius:10px;padding:14px 18px;margin-top:16px;max-width:900px"><h2 style="margin-top:0">Do którego miejsca czytają</h2>';
+	echo '<p style="color:#666;margin-top:0">Ile osób zobaczyło daną część strony (liczone od 10.12, bez Ciebie i bez odświeżeń).</p>';
+	if ( ! $rows ) { echo '<p>Brak danych – pojawią się po pierwszych wejściach.</p></div>'; return; }
+	$baza_n = 0; $baza_r = 0;
+	foreach ( $rows as $x ) { if ( strpos( $x->punkt, '00 ' ) === 0 ) { $baza_n = (int) $x->n; $baza_r = (int) $x->r; } }
+	$proc = function ( $v, $b ) { return $b > 0 ? round( 100 * $v / $b ) . '%' : '–'; };
+	echo '<table class="widefat striped"><thead><tr><th>Miejsce na stronie</th><th style="text-align:right">Wszystkie</th><th style="text-align:right">%</th><th style="text-align:right">Z reklamy</th><th style="text-align:right">%</th></tr></thead><tbody>';
+	foreach ( $rows as $x ) {
+		$bar = $baza_n > 0 ? min( 100, round( 100 * $x->n / $baza_n ) ) : 0;
+		echo '<tr><td>' . esc_html( $x->punkt ) . '<div style="height:4px;background:#c9a66b;width:' . $bar . '%;margin-top:4px;border-radius:2px"></div></td><td style="text-align:right"><b>' . (int) $x->n . '</b></td><td style="text-align:right">' . $proc( $x->n, $baza_n ) . '</td><td style="text-align:right">' . (int) $x->r . '</td><td style="text-align:right">' . $proc( $x->r, $baza_r ) . '</td></tr>';
+	}
+	echo '</tbody></table><p style="color:#888;font-size:12px">F1 = kliknęła w pole formularza (zaczęła wypełniać). T1–T3 = jak długo strona była otwarta na ekranie.</p></div>';
 }

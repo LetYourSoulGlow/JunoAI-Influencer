@@ -28,6 +28,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 ## Do zrobienia później
 
 - Systeme: posprzątać stare tagi (m.in. z kreacji). 10.12: automatyzacje kampanii wyłączone przez Joannę. Tag „Poszukiwaczka” użyty do mailingu ofertowego dla 24 starych kontaktów, więc nie jest już czystym wynikiem quizu. Do mailingów robić osobne tagi.
+- Karty do wydruku (pomysł 10.12, po walidacji): 3–4 kartki A4, ok. 24–30 kart w grupach Osoby / Obszary życia / To, co mnie trzyma i niesie. Do domu tylko „lekkie” karty; ciężkie (wykluczeni, nienarodzeni, zmarli) wyłącznie na sesji z Joanną. Własny wygląd, nie kopiować cudzych talii. Element value stacking.
+- Wyniki reklamy 10.12 (do wieczora): £3,82, 658 osób, 32 kliknięcia, 25 wejść (£0,15/wejście), CTR 4,4%. Licznik: 28 wejść z fb-reklama, 0 zgłoszeń. 10.12 dodany pomiar „Do którego miejsca czytają” (sekcje, czas, kliknięcie w formularz).
+- Hipoteza Joanny 10.12: z reklamy kobiety mogą oczekiwać gotowego produktu, a strona prosi o opinię → możliwe niedopasowanie. Do sprawdzenia danymi z czytania; ewentualny kolejny test: reklama z jasną ofertą (jedna zmiana naraz).
 - Quiz: zostaje (bez promocji), później jako ocieplenie po Szufladzie (mail po kilku dniach).
 
 - Zaktualizować tekst oferty (v1.1 → v3) i profil Wieloryba pod „czas na własną sprawę”.
