@@ -154,6 +154,9 @@ add_action( 'admin_menu', function () {
 function lysg_lw_strona() {
 	global $wpdb;
 	$t    = lysg_lw_tabela();
+	/* testy Claude'a (src=test-claude) nie wliczają się do wyników */
+	$wpdb->query( "DELETE FROM $t WHERE zrodlo = 'test-claude'" );
+	if ( get_option( 'lysg_lw_czyt' ) === '2' ) { $wpdb->query( "DELETE FROM {$wpdb->prefix}lysg_czytanie WHERE zrodlo = 'test-claude'" ); }
 	$dni  = isset( $_GET['dni'] ) ? max( 1, min( 365, (int) $_GET['dni'] ) ) : 7;
 	$od   = date( 'Y-m-d', strtotime( current_time( 'Y-m-d' ) . ' -' . ( $dni - 1 ) . ' days' ) );
 	$fs   = isset( $_GET['strona'] ) ? sanitize_text_field( wp_unslash( $_GET['strona'] ) ) : '';
