@@ -4,7 +4,7 @@
  * Liczy wyświetlenia stron, źródło (?src=…) i skąd ktoś przyszedł (Facebook, Google…).
  * Bez IP, bez ciasteczek, bez danych osobowych. Działa także przy cache LiteSpeed (liczy przez JS).
  * Podgląd: Kokpit → „Licznik wejść”.
- * Od 10.12: także „Do którego miejsca czytają” (sekcje strony, czas, kliknięcie w formularz).
+ * Od 10.12 (poprawka 11.12): także „Do którego miejsca czytają” (sekcje strony, czas, kliknięcie w formularz).
  */
 
 if ( ! defined( 'ABSPATH' ) ) { return; }
@@ -30,8 +30,7 @@ add_action( 'init', function () {
 } );
 
 /* 1b. Tabela czytania (do którego miejsca dochodzą) */
-add_action( 'init', function () {
-	if ( get_option( 'lysg_lw_czyt' ) === '1' ) { return; }
+function lysg_lw_czyt_utworz() {
 	global $wpdb;
 	require_once ABSPATH . 'wp-admin/includes/upgrade.php';
 	$t = $wpdb->prefix . 'lysg_czytanie';
@@ -44,7 +43,13 @@ add_action( 'init', function () {
 		ile int unsigned NOT NULL DEFAULT 0,
 		PRIMARY KEY  (dzien,sciezka,zrodlo,punkt)
 	) $c;" );
-	update_option( 'lysg_lw_czyt', '1', false );
+	if ( $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $t ) ) === $t ) {
+		update_option( 'lysg_lw_czyt', '2', false );
+	}
+}
+add_action( 'init', function () {
+	if ( get_option( 'lysg_lw_czyt' ) === '2' ) { return; }
+	lysg_lw_czyt_utworz();
 } );
 
 /* 2. Mały skrypt na każdej stronie (nie liczy Ciebie, gdy jesteś zalogowana) */
@@ -190,13 +195,16 @@ function lysg_lw_strona() {
 function lysg_lw_czytanie( $od, $fs ) {
 	global $wpdb;
 	$t = $wpdb->prefix . 'lysg_czytanie';
-	if ( $fs === '' ) {
-		echo '<p style="margin-top:22px;color:#666">„Do którego miejsca czytają”: wpisz wyżej stronę, np. <b>/5-krokow-do-swobody/</b>, i kliknij Pokaż.</p>';
+	if ( $fs === '' ) { $fs = '/5-krokow-do-swobody/'; }
+	if ( $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $t ) ) !== $t ) {
+		lysg_lw_czyt_utworz();
+		$ok = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $t ) ) === $t;
+		echo '<p style="margin-top:22px;color:#a00"><b>Do którego miejsca czytają:</b> ' . ( $ok ? 'tabela właśnie została utworzona – dane zaczną się zbierać od teraz.' : 'nie udało się utworzyć tabeli. Błąd bazy: ' . esc_html( $wpdb->last_error ) ) . '</p>';
 		return;
 	}
 	$w = $wpdb->prepare( 'dzien >= %s AND sciezka = %s', $od, $fs );
 	$rows = $wpdb->get_results( "SELECT punkt, SUM(ile) n, SUM(CASE WHEN zrodlo='fb-reklama' THEN ile ELSE 0 END) r FROM $t WHERE $w GROUP BY punkt ORDER BY punkt" );
-	echo '<div style="background:#fff;border:1px solid #e3d5c3;border-radius:10px;padding:14px 18px;margin-top:16px;max-width:900px"><h2 style="margin-top:0">Do którego miejsca czytają</h2>';
+	echo '<div style="background:#fff;border:1px solid #e3d5c3;border-radius:10px;padding:14px 18px;margin-top:16px;max-width:900px"><h2 style="margin-top:0">Do którego miejsca czytają: ' . esc_html( $fs ) . '</h2>';
 	echo '<p style="color:#666;margin-top:0">Ile osób zobaczyło daną część strony (liczone od 10.12, bez Ciebie i bez odświeżeń).</p>';
 	if ( ! $rows ) { echo '<p>Brak danych – pojawią się po pierwszych wejściach.</p></div>'; return; }
 	$baza_n = 0; $baza_r = 0;
