@@ -60,3 +60,18 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Licznik wejść (WPCode) aktywny od 8.12 wieczorem – Kokpit → „Licznik wejść”.
 - 9.12: mail rano (?src=mail), post po południu (?src=fb, ?src=fb-grupa). Wieczorem sprawdzamy licznik + zgłoszenia.
 - Jeśli słabo: reklama czwartek–piątek 10–11.12 (?src=fb-reklama), propozycja ok. £10/dzień – tylko po TAK i kwocie od Joanny.
+
+## 15.12 – test w grupie mam + decyzja o nazwie
+- Post z pytaniem w grupie mam (bez sprzedaży). Pierwsze komentarze (bez imion):
+  - K1: „wszystkim dookoła bardzo to odpowiada i jak czegoś nie zrobię, to są później bardzo zaskoczeni… czy jak tak nauczyłam wszystkich, że ja to zrobię, ja załatwię i ja dopilnuję…?”
+  - K1: „nie mam cierpliwości, aby czekać, aż ktoś inny wykona daną pracę… czekać i jeszcze przypominać i pamiętać za kogoś całkowicie mentalnie mnie wykańcza, więc robię sama”.
+  - K2 (przeciwny obraz, „po”): mówi mężowi 2–3 dni wcześniej, że wychodzi, nic nie ogarnia – „jest dorosły i jest ich ojcem”; „a ja się relaksuję”.
+- Decyzja Joanny: używamy tego, co już przetestowane na żywo – „Dobra, zostaw, ja to zrobię”. Pułapka dawnego bezpieczeństwa = nazwa źródła.
+- Drabina komunikatu:
+  - Rozpoznanie: „Dobra, zostaw, ja to zrobię”.
+  - Ból: łatwiej zrobić samej, niż ciągle prosić, czekać i przypominać.
+  - Konsekwencja: wszyscy przyzwyczaili się, że można na mnie liczyć. Tylko ja coraz rzadziej mam czas na własne życie.
+  - Mechanizm (hipoteza): pułapka dawnego bezpieczeństwa.
+  - Kierunek: nie muszę przestać być zaradna. Chcę móc decydować, kiedy i na co wykorzystuję swoją zaradność.
+- Hasło królowej (wersja Joanny): „Królową poznajemy po jej ruchach, a nie po koronie. ♛”
+- Propozycja: 5 dni wyzwania = ta drabina (d1 rozpoznanie i liczenie zdań „ja to zrobię”, d2 skąd reguła, d3 koszt, d4 nowy ruch, d5 ruch królowej).
