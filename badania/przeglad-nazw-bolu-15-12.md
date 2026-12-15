@@ -33,3 +33,12 @@ Szybki przegląd wyszukiwarką (kilka zapytań PL i EN), nie pełne badanie rynk
 - https://stan.store/BrionnaMorseCollectiveExperiences/p/coaching-7mx5suwk
 - https://stan.store/HealingwithHaile/p/the-family-blueprint-session
 - https://www.sarafisk.coach/
+
+## Dodatek: Dr Claire – „The Overfunctioning Reset” (https://dr-claire.com/the-overfunctioning-reset/)
+- 8 tygodni 1:1, cena niepodana, „Founding client spots available” – czyli też zbiera pierwsze klientki (jak Joanna). Cena $2,997 dotyczyła innej coachki.
+- Nagłówek: „Stop holding everything together. Start holding yourself.” + „You hold everything together. Who holds you?”
+- Objawy słowami klientki: „ta, do której wszyscy dzwonią, gdy coś się sypie”, „w domu ta, która wszystko pamięta, naprawia, niesie”, „mówisz sobie, że jest dobrze, że taka już jesteś”.
+- Przeformułowanie: „Overfunctioning to nie cecha charakteru. To wzorzec przetrwania. I kosztuje Cię więcej, niż myślisz.” (= pułapka dawnego bezpieczeństwa)
+- Proces w 3 etapach: mapujemy wzorzec (skąd, po co wtedy, ile kosztuje dziś) → przerywamy cykl → utrwalamy. Pasuje do Mapy Automatu / Nowego Ruchu.
+- FAQ „Czym to się różni od terapii?” – dobre dla Joanny (nie nazywa usług terapią).
+- Darmowa 30-min rozmowa „bez presji”, darmowy test zaufania do siebie, regularny blog na temat bólu.
