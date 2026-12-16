@@ -96,3 +96,14 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 ### 16.12 – poprawka kolorów (motyw Kadence)
 - Kadence nadpisywał kolory nagłówków (granat #1A202C) i wygląd przycisków. Cały CSS stron wyzwania jest teraz zamknięty w `#tr` (id na wrapperze) + reset bazowy, więc motyw już nie przebija.
 - Zaktualizowane wszystkie 6 stron (1911 opublikowana przez Joannę, 1912–1916 nadal szkice). Źródła: `wyzwanie/wp/*.txt`.
+
+## 16.12 – landing i płatność (opublikowane)
+- Landing: /twoj-ruch-zapisy/ (ID 1853), Stripe £6.99 → /twoj-ruch-dziekuje/ (ID 1929, formularz Systeme) → /twoj-ruch/.
+- Stopka o prawach autorskich na landingu i stronie Dziękuję. Snippet noindex: 1911–1916 + 1929.
+- Uwaga: cała strona ma noindex (prawdopodobnie Ustawienia → Czytanie).
+
+## Na 17.12
+1. 5 maili dziennych w Systeme (?src=wyzwanie-d1…d5) + grafiki nagłówków i przycisków w kolorach wyzwania (zamiast starych z poprzedniego wyzwania).
+2. Film z klipów Higgsfield (styl „drzwi”) – najpierw plan scen, potem kredyty.
+3. Proces (indywidualny) + link w dniu 5 (#TU-LINK-DO-ZAPISU).
+4. Opcjonalnie: krótki regulamin + checkbox w Stripe.
