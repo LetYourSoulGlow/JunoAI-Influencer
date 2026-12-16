@@ -86,3 +86,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Dzień 4: wyzwanie/Twoj_Ruch_Dzien_4.html – „Dział reklamacji” (nawiązanie do paragonu) → jedna karta do zmiany (posortowane wg czasu z dnia 3) → 5 figur = 5 ruchów (pionek: krok mniej, skoczek: poproś, goniec: oddaj całość, wieża: postój, król: nowa zasada; hetman zostaje na dzień 5) → konkret + kiedy → „Ulotka dołączona do nowego ruchu” (skutki uboczne) → zdanie na poczucie winy → karta „Mój nowy ruch” do zrzutu ekranu.
 - Dzień 5: wyzwanie/Twoj_Ruch_Dzien_5.html – jak poszedł ruch z dnia 4 → ruch królowej (figura z dnia 3, najmniejszy krok, data+godzina, zwalniane pole) → przycisk do kalendarza (.ics + Google, przypomnienie 30 min) → „Zapis Twojej partii” I–V → „Co dalej?” (metoda: ustawienia, pole, ciało; opisy DO SPRAWDZENIA przez Joannę) + przycisk-zaślepka #TU-LINK-DO-ZAPISU → prośba o odpowiedź mailem: największe odkrycie (= słowa klientek / opinie).
 - Insight 16.12: „nowa reguła gry, a nie błaganie o partnerstwo” – kierunek transformacji dla procesu.
+
+### 16.12 – strony wyzwania w WordPressie (SZKICE, publikuje Joanna)
+- 1911 /twoj-ruch/ (powitanie) · 1912 /twoj-ruch-dzien-1/ · 1913 /twoj-ruch-dzien-2/ · 1914 /twoj-ruch-dzien-3/ · 1915 /twoj-ruch-dzien-4/ · 1916 /twoj-ruch-dzien-5/
+- Treść: jeden blok „Własny HTML”. Kadence: bez tytułu, pełna szerokość, bez nagłówka i stopki motywu (ustawione).
+- Noindex NIE ustawiony (Jetpack odrzucił) – do ustawienia w wtyczce SEO.
+- Do podmiany: #TU-LINK-DO-ZAPISU (dzień 5).
