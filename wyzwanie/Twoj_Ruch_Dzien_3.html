@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#171310"><title>Twój ruch — Dzień III: Cena dotychczasowej gry | Let Your Soul Glow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#141110;--burgundy:#632238;--gold:#bca06d;--cream:#f5efe5;--paper:#faf7f1;--ink:#302620;--line:#d9ccba;--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.01}h2{font-size:clamp(2.8rem,5vw,4.6rem);letter-spacing:-.03em}img{display:block;width:100%;object-fit:cover}p+p{margin-top:1em}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1160px,calc(100% - 96px));margin:auto}.narrow{max-width:760px}.eyebrow{font-size:.69rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;line-height:1.5}.gold{color:var(--gold)}.muted{color:#756759}.section{padding:100px 0}
+.topbar{background:var(--black);color:var(--cream);border-bottom:1px solid #ffffff17}.topbar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}.brand{font-size:.78rem;letter-spacing:.17em;font-weight:700}.dots{display:flex;gap:8px;align-items:center;font-size:.7rem;letter-spacing:.12em;color:#a89a87}.dots i{width:30px;height:30px;border:1px solid #bca06d55;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal}.dots i.on{background:var(--gold);color:var(--black);border-color:var(--gold);font-weight:700}.dots i.was{border-color:var(--gold);color:var(--gold)}
+.hero{min-height:600px;position:relative;isolation:isolate;display:flex;align-items:center;background:var(--black);color:var(--cream);overflow:hidden}.hero img{position:absolute;inset:0;height:100%;z-index:-2;object-position:70% center}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141110 0%,#141110ed 25%,#1411108f 52%,#14111005 85%),linear-gradient(0deg,#141110a0,transparent 35%)}.hero-inner{padding:90px 0}.hero .eyebrow{display:inline-flex;align-items:center;gap:12px}.hero .eyebrow:before{content:"";width:29px;height:1px;background:var(--gold)}.hero h1{font-size:clamp(5rem,10vw,9.2rem);letter-spacing:-.06em;line-height:.8;margin:26px 0 30px}.hero h1 em{color:#d7ba83}.hero .tagline{font-family:var(--serif);font-style:italic;font-size:clamp(1.8rem,3vw,2.7rem);color:#ead5b2;line-height:1.12;max-width:580px;margin-bottom:20px}.hero .intro{max-width:470px;color:#e1d7cb}.button{display:inline-flex;align-items:center;gap:26px;padding:15px 25px;border:1px solid var(--gold);background:var(--gold);color:var(--black);font-size:.83rem;font-weight:700;text-decoration:none;margin-top:26px}.button:hover{background:#dfc79b}
+.light{background:var(--paper)}.light h2{color:var(--burgundy);margin:12px 0 22px}.quote{font-family:var(--serif);font-style:italic;font-size:clamp(2rem,3.6vw,3rem);color:var(--burgundy);line-height:1.15;border-left:1px solid #a98c5d;padding-left:24px;margin:26px 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chip{border:1px solid #cdb68b;background:#fff;padding:11px 18px;font-size:.9rem;color:var(--ink);text-align:left;line-height:1.4}.chip:hover{border-color:var(--burgundy)}.chip[aria-pressed=true]{background:var(--burgundy);border-color:var(--burgundy);color:#fff}.answer{margin-top:22px;padding:20px 24px;background:#eae0d1;border-left:2px solid #a78955;font-size:.97rem;display:none}.answer.show{display:block}
+.mycard{margin:26px 0 0;background:#fff;border:1px solid #cdb68b;padding:34px 34px 30px 64px;position:relative;box-shadow:0 18px 40px #51341e1c;max-width:560px;transform:rotate(-.8deg)}.mycard:before{content:"♙";position:absolute;left:24px;top:30px;color:#a98c5d;font-size:1.3rem}.mycard small{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#756759;margin-bottom:6px}.mycard p{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.15}
+.ownline{display:flex;gap:10px;margin-top:16px;max-width:560px}.ownline input{flex:1;padding:13px 14px;border:1px solid #cdb68b;background:#fff;font:inherit;font-size:.92rem}.ownline button{border:1px solid var(--burgundy);background:var(--burgundy);color:#fff;padding:0 18px;font-weight:700;font-size:.85rem}
+/* reguły – ciemna */
+.dark{background:var(--black);color:var(--cream)}.dark h2{margin:14px 0 22px}.dark .lead{color:#d1c5b6;max-width:640px}.dark .wink{color:#a89a87;font-style:italic;margin-top:14px;max-width:640px}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.rule{background:#1d1816;border:1px solid #bca06d45;color:#e8ddcf;padding:26px 22px 24px 48px;position:relative;font-family:var(--serif);font-size:1.5rem;line-height:1.2;text-align:left;transition:background .2s,border-color .2s,transform .2s}.rule:before{content:"♘";position:absolute;left:18px;top:24px;font-family:var(--sans);font-size:1.05rem;color:#bca06d90}.rule:hover{border-color:#bca06daa;transform:translateY(-2px)}.rule[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--gold)}.rule[aria-pressed=true]:before{color:var(--burgundy)}.rules-note{font-size:.8rem;color:#a89a87;margin-top:16px}.dark .ownline input{background:#1f1a18;border-color:#bca06d80;color:var(--cream)}.dark .ownline button{background:var(--gold);border-color:var(--gold);color:var(--black)}
+/* skąd */
+.steps{counter-reset:k}.step{border-top:1px solid var(--line);padding:42px 0 10px}.step h3{font-size:clamp(2rem,3.4vw,2.8rem);color:var(--burgundy);margin-bottom:10px}.step h3:before{counter-increment:k;content:counter(k,upper-roman)". ";color:#a98c5d;font-size:.6em;vertical-align:middle}.step textarea{width:100%;min-height:96px;margin-top:14px;padding:14px 16px;border:1px solid #cdb68b;background:#fff;font:inherit;font-size:.95rem;color:var(--ink);resize:vertical}.soft{font-size:.92rem;color:#756759;margin-top:8px}
+/* odkrycie */
+.reveal{background:var(--cream)}.reveal h2{color:var(--burgundy);margin:12px 0 26px}.name{font-family:var(--serif);font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:1.02;color:var(--burgundy);margin:30px 0 18px}.name em{color:#9a7a45}.summary{margin-top:44px;background:var(--black);color:var(--cream);padding:40px 40px 36px;position:relative;border:1px solid var(--gold);box-shadow:0 24px 50px #51341e33}.summary .eyebrow{color:var(--gold);margin-bottom:20px}.summary dl{margin:0;display:grid;grid-template-columns:200px 1fr;gap:14px 24px}.summary dt{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#a89a87;padding-top:6px}.summary dd{margin:0;font-family:var(--serif);font-size:1.7rem;line-height:1.2;color:#f1e4cf}.summary dd.empty{color:#7d7064;font-style:italic;font-size:1.3rem}
+.privacy{margin-top:38px;padding:18px 22px;background:#eae0d1;border-left:2px solid #a78955;font-size:.88rem}.saved{font-size:.78rem;color:#756759;margin-top:8px;min-height:1.2em}
+/* zamknięcie */
+.closing{position:relative;text-align:center;isolation:isolate;overflow:hidden;background:#211512;color:var(--cream)}.closing>img{position:absolute;inset:0;height:100%;z-index:-2;object-position:center 60%}.closing:before{position:absolute;inset:0;content:"";background:#141110e3;z-index:-1}.closing .wrap{max-width:760px;padding:100px 0}.closing h2{margin:16px 0 22px}.closing .q{font-family:var(--serif);font-style:italic;font-size:clamp(2.2rem,4.4vw,3.6rem);color:#e7cda2;line-height:1.12;margin:24px 0}.closing p{color:#ddd1c2}.next{margin:44px auto 0;border-top:1px solid #bca06d45;padding-top:34px;max-width:560px}.next h3{font-size:2.4rem;color:var(--cream);margin:10px 0 8px}.next p{font-size:.95rem;color:#cfc2b2}.signature{font-family:var(--serif);font-size:2.5rem;font-style:italic;color:#d8bd87;margin-top:34px}
+.foot{background:var(--black);color:#bfb1a0;text-align:center;padding:26px;font-size:.75rem;letter-spacing:.06em;border-top:1px solid #bca06d35}.foot button{background:none;border:0;color:#8e8170;text-decoration:underline;font-size:.72rem;margin-top:8px;letter-spacing:0}
+@media(max-width:850px){.wrap{width:calc(100% - 52px)}.section{padding:76px 0}.rules{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.wrap{width:calc(100% - 40px)}.topbar .wrap{min-height:62px}.brand{font-size:.66rem;letter-spacing:.12em}.dots{gap:4px}.dots i{width:24px;height:24px;font-size:.6rem}.dots em{display:none}.hero{display:block;min-height:0}.hero img{height:290px}.hero:before{background:linear-gradient(0deg,#141110 0%,#141110 50%,#141110e8 60%,#14111000 88%)}.hero-inner{padding:220px 0 50px}.hero h1{font-size:clamp(4.3rem,17vw,5.6rem);margin:18px 0 22px}.hero .tagline{font-size:1.9rem}.section{padding:58px 0}h2{font-size:3rem}.rules{grid-template-columns:1fr;gap:10px}.rule{font-size:1.4rem;padding:20px 18px 18px 46px}.rule:before{top:19px}.mycard{padding:28px 22px 24px 52px}.mycard:before{left:18px;top:26px}.summary{padding:28px 22px}.summary dl{grid-template-columns:1fr;gap:4px}.summary dd{margin-bottom:12px}.closing .wrap{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.dots i.was{border-color:var(--gold);color:var(--gold)}
+.ledger{margin-top:36px;border-top:1px solid #bca06d40}.lrow{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid #bca06d30}.lrow p{font-family:var(--serif);font-size:1.45rem;line-height:1.2;color:#efe4d4}.mins{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.min{border:1px solid #bca06d60;background:transparent;color:#d7c9b6;padding:7px 11px;font-size:.78rem;min-width:52px}.min:hover{border-color:var(--gold)}.min[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--black);font-weight:700}
+.total{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tbox{border:1px solid #bca06d55;padding:22px 22px 20px;background:#1d1816}.tbox b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;color:#e7cda2}.tbox span{font-size:.82rem;color:#bfb1a0;line-height:1.45;display:block;margin-top:8px}.compare{margin-top:22px;color:#cfc2b2;font-style:italic;max-width:680px}
+.multi .chip[aria-pressed=true]{background:var(--burgundy);color:#fff}
+.receipt{margin:40px auto 0;max-width:430px;background:#fffdf8;color:#2b2420;font-family:"Courier New",Courier,monospace;font-size:.86rem;line-height:1.55;padding:34px 30px 40px;position:relative;box-shadow:0 26px 50px #51341e33;transform:rotate(.6deg)}.receipt:after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:linear-gradient(-45deg,transparent 8px,#fffdf8 0) 0 0/16px 12px,linear-gradient(45deg,transparent 8px,#fffdf8 0) 0 0/16px 12px}.receipt h4{margin:0 0 4px;text-align:center;font-size:1rem;letter-spacing:.2em}.receipt .c{text-align:center}.receipt hr{border:0;border-top:1px dashed #8b7d70;margin:14px 0}.receipt .r{display:flex;justify-content:space-between;gap:16px}.receipt .r span:last-child{text-align:right;white-space:nowrap}.receipt .r.wrap2 span:last-child{white-space:normal}.receipt .sum{font-weight:700;font-size:1rem}.receipt .small{font-size:.74rem;color:#6e6259}
+.good{margin-top:46px;padding:28px 30px;background:#fff;border:1px solid var(--line);border-left:2px solid var(--burgundy)}.good .pull{font-family:var(--serif);font-style:italic;font-size:clamp(1.7rem,2.8vw,2.3rem);color:var(--burgundy);line-height:1.15;margin-top:14px}
+@media(max-width:600px){.lrow{grid-template-columns:1fr;gap:10px}.lrow p{font-size:1.3rem}.mins{justify-content:flex-start}.total{grid-template-columns:1fr}.receipt{padding:28px 20px 34px;font-size:.8rem}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><div class="brand">LET YOUR SOUL GLOW</div><div class="dots" aria-label="Dzień 3 z 5"><em style="font-style:normal;margin-right:6px">Twój ruch</em><i class="was">I</i><i class="was">II</i><i class="on">III</i><i>IV</i><i>V</i></div></div></header>
+<main>
+<section class="hero">
+<img src="https://letyoursoulglow.net/wp-content/uploads/2026/12/twoj-ruch-dzien3-cena.webp" alt="Szachownica wypełniona blisko ustawionymi figurami" fetchpriority="high">
+<div class="wrap hero-inner">
+<div class="eyebrow gold">Dzień III z V</div>
+<h1>Cena <em>gry.</em></h1>
+<p class="tagline">Co tak naprawdę tracisz, kiedy ciągle oszczędzasz czas innych?</p>
+<p class="intro">Każda figura zajmuje jakieś pole. Kiedy plansza jest pełna cudzych spraw, Twoje własne nie mają gdzie stanąć. Dziś policzymy, ile kosztuje dotychczasowa gra. Bez kalkulatora grozy, obiecuję.</p>
+<a class="button" href="#wczoraj">Zaczynamy <span aria-hidden="true">↓</span></a>
+</div></section>
+
+<section class="section light" id="wczoraj"><div class="wrap narrow">
+<div class="eyebrow muted">Wracamy do wczoraj</div>
+<h2>Twoja reguła</h2>
+<div id="ruleBox"></div>
+<p style="margin-top:30px">Udało Ci się wczoraj przyłapać ją na gorącym uczynku?</p>
+<div class="chips" id="ahaChips" role="group" aria-label="Wczorajsze zadanie">
+<button class="chip" data-v="0">Tak, kilka razy. Jest wszędzie</button><button class="chip" data-v="1">Raz, ale wyraźnie</button><button class="chip" data-v="2">Ukrywała się przez cały dzień</button><button class="chip" data-v="3">Złapałam się na tym, że chcę ją zrobić za kogoś</button>
+</div>
+<div class="answer" id="ahaOdp" aria-live="polite"></div>
+</div></section>
+
+<section class="section dark"><div class="wrap">
+<div class="narrow"><div class="eyebrow gold">Ćwiczenie 1</div><h2>Rachunek tygodnia</h2>
+<p class="lead">Oto karty, które w dniu 1 położyłaś na pierwszym polu: rzeczy, które robisz, zanim ktokolwiek poprosi. Przy każdej zaznacz, ile mniej więcej zajmuje Ci tygodniowo. Szacunkowo. Nikt tu nie sprawdza z zegarkiem w ręku.</p>
+<p class="wink">Wliczamy też czas, kiedy o tym myślisz. Pamiętanie to także praca, tylko nikt za nią nie płaci.</p></div>
+<div class="ledger" id="ledger"></div>
+<div class="total" id="total"></div>
+<p class="compare" id="compare"></p>
+</div></section>
+
+<section class="section light"><div class="wrap narrow">
+<div class="eyebrow muted">Ćwiczenie 2</div>
+<h2>Nie tylko czas</h2>
+<p>Czas to tylko jedna część rachunku. Co jeszcze płacisz za to, że wszystko działa? Zaznacz wszystko, co do Ciebie pasuje.</p>
+<div class="chips multi" id="koszty" role="group" aria-label="Koszty">
+<button class="chip">Zmęczenie wieczorem</button><button class="chip">Głowa pełna list</button><button class="chip">Irytacja, że nikt tego nie zauważa</button><button class="chip">Brak czasu na moje pasje</button><button class="chip">Inni nie uczą się samodzielności</button><button class="chip">Poczucie, że jestem od wszystkiego</button><button class="chip">Odkładane zdrowie i wizyty u lekarza</button><button class="chip">Mniej lekkości w relacjach</button><button class="chip">Trudno mi odpocząć, nawet kiedy mogę</button>
+</div>
+
+<div class="step" style="border-top:1px solid var(--line);padding-top:42px;margin-top:50px">
+<div class="eyebrow muted">Ćwiczenie 3</div>
+<h2 style="margin-top:12px">Odłożona figura</h2>
+<p>Na brzegu każdej planszy leżą figury, które czekają na swoją kolej. U Ciebie też. Co od dawna czeka na „kiedyś”?</p>
+<div class="chips" id="odlozona" role="group" aria-label="Odłożona figura">
+<button class="chip">Kurs albo nauka czegoś nowego</button><button class="chip">Pasja, na którą nie ma czasu</button><button class="chip">Ruch, sport, basen</button><button class="chip">Spotkanie z przyjaciółką</button><button class="chip">Porządny sen</button><button class="chip">Książka, która czeka na półce</button><button class="chip">Własny projekt albo biznes</button><button class="chip">Podróż, choćby krótka</button><button class="chip">Chwila tylko dla mnie, bez planu</button>
+</div>
+<textarea id="odlTxt" placeholder="Napisz własnymi słowami, co to jest. Im konkretniej, tym lepiej. Do tej figury wrócimy w dniu 5." style="width:100%;min-height:96px;margin-top:16px;padding:14px 16px;border:1px solid #cdb68b;background:#fff;font:inherit;font-size:.95rem;color:var(--ink);resize:vertical"></textarea>
+<div class="saved" id="saved" aria-live="polite"></div>
+</div>
+</div></section>
+
+<section class="section reveal"><div class="wrap narrow">
+<div class="eyebrow muted">Podsumowanie</div>
+<h2>Twój rachunek</h2>
+<p>Zaradne kobiety rzadko dostają rachunek za swoją zaradność. Dlatego wystawiłyśmy go same.</p>
+<div class="receipt" id="receipt" aria-live="polite"></div>
+<div class="good">
+<p><strong>Ten rachunek nie jest po to, żebyś poczuła się winna.</strong> Część tych spraw naprawdę chcesz robić i to jest Twój wybór. Wtedy płacisz chętnie i to jest w porządku.</p>
+<p>Ale dobrze wiedzieć, ile kosztuje gra, zanim zdecydujesz, czy chcesz ją dalej prowadzić w ten sam sposób.</p>
+<p class="pull">Dobra wiadomość: tego rachunku nie musisz płacić w nieskończoność.</p>
+</div>
+<div class="privacy">🔒 Twoje odpowiedzi zapisują się tylko na tym urządzeniu, w tej przeglądarce. Nikt ich nie widzi, także ja.</div>
+</div></section>
+
+<section class="closing"><img src="https://letyoursoulglow.net/wp-content/uploads/2026/12/twoj-ruch-dzien3-cena.webp" alt="" aria-hidden="true" loading="lazy"><div class="wrap">
+<div class="eyebrow gold">Zadanie na dziś</div>
+<h2>Sprawdź cenę przed zakupem</h2>
+<p>Kiedy dziś zechcesz coś przejąć, zatrzymaj się na moment i zapytaj:</p>
+<p class="q">„Ile mnie to będzie kosztować? I czy chcę za to zapłacić?”</p>
+<p>Czasem odpowiedź brzmi „tak” i wtedy płać z przyjemnością. Czasem okaże się, że cena jest za wysoka. Tylko proszę, nie wystawiaj jeszcze faktury domownikom. Na to przyjdzie czas.</p>
+<div class="next"><div class="eyebrow gold">Jutro · Dzień IV</div><h3>Nowy ruch</h3><p>A co, jeśli istnieje jeszcze trzecia możliwość? Link znajdziesz jutro w swojej skrzynce.</p></div>
+<div class="signature">Do jutra, Joanna</div>
+</div></section>
+</main>
+<footer class="foot">LET YOUR SOUL GLOW · Joanna Dorobisz<br><button id="reset">Wyczyść moje odpowiedzi z dnia 3 z tego urządzenia</button></footer>
+
+<script>
+(function(){
+var KEY='twojRuch';
+var KARTY=['Pamiętam o urodzinach i prezentach w całej rodzinie.','Przed wyjściem z koleżankami gotuję obiad na zapas.','Pakuję wszystkich na wyjazd, łącznie z ładowarkami.','Poprawiam po kimś zmywanie albo złożone pranie.','Pilnuję wizyt u lekarza, szczepień i zebrań w szkole.','Planuję, co będzie na obiad przez cały tydzień.','Dzwonię do GP, szkoły albo urzędu w imieniu innych.','Tłumaczę innym listy, rozmowy i formularze.','Kupuję mleko, papier i proszek, zanim się skończą.','Pilnuję, żeby rachunki były zapłacone na czas.','W pracy biorę zadanie, bo „szybciej zrobię sama”.','Przypominam innym o ich własnych sprawach.','Organizuję święta: zakupy, menu, prezenty, sprzątanie.','Słucham problemów innych, nawet gdy sama ledwo stoję.','Wiem, gdzie w domu leży każda rzecz. „Mamo, gdzie jest…?”','Sprzątam przed przyjściem gości, choć nikt tego nie oczekuje.'];
+var MIN=[0,5,15,30,60,120,240];var MINL=['0','5 min','15 min','30 min','1 h','2 h','4 h+'];
+var AHA=['Reguły lubią być wszędzie. To dobrze, że ją widzisz. Dziś sprawdzimy, ile kosztuje jej obecność.','Jeden wyraźny raz wystarczy. Kiedy raz zobaczysz regułę w akcji, trudno ją potem przeoczyć.','Sprytna bestia. Reguły najlepiej czują się wtedy, kiedy nikt na nie nie patrzy. Spróbujemy z innej strony: przez rachunek.','To bardzo ważne zauważenie. Złapałaś regułę przed ruchem, a nie po nim. Tak właśnie wygląda pierwszy krok.'];
+var st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+var d1=st.d1||{},d2=st.d2||{},d=st.d3=st.d3||{};d.min=d.min||{};d.koszty=d.koszty||[];
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}var s=$('saved');if(s){s.textContent='Zapisane na tym urządzeniu.';clearTimeout(save.t);save.t=setTimeout(function(){s.textContent=''},2000)}}
+function $(i){return document.getElementById(i)}
+function esc(t){var e=document.createElement('span');e.textContent=t;return e.innerHTML}
+// reguła z wczoraj
+var reg=(d2.reguly&&d2.reguly[0])||'';
+$('ruleBox').innerHTML=reg?'<p>Wczoraj wybrałaś regułę, która leży pod Twoją kartą:</p><div class="mycard"><small>Twoja reguła</small><p>„'+esc(reg.replace(/\.$/,''))+'”</p></div>':'<p>Nie widzę tu Twojej reguły z wczoraj. Może robiłaś ćwiczenie na innym urządzeniu. Nic nie szkodzi. Przypomnij ją sobie w myślach, a jeśli nie masz jej pod ręką, weź na dziś tę: <em>„Lepiej zrobić samej, niż się prosić”.</em></p>';
+var ac=$('ahaChips').querySelectorAll('.chip');
+function showAha(){ac.forEach(function(c){c.setAttribute('aria-pressed',String(d.aha===+c.dataset.v))});if(d.aha!=null){$('ahaOdp').textContent=AHA[d.aha];$('ahaOdp').classList.add('show')}}
+ac.forEach(function(c){c.addEventListener('click',function(){d.aha=+c.dataset.v;save();showAha()})});showAha();
+// karty z dnia 1
+var all=KARTY.concat(d1.wlasne||[]),mine=[];
+if(d1.karty){all.forEach(function(t,i){if(d1.karty[i]==='a')mine.push(t)})}
+var fallback=false;if(!mine.length){mine=KARTY.slice(0,8);fallback=true}
+function renderLedger(){
+ var L=$('ledger');L.innerHTML=fallback?'<p style="color:#a89a87;padding:16px 0;font-size:.9rem">Nie widzę Twojej planszy z dnia 1, więc pokazuję kilka przykładowych kart. Przy tych, których nie robisz, zostaw „0”.</p>':'';
+ mine.forEach(function(t){var r=document.createElement('div');r.className='lrow';r.innerHTML='<p>'+esc(t)+'</p><div class="mins"></div>';var m=r.querySelector('.mins');
+  MIN.forEach(function(v,j){var b=document.createElement('button');b.className='min';b.textContent=MINL[j];b.setAttribute('aria-pressed',String(d.min[t]===v));b.addEventListener('click',function(){d.min[t]=v;save();renderLedger();renderAll()});m.appendChild(b)});L.appendChild(r)});
+}
+function sum(){var s=0,n=0;mine.forEach(function(t){if(d.min[t]!=null){s+=d.min[t];n++}});return {m:s,n:n}}
+function fmtH(m){var h=m/60;return h<1?Math.round(m)+' min':(Math.round(h*10)/10).toString().replace('.',',')+' h'}
+function renderTotal(){
+ var s=sum(),y=s.m*52/60,days=Math.round(y/8);
+ if(!s.n){$('total').innerHTML='';$('compare').textContent='Zaznacz czas przy kartach, a tutaj pojawi się Twój rachunek.';return}
+ $('total').innerHTML='<div class="tbox"><b>'+fmtH(s.m)+'</b><span>tygodniowo na sprawy, o które nikt nie poprosił</span></div><div class="tbox"><b>'+Math.round(y)+' h</b><span>w ciągu roku</span></div><div class="tbox"><b>'+days+'</b><span>pełnych dni pracy po 8 godzin. Bez urlopu i bez premii.</span></div>';
+ var books=Math.round(y/7),swims=Math.round(y);
+ $('compare').textContent=y<5?'Niewiele. Może Twoja plansza ma już sporo wolnych pól. Albo karty z dnia 1 nie oddają wszystkiego, co robisz.':'Dla porównania: w tym czasie można by przeczytać około '+books+' książek, zrobić kurs, który od lat czeka, albo pójść na basen '+swims+' razy. Nie twierdzę, że trzeba. Mówię tylko, że można by.';
+}
+// koszty
+function multi(){var cs=$('koszty').querySelectorAll('.chip');cs.forEach(function(c){var t=c.textContent;c.setAttribute('aria-pressed',String(d.koszty.indexOf(t)>=0));c.onclick=function(){var i=d.koszty.indexOf(t);if(i>=0)d.koszty.splice(i,1);else d.koszty.push(t);save();multi();renderReceipt()}})}
+// odłożona
+function odl(){var cs=$('odlozona').querySelectorAll('.chip');cs.forEach(function(c){c.setAttribute('aria-pressed',String(d.odlozona===c.textContent));c.onclick=function(){d.odlozona=c.textContent;save();odl();renderReceipt()}})}
+var tt;$('odlTxt').value=d.odlozonaTxt||'';$('odlTxt').addEventListener('input',function(){d.odlozonaTxt=this.value;clearTimeout(tt);tt=setTimeout(function(){save();renderReceipt()},500)});
+// paragon
+function renderReceipt(){
+ var s=sum(),y=Math.round(s.m*52/60),today=new Date().toLocaleDateString('pl-PL');
+ var h='<h4>PARAGON</h4><div class="c small">Gra dotychczasowa sp. z o.o.<br>Plansza: Twoje życie · '+today+'</div><hr>';
+ h+='<div class="r"><span>Sprawy, o które nikt nie prosił</span><span>'+(s.n?fmtH(s.m)+'/tydz.':'—')+'</span></div>';
+ h+='<div class="r"><span>W skali roku</span><span>'+(s.n?y+' h':'—')+'</span></div>';
+ d.koszty.forEach(function(k){h+='<div class="r"><span>'+esc(k)+'</span><span>wliczone</span></div>'});
+ h+='<hr><div class="r wrap2"><span>Odłożone na „kiedyś”</span><span>'+esc(d.odlozonaTxt||d.odlozona||'—')+'</span></div><hr>';
+ h+='<div class="r"><span>Rabat za perfekcję</span><span>0,00</span></div><div class="r"><span>Podziękowania</span><span>brak w magazynie</span></div><div class="r"><span>Napiwek od domowników</span><span>w realizacji</span></div><hr>';
+ h+='<div class="r sum"><span>DO ZAPŁATY</span><span>Twój czas</span></div><hr><div class="c small">Zwroty i reklamacje przyjmujemy<br>od dnia IV. Prosimy zachować paragon.</div>';
+ $('receipt').innerHTML=h;
+}
+function renderAll(){renderTotal();renderReceipt()}
+$('reset').addEventListener('click',function(){if(confirm('Usunąć Twoje odpowiedzi z dnia 3 z tego urządzenia?')){delete st.d3;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}location.reload()}});
+renderLedger();multi();odl();renderAll();
+})();
+</script>
+</body></html>
