@@ -92,3 +92,7 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Treść: jeden blok „Własny HTML”. Kadence: bez tytułu, pełna szerokość, bez nagłówka i stopki motywu (ustawione).
 - Noindex NIE ustawiony (Jetpack odrzucił) – do ustawienia w wtyczce SEO.
 - Do podmiany: #TU-LINK-DO-ZAPISU (dzień 5).
+
+### 16.12 – poprawka kolorów (motyw Kadence)
+- Kadence nadpisywał kolory nagłówków (granat #1A202C) i wygląd przycisków. Cały CSS stron wyzwania jest teraz zamknięty w `#tr` (id na wrapperze) + reset bazowy, więc motyw już nie przebija.
+- Zaktualizowane wszystkie 6 stron (1911 opublikowana przez Joannę, 1912–1916 nadal szkice). Źródła: `wyzwanie/wp/*.txt`.
