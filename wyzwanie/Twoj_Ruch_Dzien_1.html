@@ -21,7 +21,7 @@
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}.col{border:1px solid #bca06d40;min-height:160px;padding:16px}.col h3{font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#a89a87;margin-bottom:12px;display:flex;justify-content:space-between}.col h3 span{color:var(--cream)}.col.a{border-color:#bca06d99;background:#bca06d12}.col.a h3{color:#e7cda2}.pill{display:block;width:100%;text-align:left;background:#ffffff0d;border:0;border-left:2px solid #bca06d70;color:#e0d5c7;padding:8px 10px;margin-bottom:7px;font-size:.82rem;line-height:1.4}.pill:hover{background:#ffffff1a}.col.a .pill{border-left-color:var(--gold);color:#f5efe5}.hint{font-size:.75rem;color:#8e8170;margin-top:12px;text-align:center}
 /* wynik */
 .result{background:var(--paper);display:none}.result.show{display:block}.result h2{color:var(--burgundy);margin:12px 0 26px}.score{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;margin-bottom:30px}.big{font-family:var(--serif);font-size:clamp(5rem,10vw,8rem);line-height:.9;color:var(--burgundy)}.big small{font-size:.32em;color:#756759;display:block;font-style:italic;margin-top:6px}.bar{height:10px;display:flex;background:#e7ddcd;margin:8px 0 6px}.bar span{display:block;height:100%}.bar .ba{background:var(--burgundy)}.bar .bb{background:var(--gold)}.bar .bc{background:#cfc2ae}.barleg{font-size:.78rem;color:#756759;display:flex;gap:18px;flex-wrap:wrap}.barleg i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:middle}.reading{font-size:1.02rem;max-width:680px}.reading .pull{font-family:var(--serif);font-style:italic;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.15;color:var(--burgundy);margin:24px 0}
-.pick h3{font-size:clamp(2rem,3.4vw,2.8rem);color:var(--burgundy);margin:56px 0 10px;border-top:1px solid var(--line);padding-top:46px}.pick .chips .chip{text-align:left}.pick textarea{width:100%;min-height:120px;margin-top:14px;padding:16px;border:1px solid #cdb68b;background:#fff;font:inherit;font-size:.95rem;color:var(--ink);resize:vertical}.saved{font-size:.78rem;color:#756759;margin-top:8px;min-height:1.2em}.privacy{margin-top:38px;padding:18px 22px;background:#eae0d1;border-left:2px solid #a78955;font-size:.88rem}
+.pick h3{font-size:clamp(2rem,3.4vw,2.8rem);color:var(--burgundy);margin:56px 0 10px;border-top:1px solid var(--line);padding-top:46px}.pick .chips .chip{text-align:left}.pick textarea{width:100%;min-height:120px;margin-top:14px;padding:16px;border:1px solid #cdb68b;background:#fff;font:inherit;font-size:.95rem;color:var(--ink);resize:vertical}.saved{font-size:.78rem;color:#756759;margin-top:8px;min-height:1.2em}.done .wink{font-family:var(--sans);font-size:.92rem;color:#bfb1a0;font-style:italic;max-width:480px;margin:10px auto 0;line-height:1.6}.nottest{margin-top:34px;padding:28px 30px;background:#fff;border:1px solid var(--line);border-left:2px solid var(--burgundy)}.nottest .pull{font-family:var(--serif);font-style:italic;font-size:clamp(1.7rem,2.8vw,2.3rem);color:var(--burgundy);line-height:1.15;margin-top:16px}.privacy{margin-top:38px;padding:18px 22px;background:#eae0d1;border-left:2px solid #a78955;font-size:.88rem}
 /* zamknięcie */
 .closing{position:relative;text-align:center;isolation:isolate;overflow:hidden;background:#211512;color:var(--cream)}.closing>img{position:absolute;inset:0;height:100%;z-index:-2;object-position:center 60%}.closing:before{position:absolute;inset:0;content:"";background:#141110e0;z-index:-1}.closing .wrap{max-width:760px;padding:100px 0}.closing h2{margin:16px 0 22px}.closing .quote{font-family:var(--serif);font-style:italic;font-size:clamp(2.3rem,4.6vw,4rem);color:#e7cda2;line-height:1.1;margin:24px 0}.closing p{color:#ddd1c2}.next{margin:44px auto 0;border-top:1px solid #bca06d45;padding-top:34px;max-width:560px}.next h3{font-size:2.4rem;color:var(--cream);margin:10px 0 8px}.next p{font-size:.95rem;color:#cfc2b2}.signature{font-family:var(--serif);font-size:2.5rem;font-style:italic;color:#d8bd87;margin-top:34px}
 .foot{background:var(--black);color:#bfb1a0;text-align:center;padding:26px;font-size:.75rem;letter-spacing:.06em;border-top:1px solid #bca06d35}.foot button{background:none;border:0;color:#8e8170;text-decoration:underline;font-size:.72rem;margin-top:8px;letter-spacing:0}
@@ -59,9 +59,9 @@
 <div class="narrow"><div class="eyebrow gold">Ćwiczenie</div><h2>Twoja plansza</h2>
 <p class="lead">Za chwilę zobaczysz karty z codziennymi sytuacjami. Przy każdej wybierz, gdzie u Ciebie stoi. Nie zastanawiaj się długo. Pierwsza odpowiedź zwykle jest najbardziej prawdziwa.</p></div>
 <div class="legend">
-<div class="a"><b>Robię, zanim ktoś poprosi</b>Nikt nie musi mówić ani słowa. Po prostu to robisz.</div>
+<div class="a"><b>Robię, zanim ktoś poprosi</b>Nikt nie musi mówić ani słowa. Czasem nikt nawet nie wie, że było coś do zrobienia.</div>
 <div><b>Robię, kiedy ktoś poprosi</b>Działasz, ale dopiero gdy ktoś o to zapyta.</div>
-<div><b>Nie moje pole</b>Robi to ktoś inny albo ta sytuacja Cię nie dotyczy.</div>
+<div><b>Nie moja działka</b>Zajmuje się tym ktoś inny albo ta sytuacja mnie nie dotyczy.</div>
 </div>
 <div class="deck" id="deck">
 <div class="count" id="count"></div>
@@ -69,25 +69,26 @@
 <div class="moves" id="moves">
 <button class="move a" data-c="a">Robię, zanim ktoś poprosi</button>
 <button class="move" data-c="b">Robię, kiedy ktoś poprosi</button>
-<button class="move" data-c="c">Nie moje pole</button>
+<button class="move" data-c="c">Nie moja działka</button>
 </div>
-<div class="done" id="done"><p>Wszystkie karty leżą na planszy.</p><a class="button" href="#wynik">Zobacz swoją pozycję <span aria-hidden="true">↓</span></a></div>
+<div class="done" id="done"><p>Wszystkie karty leżą na planszy.</p><p class="wink">Jeżeli większość kart trafiła na pierwsze pole, nie martw się. Nie przyznamy Ci dodatkowych obowiązków w nagrodę za ten wynik.</p><a class="button" href="#wynik">Zobacz swoją pozycję <span aria-hidden="true">↓</span></a></div>
 <div class="deck-tools"><button class="link" id="undo">Cofnij ostatni ruch</button><button class="link" id="ownToggle">Dodaj własną kartę</button></div>
 <div class="own" id="own"><input id="ownText" maxlength="90" placeholder="Np. Pamiętam o lekach mamy"><button id="ownAdd">Dodaj</button></div>
 </div>
 <div class="cols">
 <div class="col a"><h3>Zanim ktoś poprosi <span id="na">0</span></h3><div id="ca"></div></div>
 <div class="col"><h3>Kiedy ktoś poprosi <span id="nb">0</span></h3><div id="cb"></div></div>
-<div class="col"><h3>Nie moje pole <span id="nc">0</span></h3><div id="cc"></div></div>
+<div class="col"><h3>Nie moja działka <span id="nc">0</span></h3><div id="cc"></div></div>
 </div>
-<p class="hint">Zmieniłaś zdanie? Kliknij kartę na planszy, a przesunie się na następne pole.</p>
+<p class="hint">Zmieniłaś zdanie? Kliknij kartę na planszy, a przesunie się na następne pole. Karty nie obrażają się o przeprowadzki.</p>
 </div></section>
 
 <section class="section result" id="wynik"><div class="wrap narrow">
 <div class="eyebrow muted">Twoja pozycja</div>
 <h2>Tak dziś wygląda Twoja plansza</h2>
-<div class="score"><div class="big" id="bigNum">0<small>z 0</small></div><div><p><strong>Tyle spraw bierzesz na siebie, zanim ktokolwiek zdąży o nie poprosić.</strong></p><div class="bar" id="bar"></div><div class="barleg"><span><i style="background:var(--burgundy)"></i>zanim ktoś poprosi</span><span><i style="background:var(--gold)"></i>kiedy ktoś poprosi</span><span><i style="background:#cfc2ae"></i>nie moje pole</span></div></div></div>
+<div class="score"><div class="big" id="bigNum">0<small>z 0</small></div><div><p><strong>Tyle spraw bierzesz na siebie, zanim ktokolwiek zdąży o nie poprosić.</strong></p><div class="bar" id="bar"></div><div class="barleg"><span><i style="background:var(--burgundy)"></i>zanim ktoś poprosi</span><span><i style="background:var(--gold)"></i>kiedy ktoś poprosi</span><span><i style="background:#cfc2ae"></i>nie moja działka</span></div></div></div>
 <div class="reading" id="reading"></div>
+<div class="nottest"><p><strong>To nie test, w którym można otrzymać zły wynik.</strong> Niektóre z tych rzeczy robisz, bo chcesz. Inne dlatego, że naprawdę należą do Twoich obowiązków.</p><p>Ale być może są wśród nich również takie, których nigdy nie musiałaś przejmować.</p><p class="pull" style="margin-bottom:0">Jutro przyjrzymy się właśnie im.</p></div>
 <div class="pick">
 <h3>Jedna karta do jutra</h3>
 <p>Spójrz na karty, które robisz, zanim ktoś poprosi. Która z nich najbardziej Ci dziś ciąży? Wybierz jedną. Jutro do niej wrócimy.</p>
@@ -102,9 +103,10 @@
 <section class="closing"><img src="https://letyoursoulglow.net/wp-content/uploads/2026/12/twoj-ruch-dzien1-pozycja.webp" alt="" aria-hidden="true" loading="lazy"><div class="wrap">
 <div class="eyebrow gold">Zadanie na dziś</div>
 <h2>Jeden oddech przed ruchem</h2>
-<p>Kiedy dziś złapiesz się na tym, że sięgasz po coś, zanim ktokolwiek poprosił, zatrzymaj się na trzy oddechy i zadaj sobie jedno pytanie:</p>
+<p>Kiedy dziś złapiesz się na tym, że sięgasz po coś, zanim ktokolwiek poprosił, zatrzymaj się na trzy oddechy i zadaj sobie dwa pytania:</p>
 <p class="quote">„Czy ktoś mnie o to poprosił?”</p>
-<p>Nie musisz niczego zmieniać. Możesz potem zrobić dokładnie to samo co zawsze. Chodzi tylko o to, żeby ruch był Twoim wyborem, a nie automatem.</p>
+<p class="quote" style="margin-top:-6px">„Czy rzeczywiście chcę się tym zająć?”</p>
+<p>Nie chodzi o to, żebyś przestała wychodzić z inicjatywą. Twoja zaradność jest wartością. Chodzi o to, żebyś zobaczyła różnicę między inicjatywą, którą wybierasz, a działaniem z przyzwyczajenia.</p><p style="margin-top:1em">Jeśli po tych dwóch pytaniach nadal chcesz to zrobić, zrób to. Tym razem to będzie Twój ruch.</p>
 <div class="next"><div class="eyebrow gold">Jutro · Dzień II</div><h3>Ukryte reguły</h3><p>Dlaczego rozwiązanie, które miało Ci ułatwić życie, zaczęło je komplikować? Link znajdziesz jutro w swojej skrzynce.</p></div>
 <div class="signature">Do jutra, Joanna</div>
 </div></section>
@@ -151,9 +153,9 @@ function result(cnt,total,finished){
  $('bigNum').innerHTML=cnt.a+'<small>z '+placed+'</small>';
  $('bar').innerHTML='<span class="ba" style="width:'+(cnt.a/placed*100)+'%"></span><span class="bb" style="width:'+(cnt.b/placed*100)+'%"></span><span class="bc" style="width:'+(cnt.c/placed*100)+'%"></span>';
  var p=cnt.a/placed,txt;
- if(p>=.6)txt='<p>Na Twojej planszy większość ruchów wykonujesz, zanim ktokolwiek zdąży o nie poprosić. Dom, rodzina, praca: wszystko działa, bo Ty pilnujesz, żeby działało.</p><p class="pull">To nie jest wada charakteru. To bardzo dobrze wyćwiczony ruch.</p><p>Tylko że każdy ruch, który wykonujesz za kogoś, zajmuje pole, na którym mogłaby stanąć Twoja własna sprawa. Jutro sprawdzimy, skąd ten ruch się wziął i dlaczego tak trudno go nie wykonać.</p>';
- else if(p>=.3)txt='<p>Część spraw bierzesz na siebie automatycznie, a część zostawiasz innym albo czekasz, aż ktoś poprosi. To już pokazuje, że potrafisz grać różnie.</p><p class="pull">Ciekawe jest jednak to, które karty trafiły na pierwsze pole.</p><p>Zwykle nie są przypadkowe. To często te sprawy, przy których „lepiej zrobić samej, niż się prosić”. Jutro przyjrzymy się, skąd ta reguła się wzięła.</p>';
- else txt='<p>Na Twojej planszy niewiele spraw ląduje na Tobie, zanim ktoś poprosi. Być może dużo już się u Ciebie zmieniło. A może Twoje automatyczne ruchy wyglądają inaczej niż na tych kartach.</p><p class="pull">Warto sprawdzić, czy jest coś, co robisz bez słowa, a czego tu zabrakło.</p><p>Możesz dodać własną kartę. A jutro zajrzymy pod spód: do reguł, według których rozgrywasz swoją partię.</p>';
+ if(p>=.6)txt='<p>Na Twojej planszy większość ruchów wykonujesz, zanim ktokolwiek zdąży o nie poprosić. Dom, rodzina, praca: wszystko działa, bo Ty pilnujesz, żeby działało.</p><p class="pull">To nie jest wada charakteru. To bardzo dobrze wyćwiczony ruch.</p><p>Tylko że każdy ruch, który wykonujesz za kogoś, zajmuje pole, na którym mogłaby stanąć Twoja własna sprawa.</p>';
+ else if(p>=.3)txt='<p>Część spraw bierzesz na siebie automatycznie, a część zostawiasz innym albo czekasz, aż ktoś poprosi. To już pokazuje, że potrafisz grać różnie.</p><p class="pull">Ciekawe jest jednak to, które karty trafiły na pierwsze pole.</p><p>Zwykle nie są przypadkowe. To często te sprawy, przy których „lepiej zrobić samej, niż się prosić”.</p>';
+ else txt='<p>Na Twojej planszy niewiele spraw ląduje na Tobie, zanim ktoś poprosi. Być może dużo już się u Ciebie zmieniło. A może Twoje automatyczne ruchy wyglądają inaczej niż na tych kartach.</p><p class="pull">Warto sprawdzić, czy jest coś, co robisz bez słowa, a czego tu zabrakło.</p><p>Możesz dodać własną kartę na planszy.</p>';
  $('reading').innerHTML=txt;
  // wybór karty
  var a=all(),box=$('ciazy');box.innerHTML='';var any=false;
