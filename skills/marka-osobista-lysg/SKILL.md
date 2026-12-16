@@ -4,7 +4,7 @@ description: Planuje i pisze treści, maile i ofertę Let Your Soul Glow (Joanna
 ---
 
 # Marka osobista LYSG
-Źródło: Antek Płuciennik, „Marka Osobista Od Zera: System, Który Zarabia” (https://www.youtube.com/watch?v=0gy8TC792D8), transkrypcja od 11:11 (brak pierwszych 11 minut). Dopasowane do Let Your Soul Glow.
+Źródło: Antek Płuciennik, „Marka Osobista Od Zera: System, Który Zarabia” (https://www.youtube.com/watch?v=0gy8TC792D8), transkrypcja od 11:11 (brak pierwszych 11 minut; wg Joanny autor mówi tam, że zarabianie na marketingu „faceless” to ściema). Dopasowane do Let Your Soul Glow.
 
 ## Kiedy używać
 Zawsze, gdy powstaje treść albo decyzja marketingowa dla LYSG: post, rolka, mail, strona, oferta, plan publikacji, nazwa programu.
@@ -32,7 +32,7 @@ Zawsze, gdy powstaje treść albo decyzja marketingowa dla LYSG: post, rolka, ma
 
 ## Zasady (zawsze / nigdy)
 - Zawsze: automatyzuj DYSTRYBUCJĘ (harmonogram, maile, napisy, wersje formatów); TWORZENIE zostaje przy Joannie.
-- Test automatyzacji: „Czy to skaluje jej obecność, czy ją podrabia?” Awatar AI jej głosem, faceless lektor = podróbka, nie proponuj.
+- Test automatyzacji: „Czy to skaluje jej obecność, czy ją podrabia?” Awatar AI jej głosem, faceless lektor = podróbka, nie proponuj. Obrazy i klipy AI jako tło (szachownica, drzwi, kawa) są OK – ilustrują, nie udają Joanny; mówi zawsze ona sama.
 - Zawsze: publikuj regularnie, zanim będzie idealnie; pierwsze ~30 materiałów to poligon, nie wyrok. Każdy post to test – patrz w dane.
 - Zawsze: najpierw pomagaj (niższa cena wejścia, zbieranie opinii), potem sprzedawaj. Dowodem są rezultaty kobiet, nie certyfikaty.
 - Odwaga tak, kontrowersja dla kontrowersji nie. Świeża myśl poparta doświadczeniem, podana ciepło. Nie „irytuj do południa”.
