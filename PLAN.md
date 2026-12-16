@@ -75,3 +75,7 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
   - Kierunek: nie muszę przestać być zaradna. Chcę móc decydować, kiedy i na co wykorzystuję swoją zaradność.
 - Hasło królowej (wersja Joanny): „Królową poznajemy po jej ruchach, a nie po koronie. ♛”
 - Propozycja: 5 dni wyzwania = ta drabina (d1 rozpoznanie i liczenie zdań „ja to zrobię”, d2 skąd reguła, d3 koszt, d4 nowy ruch, d5 ruch królowej).
+
+## 16.12 – wyzwanie „Twój ruch”
+- Powitanie: wyzwanie/Twoj_Ruch_Powitanie_v3.html (szkic Joanny + „Dlaczego szachy?” + hasło królowej). Zdjęcia w bibliotece WP (id 1903–1910, /2026/12/twoj-ruch-*.webp), czcionki Google (Cormorant Garamond + Manrope). Nieopublikowane.
+- Dzień 1: wyzwanie/Twoj_Ruch_Dzien_1.html – „Policzyłaś?” (wczorajsze zadanie), talia 16 kart → 3 pola (zanim ktoś poprosi / kiedy ktoś poprosi / nie moje pole), wynik z opisem, „jedna karta do jutra” (localStorage twojRuch.d1.ciazy → dzień 2), zadanie „Czy ktoś mnie o to poprosił?”. Nieopublikowane.
