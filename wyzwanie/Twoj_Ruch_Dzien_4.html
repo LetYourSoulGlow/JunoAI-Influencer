@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#171310"><title>Twój ruch — Dzień IV: Nowy ruch | Let Your Soul Glow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#141110;--burgundy:#632238;--gold:#bca06d;--cream:#f5efe5;--paper:#faf7f1;--ink:#302620;--line:#d9ccba;--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.01}h2{font-size:clamp(2.8rem,5vw,4.6rem);letter-spacing:-.03em}img{display:block;width:100%;object-fit:cover}p+p{margin-top:1em}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1160px,calc(100% - 96px));margin:auto}.narrow{max-width:760px}.eyebrow{font-size:.69rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;line-height:1.5}.gold{color:var(--gold)}.muted{color:#756759}.section{padding:100px 0}
+.topbar{background:var(--black);color:var(--cream);border-bottom:1px solid #ffffff17}.topbar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:24px}.brand{font-size:.78rem;letter-spacing:.17em;font-weight:700}.dots{display:flex;gap:8px;align-items:center;font-size:.7rem;letter-spacing:.12em;color:#a89a87}.dots i{width:30px;height:30px;border:1px solid #bca06d55;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal}.dots i.on{background:var(--gold);color:var(--black);border-color:var(--gold);font-weight:700}.dots i.was{border-color:var(--gold);color:var(--gold)}
+.hero{min-height:600px;position:relative;isolation:isolate;display:flex;align-items:center;background:var(--black);color:var(--cream);overflow:hidden}.hero img{position:absolute;inset:0;height:100%;z-index:-2;object-position:70% center}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141110 0%,#141110ed 25%,#1411108f 52%,#14111005 85%),linear-gradient(0deg,#141110a0,transparent 35%)}.hero-inner{padding:90px 0}.hero .eyebrow{display:inline-flex;align-items:center;gap:12px}.hero .eyebrow:before{content:"";width:29px;height:1px;background:var(--gold)}.hero h1{font-size:clamp(5rem,10vw,9.2rem);letter-spacing:-.06em;line-height:.8;margin:26px 0 30px}.hero h1 em{color:#d7ba83}.hero .tagline{font-family:var(--serif);font-style:italic;font-size:clamp(1.8rem,3vw,2.7rem);color:#ead5b2;line-height:1.12;max-width:580px;margin-bottom:20px}.hero .intro{max-width:470px;color:#e1d7cb}.button{display:inline-flex;align-items:center;gap:26px;padding:15px 25px;border:1px solid var(--gold);background:var(--gold);color:var(--black);font-size:.83rem;font-weight:700;text-decoration:none;margin-top:26px}.button:hover{background:#dfc79b}
+.light{background:var(--paper)}.light h2{color:var(--burgundy);margin:12px 0 22px}.quote{font-family:var(--serif);font-style:italic;font-size:clamp(2rem,3.6vw,3rem);color:var(--burgundy);line-height:1.15;border-left:1px solid #a98c5d;padding-left:24px;margin:26px 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chip{border:1px solid #cdb68b;background:#fff;padding:11px 18px;font-size:.9rem;color:var(--ink);text-align:left;line-height:1.4}.chip:hover{border-color:var(--burgundy)}.chip[aria-pressed=true]{background:var(--burgundy);border-color:var(--burgundy);color:#fff}.answer{margin-top:22px;padding:20px 24px;background:#eae0d1;border-left:2px solid #a78955;font-size:.97rem;display:none}.answer.show{display:block}
+.mycard{margin:26px 0 0;background:#fff;border:1px solid #cdb68b;padding:34px 34px 30px 64px;position:relative;box-shadow:0 18px 40px #51341e1c;max-width:560px;transform:rotate(-.8deg)}.mycard:before{content:"♙";position:absolute;left:24px;top:30px;color:#a98c5d;font-size:1.3rem}.mycard small{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#756759;margin-bottom:6px}.mycard p{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.15}
+.ownline{display:flex;gap:10px;margin-top:16px;max-width:560px}.ownline input{flex:1;padding:13px 14px;border:1px solid #cdb68b;background:#fff;font:inherit;font-size:.92rem}.ownline button{border:1px solid var(--burgundy);background:var(--burgundy);color:#fff;padding:0 18px;font-weight:700;font-size:.85rem}
+/* reguły – ciemna */
+.dark{background:var(--black);color:var(--cream)}.dark h2{margin:14px 0 22px}.dark .lead{color:#d1c5b6;max-width:640px}.dark .wink{color:#a89a87;font-style:italic;margin-top:14px;max-width:640px}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.rule{background:#1d1816;border:1px solid #bca06d45;color:#e8ddcf;padding:26px 22px 24px 48px;position:relative;font-family:var(--serif);font-size:1.5rem;line-height:1.2;text-align:left;transition:background .2s,border-color .2s,transform .2s}.rule:before{content:"♘";position:absolute;left:18px;top:24px;font-family:var(--sans);font-size:1.05rem;color:#bca06d90}.rule:hover{border-color:#bca06daa;transform:translateY(-2px)}.rule[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--gold)}.rule[aria-pressed=true]:before{color:var(--burgundy)}.rules-note{font-size:.8rem;color:#a89a87;margin-top:16px}.dark .ownline input{background:#1f1a18;border-color:#bca06d80;color:var(--cream)}.dark .ownline button{background:var(--gold);border-color:var(--gold);color:var(--black)}
+/* skąd */
+.steps{counter-reset:k}.step{border-top:1px solid var(--line);padding:42px 0 10px}.step h3{font-size:clamp(2rem,3.4vw,2.8rem);color:var(--burgundy);margin-bottom:10px}.step h3:before{counter-increment:k;content:counter(k,upper-roman)". ";color:#a98c5d;font-size:.6em;vertical-align:middle}.step textarea{width:100%;min-height:96px;margin-top:14px;padding:14px 16px;border:1px solid #cdb68b;background:#fff;font:inherit;font-size:.95rem;color:var(--ink);resize:vertical}.soft{font-size:.92rem;color:#756759;margin-top:8px}
+/* odkrycie */
+.reveal{background:var(--cream)}.reveal h2{color:var(--burgundy);margin:12px 0 26px}.name{font-family:var(--serif);font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:1.02;color:var(--burgundy);margin:30px 0 18px}.name em{color:#9a7a45}.summary{margin-top:44px;background:var(--black);color:var(--cream);padding:40px 40px 36px;position:relative;border:1px solid var(--gold);box-shadow:0 24px 50px #51341e33}.summary .eyebrow{color:var(--gold);margin-bottom:20px}.summary dl{margin:0;display:grid;grid-template-columns:200px 1fr;gap:14px 24px}.summary dt{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#a89a87;padding-top:6px}.summary dd{margin:0;font-family:var(--serif);font-size:1.7rem;line-height:1.2;color:#f1e4cf}.summary dd.empty{color:#7d7064;font-style:italic;font-size:1.3rem}
+.privacy{margin-top:38px;padding:18px 22px;background:#eae0d1;border-left:2px solid #a78955;font-size:.88rem}.saved{font-size:.78rem;color:#756759;margin-top:8px;min-height:1.2em}
+/* zamknięcie */
+.closing{position:relative;text-align:center;isolation:isolate;overflow:hidden;background:#211512;color:var(--cream)}.closing>img{position:absolute;inset:0;height:100%;z-index:-2;object-position:center 60%}.closing:before{position:absolute;inset:0;content:"";background:#141110e3;z-index:-1}.closing .wrap{max-width:760px;padding:100px 0}.closing h2{margin:16px 0 22px}.closing .q{font-family:var(--serif);font-style:italic;font-size:clamp(2.2rem,4.4vw,3.6rem);color:#e7cda2;line-height:1.12;margin:24px 0}.closing p{color:#ddd1c2}.next{margin:44px auto 0;border-top:1px solid #bca06d45;padding-top:34px;max-width:560px}.next h3{font-size:2.4rem;color:var(--cream);margin:10px 0 8px}.next p{font-size:.95rem;color:#cfc2b2}.signature{font-family:var(--serif);font-size:2.5rem;font-style:italic;color:#d8bd87;margin-top:34px}
+.foot{background:var(--black);color:#bfb1a0;text-align:center;padding:26px;font-size:.75rem;letter-spacing:.06em;border-top:1px solid #bca06d35}.foot button{background:none;border:0;color:#8e8170;text-decoration:underline;font-size:.72rem;margin-top:8px;letter-spacing:0}
+@media(max-width:850px){.wrap{width:calc(100% - 52px)}.section{padding:76px 0}.rules{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.wrap{width:calc(100% - 40px)}.topbar .wrap{min-height:62px}.brand{font-size:.66rem;letter-spacing:.12em}.dots{gap:4px}.dots i{width:24px;height:24px;font-size:.6rem}.dots em{display:none}.hero{display:block;min-height:0}.hero img{height:290px}.hero:before{background:linear-gradient(0deg,#141110 0%,#141110 50%,#141110e8 60%,#14111000 88%)}.hero-inner{padding:220px 0 50px}.hero h1{font-size:clamp(4.3rem,17vw,5.6rem);margin:18px 0 22px}.hero .tagline{font-size:1.9rem}.section{padding:58px 0}h2{font-size:3rem}.rules{grid-template-columns:1fr;gap:10px}.rule{font-size:1.4rem;padding:20px 18px 18px 46px}.rule:before{top:19px}.mycard{padding:28px 22px 24px 52px}.mycard:before{left:18px;top:26px}.summary{padding:28px 22px}.summary dl{grid-template-columns:1fr;gap:4px}.summary dd{margin-bottom:12px}.closing .wrap{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.pickcards{display:grid;gap:10px;margin-top:24px}.pc{display:flex;justify-content:space-between;gap:16px;align-items:center;text-align:left;background:#fff;border:1px solid #cdb68b;padding:14px 18px;font-family:var(--serif);font-size:1.35rem;line-height:1.2;color:var(--ink)}.pc small{font-family:var(--sans);font-size:.74rem;color:#756759;white-space:nowrap}.pc:hover{border-color:var(--burgundy)}.pc[aria-pressed=true]{background:var(--burgundy);color:#fff;border-color:var(--burgundy)}.pc[aria-pressed=true] small{color:#ead5b2}
+.moves5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}.mv{background:#1d1816;border:1px solid #bca06d45;color:#e8ddcf;padding:24px 18px 22px;text-align:left;display:flex;flex-direction:column;gap:8px;transition:transform .2s,border-color .2s}.mv:hover{transform:translateY(-3px);border-color:#bca06daa}.mv .pc2{font-size:2.3rem;line-height:1;color:var(--gold)}.mv b{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.1;color:var(--cream)}.mv .how{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#a89a87}.mv span.d{font-size:.86rem;line-height:1.5;color:#cfc2b2}.mv span.e{font-size:.8rem;line-height:1.45;color:#a89a87;font-style:italic;border-top:1px solid #bca06d30;padding-top:8px;margin-top:auto}.mv[aria-pressed=true]{background:var(--paper);border-color:var(--gold)}.mv[aria-pressed=true] b{color:var(--burgundy)}.mv[aria-pressed=true] span.d{color:var(--ink)}.mv[aria-pressed=true] span.e{color:#756759}.mv[aria-pressed=true] .how{color:#756759}
+.builder{margin-top:44px;max-width:760px}.builder label{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#a89a87;margin:22px 0 8px}.builder textarea{width:100%;min-height:90px;padding:14px 16px;border:1px solid #bca06d80;background:#1f1a18;color:var(--cream);font:inherit;font-size:.95rem;resize:vertical}.builder .chips .chip{background:transparent;color:#d7c9b6;border-color:#bca06d60}.builder .chips .chip[aria-pressed=true]{background:var(--gold);color:var(--black);border-color:var(--gold)}.tip{font-size:.85rem;color:#a89a87;font-style:italic;margin-top:8px}
+.leaflet{margin-top:34px;background:#fff;border:1px solid var(--line);padding:34px 36px;font-size:.93rem;position:relative}.leaflet h3{font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--burgundy);margin-bottom:4px}.leaflet .sub{font-size:.78rem;color:#756759;margin-bottom:18px}.leaflet ol{margin:0;padding-left:20px}.leaflet li{margin-bottom:12px}.leaflet li b{color:var(--ink)}.leaflet li i{color:#756759}.leaflet .foot2{border-top:1px dashed #cdb68b;margin-top:18px;padding-top:12px;font-size:.78rem;color:#756759}
+.movecard{margin:40px auto 0;max-width:560px;background:var(--black);color:var(--cream);border:1px solid var(--gold);padding:38px 36px 32px;box-shadow:0 26px 50px #51341e33;position:relative}.movecard:before{content:"";position:absolute;inset:8px;border:1px solid #bca06d40;pointer-events:none}.movecard .eyebrow{color:var(--gold);text-align:center}.movecard .big{font-family:var(--serif);font-size:3rem;text-align:center;color:var(--gold);line-height:1;margin:12px 0 4px}.movecard .nm{font-family:var(--serif);text-align:center;font-size:1.9rem;line-height:1.1;margin-bottom:22px}.movecard dl{margin:0}.movecard dt{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:#a89a87;margin-top:14px}.movecard dd{margin:2px 0 0;font-family:var(--serif);font-size:1.45rem;line-height:1.2;color:#f1e4cf}.movecard dd.empty{color:#7d7064;font-style:italic;font-size:1.15rem}.shot{text-align:center;font-size:.82rem;color:#756759;margin-top:14px}
+@media(max-width:1000px){.moves5{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.moves5{grid-template-columns:1fr}.mv{padding:18px 16px}.pc{font-size:1.2rem;flex-direction:column;align-items:flex-start;gap:4px}.leaflet{padding:24px 20px}.movecard{padding:30px 22px 26px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><div class="brand">LET YOUR SOUL GLOW</div><div class="dots" aria-label="Dzień 4 z 5"><em style="font-style:normal;margin-right:6px">Twój ruch</em><i class="was">I</i><i class="was">II</i><i class="was">III</i><i class="on">IV</i><i>V</i></div></div></header>
+<main>
+<section class="hero">
+<img src="https://letyoursoulglow.net/wp-content/uploads/2026/12/twoj-ruch-dzien4-nowy-ruch.webp" alt="Kobieca dłoń wykonująca ruch figurą szachową" fetchpriority="high">
+<div class="wrap hero-inner">
+<div class="eyebrow gold">Dzień IV z V</div>
+<h1>Nowy <em>ruch.</em></h1>
+<p class="tagline">A co, jeśli istnieje jeszcze trzecia możliwość?</p>
+<p class="intro">Do tej pory widziałaś dwie: zrobić wszystko samej albo patrzeć, jak nie zrobi nikt. Szachy znają więcej ruchów. Skoczek, na przykład, idzie dwa pola prosto i jedno w bok. Nikt się tego po nim nie spodziewa, a on od wieków ma się świetnie.</p>
+<a class="button" href="#reklamacje">Zaczynamy <span aria-hidden="true">↓</span></a>
+</div></section>
+
+<section class="section light" id="reklamacje"><div class="wrap narrow">
+<div class="eyebrow muted">Dział reklamacji · otwarty od dnia IV</div>
+<h2>Paragon zachowany?</h2>
+<p>Wczoraj obiecałam, że reklamacje przyjmujemy od dnia IV. No i proszę, dzień IV. Dział reklamacji czynny, kolejka krótka, kawa gorąca.</p>
+<p>Zanim jednak cokolwiek reklamujemy: czy udało Ci się wczoraj zapytać, ile coś będzie Cię kosztować?</p>
+<div class="chips" id="cenaChips" role="group" aria-label="Wczorajsze zadanie">
+<button class="chip" data-v="0">Tak, i raz zrezygnowałam z zakupu</button><button class="chip" data-v="1">Tak, i zapłaciłam z przyjemnością</button><button class="chip" data-v="2">Zapłaciłam, zanim zdążyłam zapytać</button><button class="chip" data-v="3">Nie pytałam. Ale liczyłam w głowie przez cały dzień</button>
+</div>
+<div class="answer" id="cenaOdp" aria-live="polite"></div>
+</div></section>
+
+<section class="section light" style="padding-top:0"><div class="wrap narrow">
+<div style="border-top:1px solid var(--line);padding-top:60px"></div>
+<div class="eyebrow muted">Ćwiczenie 1</div>
+<h2>Jedna karta do zmiany</h2>
+<p>Dziś nie zmieniamy całej planszy. Wybierz <strong>jedną</strong> kartę, przy której spróbujesz nowego ruchu. Najlepiej taką, która trochę uwiera, ale nie jest najtrudniejsza w całej talii. Na rozgrzewkę nie zaczyna się od maratonu.</p>
+<div class="pickcards" id="pick" role="group" aria-label="Karta do zmiany"></div>
+<div class="ownline"><input id="pickOwn" maxlength="90" placeholder="Albo wpisz inną sprawę"><button id="pickAdd">Wybierz</button></div>
+</div></section>
+
+<section class="section dark"><div class="wrap">
+<div class="narrow"><div class="eyebrow gold">Ćwiczenie 2</div><h2>Pięć ruchów, których nie brałaś pod uwagę</h2>
+<p class="lead">Między „zrobię wszystko sama” a „niech się wali” jest jeszcze sporo pól. Oto pięć figur i pięć sposobów gry. Wybierz ten, który przy Twojej karcie wydaje się najbardziej realny.</p>
+<p class="wink">Nie ma tu ruchu „rzucam wszystko i wyjeżdżam na Bali”. Sprawdzałyśmy. Nie mieści się na planszy.</p></div>
+<div class="moves5" id="moves5" role="group" aria-label="Nowe ruchy"></div>
+<div class="builder" id="builder">
+<label for="konkret">Mój nowy ruch, konkretnie</label>
+<textarea id="konkret" placeholder="Co dokładnie zrobisz inaczej? Np. „W czwartek poproszę męża, żeby sam spakował dzieci na basen. I nie sprawdzę torby.”"></textarea>
+<p class="tip" id="tip"></p>
+<label>Kiedy?</label>
+<div class="chips" id="kiedy" role="group" aria-label="Kiedy"><button class="chip">Jeszcze dziś</button><button class="chip">Jutro</button><button class="chip">W ten weekend</button><button class="chip">W przyszłym tygodniu</button></div>
+</div>
+</div></section>
+
+<section class="section light"><div class="wrap narrow">
+<div class="eyebrow muted">Ćwiczenie 3</div>
+<h2>Przed użyciem zapoznaj się z ulotką</h2>
+<p>Nowy ruch ma swoje skutki uboczne. Lepiej znać je wcześniej, żeby nie wziąć ich za dowód, że robisz coś źle.</p>
+<div class="leaflet">
+<h3>Ulotka dołączona do nowego ruchu</h3>
+<div class="sub">Należy przeczytać przed pierwszym użyciem. Zachować na wypadek powrotu starej reguły.</div>
+<ol>
+<li><b>Ktoś zrobi to inaczej niż Ty.</b> Nie gorzej. Inaczej. <i>(Czasem gorzej. Patrz punkt 2.)</i></li>
+<li><b>Może pojawić się swędzenie dłoni i silna potrzeba poprawienia.</b> Nie drapać. Objaw zwykle mija po kilku dniach.</li>
+<li><b>Ktoś zapyta: „A co się stało?”.</b> Nic się nie stało. Gra się po prostu zmienia.</li>
+<li><b>Pojawi się poczucie winy.</b> To nie znak, że robisz źle. To stara reguła sprawdza, czy jeszcze tu mieszka.</li>
+<li><b>Działanie rzadkie:</b> ktoś powie „dziękuję”. W razie wystąpienia zachować spokój i nie mdleć.</li>
+</ol>
+<div class="foot2">W razie wątpliwości skonsultuj się ze swoim zdrowym rozsądkiem lub z ulubioną przyjaciółką.</div>
+</div>
+<p style="margin-top:34px"><strong>Co sobie powiesz, kiedy przyjdzie poczucie winy (punkt 4)?</strong> Wybierz zdanie, które będzie Twoją odpowiedzią.</p>
+<div class="chips" id="zdanie" role="group" aria-label="Zdanie na poczucie winy"><button class="chip">Daję innym szansę, żeby też umieli.</button><button class="chip">Nie muszę zasłużyć na odpoczynek.</button><button class="chip">Inaczej nie znaczy źle.</button><button class="chip">Moja zaradność to wybór, nie obowiązek.</button><button class="chip">Świat się nie zawali. A jeśli się zawali, to nie przez skarpetki.</button></div>
+<div class="ownline"><input id="zdOwn" maxlength="90" placeholder="Albo napisz własne zdanie"><button id="zdAdd">Wybierz</button></div>
+<div class="saved" id="saved" aria-live="polite"></div>
+</div></section>
+
+<section class="section reveal"><div class="wrap narrow">
+<div class="eyebrow muted">Podsumowanie</div>
+<h2>Twój ruch jest gotowy</h2>
+<p>W szachach zapisuje się każdy ruch, żeby można było do niego wrócić. Oto Twój.</p>
+<div class="movecard" id="movecard" aria-live="polite"></div>
+<p class="shot">Zrób zrzut ekranu tej karty i miej ją pod ręką. Najlepiej w telefonie, obok listy zakupów.</p>
+<div class="privacy">🔒 Twoje odpowiedzi zapisują się tylko na tym urządzeniu, w tej przeglądarce. Nikt ich nie widzi, także ja.</div>
+</div></section>
+
+<section class="closing"><img src="https://letyoursoulglow.net/wp-content/uploads/2026/12/twoj-ruch-dzien4-nowy-ruch.webp" alt="" aria-hidden="true" loading="lazy"><div class="wrap">
+<div class="eyebrow gold">Zadanie na dziś</div>
+<h2>Wykonaj swój ruch</h2>
+<p>Tylko jeden. Nie musi być idealny. Nie musi się nikomu spodobać. Wystarczy, że będzie Twój.</p>
+<p class="q">„Tym razem to ja wybieram ruch.”</p>
+<p>A potem zauważ, co się stało. Na planszy i w Tobie. Jeśli zadziała, świetnie. Jeśli nie zadziała, to też informacja. Arcymistrzowie też przegrywają partie. Za to nigdy nie przestają grać.</p>
+<div class="next"><div class="eyebrow gold">Jutro · Dzień V</div><h3>Twoja gra</h3><p>Jak wyglądałaby Twoja plansza, gdyby Twoje plany były równie ważne jak plany pozostałych osób? Jutro na planszę wraca figura, którą odłożyłaś na „kiedyś”.</p></div>
+<div class="signature">Do jutra, Joanna</div>
+</div></section>
+</main>
+<footer class="foot">LET YOUR SOUL GLOW · Joanna Dorobisz<br><button id="reset">Wyczyść moje odpowiedzi z dnia 4 z tego urządzenia</button></footer>
+
+<script>
+(function(){
+var KEY='twojRuch';
+var KARTY=['Pamiętam o urodzinach i prezentach w całej rodzinie.','Przed wyjściem z koleżankami gotuję obiad na zapas.','Pakuję wszystkich na wyjazd, łącznie z ładowarkami.','Poprawiam po kimś zmywanie albo złożone pranie.','Pilnuję wizyt u lekarza, szczepień i zebrań w szkole.','Planuję, co będzie na obiad przez cały tydzień.','Dzwonię do GP, szkoły albo urzędu w imieniu innych.','Tłumaczę innym listy, rozmowy i formularze.','Kupuję mleko, papier i proszek, zanim się skończą.','Pilnuję, żeby rachunki były zapłacone na czas.','W pracy biorę zadanie, bo „szybciej zrobię sama”.','Przypominam innym o ich własnych sprawach.','Organizuję święta: zakupy, menu, prezenty, sprzątanie.','Słucham problemów innych, nawet gdy sama ledwo stoję.','Wiem, gdzie w domu leży każda rzecz. „Mamo, gdzie jest…?”','Sprzątam przed przyjściem gości, choć nikt tego nie oczekuje.'];
+var RUCHY=[
+{id:'pionek',f:'♙',n:'Pionek',h:'Krok mniej',d:'Zrób wersję minimum. Nie wszystko, nie idealnie, tylko tyle, ile naprawdę trzeba.',e:'Obiad na zapas? Jeden, nie trzy. Reszta świata przeżyje na kanapkach.',tip:'Napisz, z czego dokładnie zrezygnujesz. Np. „Ugotuję tylko zupę, bez drugiego dania i deseru.”'},
+{id:'skoczek',f:'♘',n:'Skoczek',h:'Poproś',d:'Poproś konkretnie: kogo, o co i do kiedy. Prośba to nie słabość, to ruch, którego nikt się nie spodziewa.',e:'„Czy możesz w sobotę do 12 odkurzyć salon?” zamiast westchnienia nad odkurzaczem.',tip:'Napisz, kogo poprosisz, o co i do kiedy. Im konkretniej, tym większa szansa, że się uda.'},
+{id:'goniec',f:'♗',n:'Goniec',h:'Oddaj całość',d:'Przekaż komuś sprawę w całości, razem z odpowiedzialnością. Bez nadzoru i bez kontroli jakości.',e:'Prezenty dla rodziny męża kupuje mąż. Nawet jeśli to znowu będą skarpetki.',tip:'Napisz, komu oddajesz sprawę i co zrobisz, kiedy zechcesz to sprawdzić. (Podpowiedź: nic.)'},
+{id:'wieza',f:'♖',n:'Wieża',h:'Postój',d:'Zanim przejmiesz, poczekaj. Pięć minut, godzinę, dzień. Daj innym szansę, żeby zauważyli sami.',e:'Mleko się skończyło? Zobaczmy, kto pierwszy zauważy. Ty wiesz. Udawaj, że nie.',tip:'Napisz, na co poczekasz i jak długo. Np. „Nie przypomnę o zebraniu w szkole. Poczekam, czy ktoś sam sprawdzi.”'},
+{id:'krol',f:'♔',n:'Król',h:'Nowa zasada',d:'Umów się na nową regułę gry. Raz, na stałe, zamiast codziennych negocjacji.',e:'„W czwartki obiad robi ktoś inny.” Wpisane w kalendarz, ogłoszone przy kolacji.',tip:'Napisz nową zasadę i z kim ją ustalisz. Krótko, jak przepis w regulaminie gry.'}];
+var CENA=['Brawo. Zrezygnowanie z zakupu to też ruch, i to wcale nie mały.','I to jest w porządku. Kiedy płacisz świadomie, to już nie automat, tylko wybór.','Zdarza się najlepszym. Automat jest szybki. Dziś dostaniesz kilka narzędzi, żeby był trochę wolniejszy.','Czyli rachunek działa. Teraz czas zrobić z nim coś więcej niż liczyć.'];
+var st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+var d1=st.d1||{},d3=st.d3||{},d=st.d4=st.d4||{};
+function $(i){return document.getElementById(i)}
+function esc(t){var e=document.createElement('span');e.textContent=t;return e.innerHTML}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}var s=$('saved');if(s){s.textContent='Zapisane na tym urządzeniu.';clearTimeout(save.t);save.t=setTimeout(function(){s.textContent=''},2000)}renderCard()}
+function single(boxId,key,answers,outId){var cs=$(boxId).querySelectorAll('.chip');function up(){cs.forEach(function(c,i){var v=c.dataset.v!=null?+c.dataset.v:c.textContent;c.setAttribute('aria-pressed',String(d[key]===v));if(outId&&d[key]===v){$(outId).textContent=answers[i];$(outId).classList.add('show')}})}cs.forEach(function(c){c.addEventListener('click',function(){d[key]=c.dataset.v!=null?+c.dataset.v:c.textContent;save();up()})});up()}
+single('cenaChips','cena',CENA,'cenaOdp');
+// karty
+var all=KARTY.concat(d1.wlasne||[]),mine=[];if(d1.karty)all.forEach(function(t,i){if(d1.karty[i]==='a')mine.push(t)});
+if(!mine.length)mine=KARTY.slice(0,8);
+var min=d3.min||{};mine.sort(function(a,b){return (min[b]||0)-(min[a]||0)});
+if(!d.karta&&d1.ciazy)d.karta=d1.ciazy;
+function fmt(m){return m>=60?(Math.round(m/6)/10+'').replace('.',',')+' h/tydz.':m+' min/tydz.'}
+function renderPick(){var b=$('pick');b.innerHTML='';var list=mine.slice();if(d.karta&&list.indexOf(d.karta)<0)list.unshift(d.karta);
+ list.forEach(function(t){var x=document.createElement('button');x.className='pc';x.innerHTML=esc(t)+(min[t]?'<small>'+fmt(min[t])+'</small>':(t===d1.ciazy?'<small>Twoja karta z dnia 1</small>':''));x.setAttribute('aria-pressed',String(d.karta===t));x.addEventListener('click',function(){d.karta=t;save();renderPick()});b.appendChild(x)})}
+function addPick(){var t=$('pickOwn').value.trim();if(!t)return;d.karta=t;$('pickOwn').value='';save();renderPick()}
+$('pickAdd').addEventListener('click',addPick);$('pickOwn').addEventListener('keydown',function(e){if(e.key==='Enter')addPick()});
+// ruchy
+function renderMoves(){var b=$('moves5');b.innerHTML='';RUCHY.forEach(function(r){var x=document.createElement('button');x.className='mv';x.setAttribute('aria-pressed',String(d.ruch===r.id));x.innerHTML='<span class="pc2">'+r.f+'</span><span class="how">'+r.n+'</span><b>'+r.h+'</b><span class="d">'+r.d+'</span><span class="e">'+r.e+'</span>';x.addEventListener('click',function(){d.ruch=r.id;save();renderMoves();$('konkret').focus({preventScroll:true})});b.appendChild(x)});
+ var r=RUCHY.filter(function(r){return r.id===d.ruch})[0];$('tip').textContent=r?r.tip:'Najpierw wybierz figurę powyżej.'}
+var kt;$('konkret').value=d.konkret||'';$('konkret').addEventListener('input',function(){d.konkret=this.value;clearTimeout(kt);kt=setTimeout(save,500)});
+(function(){var cs=$('kiedy').querySelectorAll('.chip');function up(){cs.forEach(function(c){c.setAttribute('aria-pressed',String(d.kiedy===c.textContent))})}cs.forEach(function(c){c.addEventListener('click',function(){d.kiedy=c.textContent;save();up()})});up()})();
+// zdanie
+function renderZd(){var cs=$('zdanie').querySelectorAll('.chip');cs.forEach(function(c){c.setAttribute('aria-pressed',String(d.zdanie===c.textContent));c.onclick=function(){d.zdanie=c.textContent;save();renderZd()}})}
+function addZd(){var t=$('zdOwn').value.trim();if(!t)return;d.zdanie=t;$('zdOwn').value='';save();renderZd()}
+$('zdAdd').addEventListener('click',addZd);$('zdOwn').addEventListener('keydown',function(e){if(e.key==='Enter')addZd()});
+// karta ruchu
+function dd(l,v){return '<dt>'+l+'</dt><dd'+(v?'':' class="empty"')+'>'+(v?esc(v):'jeszcze nie wpisane')+'</dd>'}
+function renderCard(){var r=RUCHY.filter(function(r){return r.id===d.ruch})[0];
+ $('movecard').innerHTML='<div class="eyebrow">Mój nowy ruch</div><div class="big">'+(r?r.f:'?')+'</div><div class="nm">'+(r?r.n+': '+r.h:'Wybierz figurę')+'</div><dl>'+dd('Karta',d.karta)+dd('Co zrobię inaczej',d.konkret)+dd('Kiedy',d.kiedy)+dd('Gdy przyjdzie poczucie winy, powiem sobie',d.zdanie)+'</dl>'}
+$('reset').addEventListener('click',function(){if(confirm('Usunąć Twoje odpowiedzi z dnia 4 z tego urządzenia?')){delete st.d4;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}location.reload()}});
+renderPick();renderMoves();renderZd();renderCard();
+})();
+</script>
+</body></html>
