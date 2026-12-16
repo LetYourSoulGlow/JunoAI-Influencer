@@ -7,122 +7,203 @@
 <title>Witaj w wyzwaniu „Twój ruch” – Let Your Soul Glow</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&family=Parisienne&display=swap" rel="stylesheet">
 <style>
-#wz{--w:#8c1d3f;--w2:#b02a55;--wd:#5e1129;--k:#0d090b;--g:#d9b97c;--g2:#f1dcae;--c:#fbf6f1;--c2:#efdfcc;--ink:#2b1b20;font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--c);font-size:18px;line-height:1.65;margin:0}
+#wz{--w:#8c1d3f;--wd:#5e1129;--k:#120c0e;--g:#d9b97c;--g2:#f1dcae;--gd:#a8803f;--c:#fbf6f1;--c2:#efdfcc;--ink:#2b1b20;font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--c);font-size:18px;line-height:1.7;margin:0}
 #wz *{box-sizing:border-box}
-#wz .w{max-width:760px;margin:0 auto;padding:0 22px}
-#wz h1,#wz h2{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.1;margin:0 0 16px}
+#wz .w{max-width:760px;margin:0 auto;padding:0 22px;position:relative}
+#wz h1,#wz h2{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.12;margin:0 0 18px}
 #wz h1{font-size:clamp(40px,7vw,64px)}
-#wz h2{font-size:clamp(30px,5vw,40px);color:var(--wd)}
+#wz h2{font-size:clamp(30px,5vw,42px);color:var(--wd)}
 #wz em{font-style:italic;font-weight:500;color:var(--g)}
-#wz .eb{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:var(--g);margin-bottom:14px}
-/* HERO z szachownicą */
-#wz .hero{position:relative;background:var(--k);color:#fff;text-align:center;padding:80px 0 70px;overflow:hidden}
-#wz .hero:before{content:"";position:absolute;inset:0;background:conic-gradient(rgba(217,185,124,.07) 0 25%,transparent 0 50%,rgba(217,185,124,.07) 0 75%,transparent 0) 0 0/90px 90px;mask:radial-gradient(circle at 50% 45%,transparent 30%,#000 80%);-webkit-mask:radial-gradient(circle at 50% 45%,transparent 30%,#000 80%)}
-#wz .hero .w{position:relative}
-#wz .figury{font-size:46px;letter-spacing:18px;margin-bottom:18px;color:var(--g)}
-#wz .figury span{opacity:.45}
-#wz .hero p{color:#e9dcd4;max-width:560px;margin:0 auto}
-#wz .hero .pod{font-family:'Parisienne',cursive;font-size:30px;color:var(--g2);margin:-4px 0 18px}
-/* sekcje */
-#wz section{padding:64px 0}
-#wz .alt{background:#fff}
-#wz .wideo{aspect-ratio:16/9;border-radius:18px;background:linear-gradient(135deg,#1a1114,#3a1522);display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--g2);text-align:center;border:1px solid rgba(217,185,124,.4);margin-top:-110px;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-#wz .wideo b{font-size:54px;line-height:1;margin-bottom:8px;color:var(--g)}
+#wz p{margin:0 0 16px}
+#wz .eb{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:var(--gd);margin-bottom:12px}
+/* złota korona w tle – stała, treść przesuwa się nad nią (działa też na iPhonie) */
+#wz .korona{position:fixed;inset:0;pointer-events:none;z-index:0;display:flex;align-items:center;justify-content:center}
+#wz .korona svg{width:min(78vw,620px);height:auto;opacity:.09}
+#wz main,#wz header,#wz footer{position:relative;z-index:1}
+/* HERO */
+#wz .hero{background:var(--k);color:#fff;text-align:center;padding:76px 0 150px;overflow:hidden;position:relative}
+#wz .hero:before{content:"";position:absolute;inset:0;background:conic-gradient(rgba(217,185,124,.07) 0 25%,transparent 0 50%,rgba(217,185,124,.07) 0 75%,transparent 0) 0 0/90px 90px;-webkit-mask:radial-gradient(circle at 50% 42%,transparent 28%,#000 80%);mask:radial-gradient(circle at 50% 42%,transparent 28%,#000 80%)}
+#wz .figury{font-size:30px;letter-spacing:16px;margin-bottom:16px;color:var(--g)}
+#wz .figury span{opacity:.5}
+#wz .hero .eb{color:var(--g)}
+#wz .pod{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(24px,4vw,30px);color:var(--g2);margin:-4px 0 22px}
+#wz .hero p.lead{color:#e9dcd4;max-width:580px;margin:0 auto}
+/* wideo */
+#wz .wideo{aspect-ratio:16/9;border-radius:20px;background:linear-gradient(135deg,#1a1114,#3a1522);display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--g2);text-align:center;border:1px solid rgba(217,185,124,.45);margin-top:-110px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+#wz .wideo b{font-size:50px;line-height:1;margin-bottom:8px;color:var(--g)}
 #wz .wideo small{opacity:.75;font-size:14px}
-#wz .kroki{display:grid;gap:14px;margin-top:26px}
-#wz .krok{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;background:var(--c);border:1px solid var(--c2);border-radius:16px;padding:18px 20px}
-#wz .alt .krok{background:var(--c)}
-#wz .krok .n{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:#fff;background:var(--w)}
-#wz .krok:nth-child(even) .n{background:var(--k);color:var(--g)}
-#wz .krok h3{margin:2px 0 4px;font-size:18px;color:var(--wd)}
-#wz .krok p{margin:0;font-size:16px;color:#5b4a4f}
-#wz .krok.kr .n{background:linear-gradient(135deg,var(--g),#b08a45);color:var(--k)}
-#wz ul.jak{list-style:none;padding:0;margin:22px 0 0}
-#wz ul.jak li{position:relative;padding:0 0 14px 34px}
-#wz ul.jak li:before{content:"♟";position:absolute;left:0;top:-2px;color:var(--w);font-size:22px}
-#wz .ramka{background:linear-gradient(135deg,#fff,#fbf3ec);border:1px solid rgba(217,185,124,.6);border-radius:18px;padding:22px 24px;margin-top:22px}
-#wz .ramka b{color:var(--wd)}
-#wz .ja{display:grid;grid-template-columns:150px 1fr;gap:26px;align-items:center}
-#wz .foto{width:150px;height:150px;border-radius:50%;background:var(--c2);display:flex;align-items:center;justify-content:center;font-size:13px;color:#8a7479;text-align:center;border:3px solid var(--g)}
-#wz .cyt{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;line-height:1.35;text-align:center;color:var(--wd);max-width:600px;margin:0 auto}
-#wz .dark{background:var(--k);color:#fff;text-align:center}
-#wz .dark h2{color:#fff}
-#wz .dark p{color:#e9dcd4;max-width:560px;margin:0 auto 10px}
-#wz .podpis{font-family:'Parisienne',cursive;font-size:34px;color:var(--g);margin-top:18px}
-#wz footer{text-align:center;font-size:13px;color:#8a7479;padding:26px 0}
-@media(max-width:600px){#wz section{padding:48px 0}#wz .ja{grid-template-columns:1fr;justify-items:center;text-align:center}#wz .krok{grid-template-columns:46px 1fr;padding:16px}#wz .krok .n{width:46px;height:46px;font-size:25px}#wz .figury{font-size:36px}}
+/* sekcje */
+#wz section{padding:60px 0}
+#wz .alt{background:rgba(255,255,255,.72)}
+#wz .list{font-size:19px}
+#wz .list .pyt{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,4.4vw,32px);font-weight:700;color:var(--w);line-height:1.25;margin:22px 0}
+#wz .mocne{font-weight:700;color:var(--wd)}
+#wz .zl{display:block;width:70px;height:1px;background:var(--g);margin:28px 0}
+/* 5 ruchów */
+#wz .kroki{display:grid;gap:12px;margin-top:24px}
+#wz .krok{display:grid;grid-template-columns:62px 1fr;gap:16px;align-items:center;background:var(--c);border:1px solid var(--c2);border-radius:16px;padding:14px 18px 14px 14px}
+#wz .krok .n{width:62px;height:62px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:var(--w);line-height:1.1}
+#wz .krok .n i{font-style:normal;font-size:24px}
+#wz .krok .n small{font-size:13px;letter-spacing:.08em;opacity:.85;margin-top:3px}
+#wz .krok:nth-child(even) .n{background:var(--k);color:var(--g2)}
+#wz .krok.kr .n{background:linear-gradient(135deg,var(--g),var(--gd));color:var(--k)}
+#wz .krok.kr{border-color:rgba(217,185,124,.7);background:linear-gradient(135deg,#fffaf1,#f8eedd)}
+#wz .krok h3{margin:0 0 2px;font-size:19px;color:var(--wd);font-weight:700}
+#wz .krok p{margin:0;font-size:16px;color:#5b4a4f;line-height:1.5}
+/* jak to wygląda */
+#wz .jak{border:1px solid var(--c2);border-radius:18px;background:#fff;margin-top:22px}
+#wz .jak div{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:18px 22px;border-top:1px solid var(--c2)}
+#wz .jak div:first-child{border-top:0}
+#wz .jak span{font-size:22px;color:var(--gd);line-height:1.3}
+#wz .jak b{display:block;color:var(--ink)}
+#wz .jak p{margin:2px 0 0;font-size:16px;color:#5b4a4f;line-height:1.55}
+/* o mnie */
+#wz .ja{display:grid;grid-template-columns:160px 1fr;gap:30px;align-items:start}
+#wz .foto{width:160px;height:160px;border-radius:50%;background:var(--c2);display:flex;align-items:center;justify-content:center;font-size:13px;color:#8a7479;text-align:center;border:3px solid var(--g);box-shadow:0 0 0 8px rgba(217,185,124,.15)}
+#wz .ksiazka{font-style:italic;color:var(--w);font-weight:500}
+#wz .usm{color:#6b5a5f;font-style:italic}
+/* cytat */
+#wz .cyt{text-align:center}
+#wz .cyt .kr{font-size:34px;color:var(--gd)}
+#wz .cyt p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(28px,5vw,38px);line-height:1.3;color:var(--wd);max-width:620px;margin:8px auto 0}
+/* zanim zaczniemy */
+#wz .ramka{background:linear-gradient(135deg,#fff,#fbf3ec);border:1px solid rgba(217,185,124,.7);border-radius:18px;padding:24px 26px}
+#wz .ramka ul{list-style:none;padding:0;margin:0 0 16px}
+#wz .ramka li{position:relative;padding:0 0 10px 34px}
+#wz .ramka li:before{content:"✓";position:absolute;left:0;top:4px;width:22px;height:22px;border-radius:50%;background:var(--w);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+/* zamknięcie */
+#wz .dark{background:var(--k);color:#fff;text-align:center;border-radius:26px;margin:0 16px;padding:54px 0}
+#wz .dark h2{color:#fff;font-size:clamp(28px,4.6vw,36px)}
+#wz .dark p{color:#e9dcd4;max-width:560px;margin:0 auto 12px}
+#wz .dark .zd{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,5vw,36px);font-weight:700;color:var(--g);margin:18px auto}
+#wz .dark hr{border:0;border-top:1px solid rgba(217,185,124,.3);max-width:520px;margin:28px auto 20px}
+#wz .podpis{font-family:'Parisienne',cursive;font-size:36px;color:var(--g);line-height:1.2}
+#wz .podpis small{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--g2)}
+#wz footer{text-align:center;font-size:13px;color:#8a7479;padding:34px 0}
+@media(max-width:600px){#wz{font-size:17px}#wz section{padding:46px 0}#wz .ja{grid-template-columns:1fr;justify-items:center}#wz .ja h2,#wz .ja .eb{text-align:center}#wz .krok{grid-template-columns:52px 1fr;gap:13px}#wz .krok .n{width:52px;height:52px}#wz .krok .n i{font-size:20px}#wz .jak div{padding:16px 18px}#wz .dark{margin:0 10px}#wz .hero{padding-bottom:120px}#wz .wideo{margin-top:-90px}}
 </style>
 </head>
 <body id="wz">
 
+<div class="korona" aria-hidden="true">
+  <svg viewBox="0 0 240 200" fill="none" stroke="#b8924e" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M30 150 L18 58 L74 104 L120 30 L166 104 L222 58 L210 150 Z"/>
+    <path d="M36 140 L204 140" stroke-width="1"/>
+    <rect x="28" y="158" width="184" height="18" rx="4"/>
+    <circle cx="18" cy="52" r="7"/><circle cx="120" cy="22" r="8"/><circle cx="222" cy="52" r="7"/>
+    <circle cx="120" cy="118" r="9"/><circle cx="74" cy="124" r="5"/><circle cx="166" cy="124" r="5"/>
+  </svg>
+</div>
+
 <header class="hero"><div class="w">
-  <div class="figury">♟ <span>♙ ♟</span> ♛</div>
-  <div class="eb">5-dniowe wyzwanie</div>
+  <div class="figury">♙ <span>♘ ♗</span> ♛</div>
+  <div class="eb">Let Your Soul Glow · 5-dniowe wyzwanie</div>
   <h1>Witaj w wyzwaniu <em>„Twój ruch”</em></h1>
-  <div class="pod">z pionka w królową</div>
-  <p>Cieszę się, że jesteś. Przez najbliższe 5 dni przyjrzymy się ruchom, które od lat wykonujesz automatycznie, i temu, skąd się wzięły. A na koniec zaplanujesz swój pierwszy własny ruch.</p>
-  <p style="height:110px"></p>
+  <div class="pod">Ta sama plansza. Nowe możliwości.</div>
+  <p class="lead">Przed nami pięć dni odkrywania rzeczy, które być może od lat masz przed oczami, ale nigdy nie przyglądałaś się im z tej perspektywy.</p>
 </div></header>
 
+<main>
 <section style="padding-top:0"><div class="w">
   <div class="wideo"><b>▶</b>Tu pojawi się krótkie powitanie wideo<small>(nagranie wkrótce)</small></div>
 </div></section>
 
-<section style="padding-top:10px"><div class="w">
-  <h2>Na czym polega to wyzwanie?</h2>
-  <p>Wiele kobiet bierze na siebie kolejne sprawy, zanim zdąży się zastanowić, czy chce i czy może je podjąć. Nie dlatego, że musi. Często dlatego, że kiedyś właśnie to dawało poczucie bezpieczeństwa i miejsce w rodzinie.</p>
-  <p>Nazywam to <b>pułapką dawnego bezpieczeństwa</b>: to, co kiedyś nas chroniło, dziś może nas ograniczać.</p>
-  <p>Wyobraź sobie szachownicę. Każda z nas stoi na niej według reguł, których nikt nam nie wytłumaczył, ale które od dawna kierują naszymi ruchami. Kiedy je zobaczysz, możesz zacząć grać po swojemu.</p>
+<section style="padding-top:20px"><div class="w list">
+  <p class="mocne">Cześć, tu Joanna. Cieszę się, że jesteś.</p>
+  <p>Zacznijmy od pewnej zagadki.</p>
+  <p class="pyt">Czy zdarza Ci się mówić: „Dobra, zostaw, ja to zrobię”?</p>
+  <p>Przecież w ten sposób oszczędzasz sobie czasu. Nie musisz nikomu tłumaczyć, przypominać ani czekać, aż ktoś coś zrobi.</p>
+  <p class="mocne">Tylko jakim cudem, oszczędzając tyle czasu, ciągle go dla siebie nie masz?</p>
+  <p>Przez najbliższych pięć dni spróbujemy się temu przyjrzeć.</p>
+  <p>Nie będziemy szukać winnych ani przeprowadzać generalnego remontu Twojego życia. Nie musisz zmieniać pracy, sprzedawać mieszkania czy przeprowadzać się na Bali.</p>
+  <p>Chciałabym Ci pokazać, że czasami istnieją możliwości, których wcześniej po prostu nie brałaś pod uwagę.</p>
+  <p>Będziemy korzystać z interaktywnych kart i szachownicy. Ale to Ty będziesz decydowała, gdzie położysz każdą kartę i jaki ruch wykonasz.</p>
+  <p class="mocne">Bo to jest Twoje życie. I Twoja gra.</p>
+  <p style="margin:0">Zaczynamy.</p>
+</div></section>
+
+<section class="alt"><div class="w list">
+  <div class="eb">Na czym polega to wyzwanie?</div>
+  <h2>Czy rozwiązanie może z czasem stać się problemem?</h2>
+  <p>Robisz coś sama, bo tak jest szybciej. Przejmujesz kolejne obowiązki, bo masz pewność, że zostaną wykonane. Pamiętasz, planujesz, organizujesz i dopilnowujesz.</p>
+  <p class="mocne">Wszystko działa.</p>
+  <p>Tylko z jakiegoś powodu coraz mniej czasu pozostaje na rzeczy, które sama chciałabyś robić.</p>
+  <p>Przez najbliższych pięć dni przyjrzymy się temu paradoksowi.</p>
+  <p>Być może odkryjesz, że niektóre zasady, według których od lat działasz, wcale nie są jedynymi możliwymi zasadami.</p>
+  <span class="zl"></span>
+  <p>Na razie nie musisz niczego zmieniać.</p>
+  <p class="mocne" style="margin:0">Wystarczy odrobina ciekawości.</p>
+</div></section>
+
+<section><div class="w">
+  <div class="eb">Twoja droga</div>
+  <h2>Pięć dni, pięć ruchów</h2>
+  <div class="kroki">
+    <div class="krok"><div class="n"><i>♙</i><small>01</small></div><div><h3>Twoja pozycja</h3><p>Ile rzeczy robisz, zanim ktokolwiek Cię o nie poprosi?</p></div></div>
+    <div class="krok"><div class="n"><i>♘</i><small>02</small></div><div><h3>Ukryte reguły</h3><p>Dlaczego rozwiązanie, które miało Ci ułatwić życie, zaczęło je komplikować?</p></div></div>
+    <div class="krok"><div class="n"><i>♗</i><small>03</small></div><div><h3>Cena dotychczasowej gry</h3><p>Co tak naprawdę tracisz, kiedy ciągle oszczędzasz czas innych?</p></div></div>
+    <div class="krok"><div class="n"><i>♖</i><small>04</small></div><div><h3>Nowy ruch</h3><p>A co, jeśli istnieje jeszcze trzecia możliwość?</p></div></div>
+    <div class="krok kr"><div class="n"><i>♛</i><small>05</small></div><div><h3>Twoja gra</h3><p>Jak wyglądałaby Twoja plansza, gdyby Twoje plany były równie ważne jak plany pozostałych osób?</p></div></div>
+  </div>
 </div></section>
 
 <section class="alt"><div class="w">
-  <div class="eb">Twoja droga</div>
-  <h2>5 dni, 5 ruchów</h2>
-  <div class="kroki">
-    <div class="krok"><div class="n">1</div><div><h3>Twoje automatyczne ruchy</h3><p>Zobaczysz, co bierzesz na siebie bez zastanowienia.</p></div></div>
-    <div class="krok"><div class="n">2</div><div><h3>Skąd ta reguła?</h3><p>Odkryjesz, kiedy ten ruch kiedyś Cię chronił.</p></div></div>
-    <div class="krok"><div class="n">3</div><div><h3>Ile Cię to dziś kosztuje</h3><p>Sprawdzisz, z czego rezygnujesz, grając według starych zasad.</p></div></div>
-    <div class="krok"><div class="n">4</div><div><h3>Jeden nowy ruch</h3><p>Nauczysz się zatrzymać na chwilę, zanim coś przejmiesz.</p></div></div>
-    <div class="krok kr"><div class="n">♛</div><div><h3>Ruch królowej</h3><p>Wybierzesz jedną własną sprawę i wpiszesz jej pierwszy krok do kalendarza.</p></div></div>
+  <h2>Jak to będzie wyglądać?</h2>
+  <p>Krótka, praktyczna instrukcja, bez zbędnych wyjaśnień.</p>
+  <div class="jak">
+    <div><span>✉</span><p><b>Jedna wiadomość każdego dnia</b>Otrzymasz link do kolejnego etapu wyzwania.</p></div>
+    <div><span>◷</span><p><b>Około 15 minut dla siebie</b>Rano przy kawie, wieczorem albo wtedy, kiedy znajdziesz chwilę spokoju.</p></div>
+    <div><span>♞</span><p><b>Interaktywne karty i Twoja plansza</b>Będziesz mogła samodzielnie wybierać, przekładać i sprawdzać różne możliwości.</p></div>
+    <div><span>☕</span><p><b>Bez presji</b>Nie musisz robić wszystkiego idealnie. Nie przyznajemy punktów za perfekcyjne wykonanie ćwiczeń. Za umytą wcześniej podłogę również nie.</p></div>
   </div>
 </div></section>
 
 <section><div class="w">
-  <h2>Jak to będzie wyglądać?</h2>
-  <ul class="jak">
-    <li><b>Każdego dnia rano dostaniesz maila</b> z linkiem do karty danego dnia.</li>
-    <li><b>Każda karta zajmie Ci około 15 minut.</b> Możesz ją zrobić rano przy kawie albo wieczorem, gdy dom ucichnie.</li>
-    <li><b>Twoje odpowiedzi zapisują się tylko na Twoim urządzeniu.</b> Nikt ich nie widzi, nie musisz się nigdzie logować. Możesz do karty wrócić w każdej chwili.</li>
-    <li><b>Nie musisz robić wszystkiego idealnie.</b> Wystarczy, że będziesz uważnie patrzeć.</li>
-  </ul>
-  <div class="ramka">
-    <b>Zrób to teraz, żeby nie przegapić pierwszego dnia:</b> dodaj mój adres do kontaktów. Jeśli jutro nie znajdziesz maila w skrzynce, zajrzyj do zakładki <b>Oferty / Promocje</b> albo do spamu i przenieś go do głównej skrzynki.
-  </div>
-</div></section>
-
-<section class="alt"><div class="w">
   <div class="ja">
     <div class="foto">tu zdjęcie<br>Joanny</div>
     <div>
       <div class="eb">Poznajmy się</div>
-      <h2 style="font-size:32px">Cześć, jestem Joanna</h2>
-      <p>Nie znam tej pułapki z podręczników. Sama musiałam wydostać się z życia, które miało mnie chronić, a w rzeczywistości uczyło mnie stawiać siebie na samym końcu. Tę drogę opisałam w książce <em style="color:var(--w)">„Cisza, z której pochodzę. Mapa powrotu do siebie”</em>.</p>
-      <p style="margin:0">Dziś pomagam kobietom zobaczyć reguły, według których od lat grają, i wykonać pierwszy własny ruch.</p>
+      <h2 style="font-size:clamp(28px,4.6vw,36px)">Kilka słów o mnie</h2>
+      <p>Przez wiele lat sama należałam do kobiet, które wszystko potrafiły zrobić, załatwić i zorganizować.</p>
+      <p>Byłam w tym naprawdę dobra. Problem polegał na tym, że coraz mniej mojego życia było rzeczywiście moje.</p>
+      <p>O tym, skąd się to wzięło, opowiedziałam w książce <span class="ksiazka">„Cisza, z której pochodzę”</span>.</p>
+      <p>Dzisiaj pracuję z kobietami metodą ustawień systemowych, prowadzę warsztaty, organizuję spotkania i realizuję własne plany. Również te, które kiedyś wydawały mi się zupełnie nieosiągalne.</p>
+      <p class="usm">Nadal robię pranie, zakupy i sprzątam mieszkanie. Niestety, tego elementu transformacji nie udało mi się wyeliminować.</p>
+      <p>Ale dzisiaj w moim życiu jest również miejsce dla mnie.</p>
+      <p class="mocne" style="margin:0">I właśnie do odkrywania takiego miejsca chciałabym Cię zaprosić.</p>
     </div>
   </div>
 </div></section>
 
+<section class="alt cyt"><div class="w">
+  <div class="kr">♛</div>
+  <p>Królową poznajemy po jej ruchach, a nie po koronie.</p>
+</div></section>
+
 <section><div class="w">
-  <p class="cyt">Nie musisz stawać się kimś innym. Wystarczy, że zobaczysz, jaki masz wybór.</p>
+  <h2>Zanim zaczniemy</h2>
+  <div class="ramka">
+    <ul>
+      <li>Sprawdź, czy otrzymałaś wiadomość powitalną.</li>
+      <li>Dodaj mój adres e-mail do swoich kontaktów.</li>
+      <li>Jeśli wiadomości nie ma w skrzynce głównej, zajrzyj do folderu Oferty lub Spam.</li>
+    </ul>
+    <p style="margin:0">Nie potrzebujesz zeszytu, drukarki ani specjalnych przygotowań. Wszystkie potrzebne materiały znajdziesz na kolejnych stronach.</p>
+  </div>
 </div></section>
 
 <section class="dark"><div class="w">
-  <div class="figury" style="font-size:40px">♛</div>
-  <h2>Do zobaczenia jutro</h2>
-  <p>Jutro rano w Twojej skrzynce pojawi się karta dnia 1: <b style="color:var(--g2)">Twoje automatyczne ruchy</b>.</p>
-  <p>Na dziś masz tylko jedno zadanie: zauważ, ile razy przejmiesz coś, zanim ktokolwiek Cię o to poprosi.</p>
-  <div class="podpis">Joanna</div>
+  <div class="figury" style="font-size:30px;letter-spacing:0;margin-bottom:10px">♛</div>
+  <h2>Zanim wykonasz pierwszy ruch…</h2>
+  <p>Mam dla Ciebie jedno małe zadanie.</p>
+  <p>Zwróć dzisiaj uwagę na to, ile razy powiesz albo pomyślisz:</p>
+  <p class="zd">„Dobra, zostaw, ja to zrobię”.</p>
+  <p>Nie próbuj jeszcze niczego zmieniać. Po prostu zauważ.</p>
+  <p>Być może jutro spojrzysz na te słowa nieco inaczej.</p>
+  <hr>
+  <div class="podpis"><small>Do zobaczenia,</small>Joanna</div>
 </div></section>
+</main>
 
 <footer>Let Your Soul Glow · letyoursoulglow.net</footer>
 </body>
