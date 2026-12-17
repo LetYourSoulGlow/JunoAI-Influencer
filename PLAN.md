@@ -105,5 +105,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 ## Na 17.12
 1. 5 maili dziennych w Systeme (?src=wyzwanie-d1…d5) + grafiki nagłówków i przycisków w kolorach wyzwania (zamiast starych z poprzedniego wyzwania).
 2. Film z klipów Higgsfield (styl „drzwi”) – najpierw plan scen, potem kredyty.
-3. Proces (indywidualny) + link w dniu 5 (#TU-LINK-DO-ZAPISU). Tekst zaproszenia: proces/zaproszenie-do-procesu-szkic.md (strona Procesu + dzień 5; sprawdzić wystawę Frida Kahlo/Tate Modern).
+3. Proces (indywidualny) + link w dniu 5 (#TU-LINK-DO-ZAPISU). Tekst zaproszenia: proces/zaproszenie-do-procesu-szkic.md (strona Procesu + dzień 5).
 4. Opcjonalnie: krótki regulamin + checkbox w Stripe.

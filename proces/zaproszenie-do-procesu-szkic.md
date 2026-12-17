@@ -24,7 +24,7 @@ W Procesie sprawdzamy:
 
 W szachach pionek, który przejdzie całą planszę, może zostać hetmanem. Ten Proces jest dla kobiety, która już zrobiła swój pierwszy ruch królowej.
 
-Wie, że na środku pokoju leżą skarpetki, a proszek do prania właśnie się skończył. Wie też, że w domu mieszkają inni domownicy, którzy są współodpowiedzialni za wspólną przestrzeń i potrafią odnaleźć drogę do sklepu. Więc zostawia skarpetki tam, gdzie leżą, i idzie na wystawę [DO SPRAWDZENIA: Frida Kahlo, Tate Modern], bo akurat są tanie bilety.
+Wie, że na środku pokoju leżą skarpetki, a proszek do prania właśnie się skończył. Wie też, że w domu mieszkają inni domownicy, którzy są współodpowiedzialni za wspólną przestrzeń i potrafią odnaleźć drogę do sklepu. Więc zostawia skarpetki tam, gdzie leżą, i idzie na wystawę Fridy Kahlo do Tate Modern, bo akurat są tanie bilety.
 
 Świat się nie zawalił. Skarpetki podobno też nie.
 
