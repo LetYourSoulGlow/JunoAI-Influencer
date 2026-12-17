@@ -107,3 +107,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 2. Film z klipów Higgsfield (styl „drzwi”) – najpierw plan scen, potem kredyty.
 3. Proces (indywidualny) + link w dniu 5 (#TU-LINK-DO-ZAPISU). Tekst zaproszenia: proces/zaproszenie-do-procesu-szkic.md (strona Procesu + dzień 5).
 4. Opcjonalnie: krótki regulamin + checkbox w Stripe.
+
+## Pomysł 17.12 – opinie + korona (do zrobienia)
+- Koniec dnia 5: korona do wydruku (PDF A4 do wycięcia) + „dyplom ukończenia” z humorem – dla każdej, która skończy (nie w zamian za opinię).
+- Opinie: krótki formularz (1 zdanie odkrycia, zgoda na publikację, podpis: imię / inicjał / anonimowo) + mail dzień 6 „Jak tam korona?” z prośbą o odpowiedź jednym zdaniem.
+- Wyzwanie startuje 29.12 razem z newsletterem. Maile dzienne krótkie (link do dnia) – wklejone przez Joannę.
