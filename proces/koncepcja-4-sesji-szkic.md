@@ -38,3 +38,17 @@ Propozycja układu stron (do decyzji 18.12): 6 stron, jak w wyzwaniu (powitanie 
 1. Powitanie: jak działa Proces, kalendarz do rezerwacji sesji, „Za kurtyną”, co przenosimy z wyzwania.
 2–5. Etapy 1–4: każda strona ma „przed sesją”, „po sesji – zapis partii” i „między sesjami”.
 6. Zamknięcie (tydzień 6): nowa gra, podsumowanie całej partii, co dalej.
+
+## Rytm 6 tygodni (pomysł Joanny 17.12, do potwierdzenia)
+
+Każda kobieta zaczyna w swoim czasie, więc „tydzień 1” liczy się od jej pierwszej sesji, nie od daty w kalendarzu.
+
+- Przed startem: strona powitalna + krótkie przygotowanie do sesji 1 (ok. 15–20 min, korzysta z odpowiedzi z wyzwania). Rezerwuje sesje przez kalendarz.
+- Tydzień 1: sesja 1 – Korzeń
+- Tydzień 2: sesja 2 – Ciężar
+- Tydzień 3: przerwa – czas, żeby to, co oddała, się ułożyło
+- Tydzień 4: sesja 3 – Nowe miejsce
+- Tydzień 5: sesja 4 – Ruch w domu
+- Tydzień 6: przerwa – pierwszy nowy ruch w prawdziwym życiu + rozmowa kontrolna na koniec
+
+Zdanie dla klientek (propozycja): „6 tygodni to rama, nie wyścig. Jeśli któraś sesja poruszy więcej, możesz przesunąć kolejną.”
