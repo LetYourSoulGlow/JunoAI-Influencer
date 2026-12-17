@@ -27,3 +27,14 @@ Value stacking (z planu): 4 sesje × £70 + materiały ~£100 + rozmowa kontroln
 - Czy etapy 1–4 pasują do jej pracy (kolejność, nazwy).
 - Długość sesji i odstęp między nimi (np. co tydzień / co 2 tygodnie).
 - Które dodatki wchodzą do pilotażu.
+
+## Ustalenia Joanny 17.12 wieczorem
+
+- Proces trwa 6 tygodni: 4 sesje + 2 tygodnie pracy indywidualnej. Dopisać, że niektóre sesje mogą być trudniejsze i warto dać sobie więcej czasu między nimi.
+- Po zapisie mail z linkiem do kalendarza, gdzie rezerwuje 4 sesje (jak w „5 krokach do swobody”).
+- Osobna strona na każdy etap, w tym samym stylu co wyzwanie (klientka zna już ten sposób pracy).
+
+Propozycja układu stron (do decyzji 18.12): 6 stron, jak w wyzwaniu (powitanie + dni):
+1. Powitanie: jak działa Proces, kalendarz do rezerwacji sesji, „Za kurtyną”, co przenosimy z wyzwania.
+2–5. Etapy 1–4: każda strona ma „przed sesją”, „po sesji – zapis partii” i „między sesjami”.
+6. Zamknięcie (tydzień 6): nowa gra, podsumowanie całej partii, co dalej.
