@@ -145,3 +145,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Test lokalny (wstrzyknięcie w HTML): przed zgodą 0 zapytań do Facebooka; po „Zgoda” piksel ładuje się jak wcześniej; zgoda pamiętana po przeładowaniu.
 - Zostaje: _fbp ustawiane po stronie serwera (PHP) przez official-facebook-pixel i facebook-for-woocommerce. Propozycja: wyłączyć zdublowaną wtyczkę official-facebook-pixel.
 - Po wklejeniu: wyłączyć CookieYes (cookie-law-info), poprawić tabelę cookies w polityce (strona 1943) i dodać link „Zmień ustawienia cookies” (id open_preferences_center).
+- 18.12: TermsFeed na żywo, CookieYes wyłączony i usunięty, noindex zdjęty z całej strony (strony wyzwania nadal noindex przez WPCode). Polityka 1943 zaktualizowana (TermsFeed, sbjs_*, wffn_*, link open_preferences_center).
+- Nadal aktywne do decyzji: Tutor LMS, Szablony startowe, Hostinger AI, Faktury PDF, FunnelKit (3), Spectra, PayU, 3 wtyczki Stripe. _fbp ustawia serwerowo Meta for WooCommerce.
