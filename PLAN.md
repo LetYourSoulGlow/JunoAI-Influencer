@@ -139,3 +139,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Cookies: test z przeglądarki pokazał, że _fbp i piksel Meta ładują się przed zgodą. Poza tym bez zgody ustawiają się: sbjs_* (WooCommerce), wffn_* (FunnelKit), breakdance_* (licznik). Do zrobienia: skan CookieYes, przypisanie kategorii, potem dopisać te cookies do tabeli w polityce.
 - Strona events ma inny piksel (1273502144138933) i GA4 (G-KW8G1V81MZ) oraz baner TermsFeed. Zostaje bez zmian.
 - Tydzień IV: szkic WP 1951 (proces-tydzien-4), grafika media 1950 (odbita w poziomie w CSS). Karty: 3 wersje ruchu z sesji (Na rozgrzewkę / Do sprawdzenia / Pełny ruch) + pole „Mój ruch z sesji”.
+
+## Cookies: przejście z CookieYes na TermsFeed (18.12.2026)
+- Fragment do WPCode: regulamin/wpcode-cookies-termsfeed.html (Site Wide Header, najwyższy priorytet). MCP nie widzi typu wpcode, więc Joanna wkleja ręcznie.
+- Test lokalny (wstrzyknięcie w HTML): przed zgodą 0 zapytań do Facebooka; po „Zgoda” piksel ładuje się jak wcześniej; zgoda pamiętana po przeładowaniu.
+- Zostaje: _fbp ustawiane po stronie serwera (PHP) przez official-facebook-pixel i facebook-for-woocommerce. Propozycja: wyłączyć zdublowaną wtyczkę official-facebook-pixel.
+- Po wklejeniu: wyłączyć CookieYes (cookie-law-info), poprawić tabelę cookies w polityce (strona 1943) i dodać link „Zmień ustawienia cookies” (id open_preferences_center).

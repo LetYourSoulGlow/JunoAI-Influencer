@@ -1,0 +1,37 @@
+<!-- LYSG: zgoda na cookies (TermsFeed). Piksel Meta czeka na zgode "targeting". -->
+<script>
+(function(w,d){
+  if(!w.fbq){
+    var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!w._fbq){w._fbq=n;}
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+    w.lysgFbHold=true;
+  } else {
+    w.fbq.callMethod ? w.fbq('consent','revoke') : w.fbq.queue.unshift(['consent','revoke']);
+  }
+})(window,document);
+</script>
+<script type="text/plain" data-cookie-consent="targeting">
+(function(w,d){
+  if(!w.fbq){return;}
+  w.fbq('consent','grant');
+  if(w.lysgFbHold){
+    w.lysgFbHold=false;
+    var t=d.createElement('script');t.async=true;t.src='https://connect.facebook.net/en_US/fbevents.js';
+    var s=d.getElementsByTagName('script')[0];s.parentNode.insertBefore(t,s);
+  }
+})(window,document);
+</script>
+<script src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js" charset="UTF-8"></script>
+<script charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({"notice_banner_type":"headline","consent_type":"express","palette":"light","language":"pl","page_load_consent_levels":["strictly-necessary"],"notice_banner_reject_button_hide":false,"preferences_center_close_button_hide":false,"page_refresh_confirmation_buttons":false,"website_privacy_policy_url":"https://letyoursoulglow.net/polityka-prywatnosci/","website_name":"letyoursoulglow.net"});
+});
+</script>
+<style>
+.termsfeed-com---palette-light .cc-nb-okagree,.termsfeed-com---palette-light .cc-nb-reject,.termsfeed-com---palette-light .cc-cp-foot-save{background-color:#632238!important;color:#fff!important}
+.termsfeed-com---palette-light .cc-nb-changep{background-color:#f5efe5!important;color:#302620!important}
+.termsfeed-com---palette-light.termsfeed-com---nb{background-color:#faf7f1!important}
+.termsfeed-com---palette-light .cc-nb-title,.termsfeed-com---palette-light .cc-nb-text{color:#302620!important}
+</style>
+<!-- koniec: zgoda na cookies -->
