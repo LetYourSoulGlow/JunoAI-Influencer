@@ -112,3 +112,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Koniec dnia 5: korona do wydruku (PDF A4 do wycięcia) + „dyplom ukończenia” z humorem – dla każdej, która skończy (nie w zamian za opinię).
 - Opinie: krótki formularz (1 zdanie odkrycia, zgoda na publikację, podpis: imię / inicjał / anonimowo) + mail dzień 6 „Jak tam korona?” z prośbą o odpowiedź jednym zdaniem.
 - Wyzwanie startuje 29.12 razem z newsletterem. Maile dzienne krótkie (link do dnia) – wklejone przez Joannę.
+
+## 18.12 – Proces: strony sesji
+- Decyzja Joanny: 6 stron HTML (powitanie, sesje I–IV, zakończenie); landing Procesu i zakończenie na końcu. Wszystkie jako szkice, Joanna zatwierdza razem. Nie poprawiamy w nieskończoność – poprawki po pierwszych uczestniczkach.
+- Sesja I „Twoje miejsce na planszy”: szkic WP id 1933, slug proces-sesja-1, grafika media 1932. Źródło: proces/wp/proces-sesja-1.txt (build: proces/wp/build_sesja_1.py, narzędzie = szachownica Joanny, localStorage 'lysg-mapa-zycia-v1').
+- Przy publikacji: dopisać 1933 (i kolejne strony Procesu) do snippetu noindex w WPCode.
+- Grafiki sesji II–IV: proces/grafiki/ (do wgrania przy kolejnych stronach).

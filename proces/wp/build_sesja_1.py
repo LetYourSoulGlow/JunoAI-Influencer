@@ -34,7 +34,7 @@ tc=src[src.index('<style>')+7:src.index('</style>')]
 chess=re.search(r"@font-face\{font-family:Chess;[^}]*\}",tc).group(0)
 tc=re.sub(r'@font-face\{[^}]*\}','',tc)
 tc=re.sub(r':root\{[^}]*\}','',tc)
-tc=tc.replace('Cormorant,Georgia,serif','var(--serif)').replace('Manrope,Arial,sans-serif','var(--sans)').replace('font:24px Cormorant','font:24px var(--serif)').replace('font:10px Manrope','font:10px var(--sans)').replace('Chess,serif','Chess,"DejaVu Sans",serif')
+tc=tc.replace('Cormorant,Georgia,serif','var(--serif)').replace('Manrope,Arial,sans-serif','var(--sans)').replace('font:24px Cormorant','font:24px var(--serif)').replace('font:10px Manrope','font:10px var(--sans)').replace('Chess,serif','"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2","DejaVu Sans",serif').replace("Chess,'DejaVu Sans',serif",'"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2","DejaVu Sans",serif')
 DROP=('body','header','main','.brand','h1','h1 em','.intro','.intro p','.intro-quote','footer','*','h1,h2,h3,p','.eyebrow','.print-only h1','.header-label','.brand strong','.brand{')
 def scope(css,printmode=False):
     out=[];i=0
@@ -135,7 +135,7 @@ assert '&' not in js, [m for m in re.findall(r'.{20}&.{20}',js)]
 # keep the page's own reset button working: Day footer not used here
 
 html=f'''<!-- wp:html -->
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;700&display=swap" rel="stylesheet"><style>{chess}{base}{vars_css}{tool_css}{fix}{page_css}</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;700&display=swap" rel="stylesheet"><style>{base}{vars_css}{tool_css}{fix}{page_css}</style>
 <div class="tr-wp" id="tr"><header class="topbar"><div class="wrap"><div class="brand">LET YOUR SOUL GLOW</div><div class="dots" aria-label="Sesja 1 z 4"><em style="font-style:normal;margin-right:6px">Proces</em><i class="on">I</i><i>II</i><i>III</i><i>IV</i></div></div></header><main>
 <section class="hero"><img src="{IMG}" alt="Złota królowa na szachownicy, otoczona ciasno ustawionymi czarnymi figurami" fetchpriority="high"><div class="wrap hero-inner"><div class="eyebrow gold">Sesja I z IV · przygotowanie</div><h1>Twoje miejsce<br><em>na planszy.</em></h1><p class="tagline">Gdyby Twoje życie było szachownicą…</p><p class="intro">Wyobraź sobie, że wszystko, co zajmuje miejsce w Twoim życiu, możesz przedstawić za pomocą figur.</p><a class="button" href="#zanim">Zaczynamy <span aria-hidden="true">↓</span></a></div></section>
 <section class="before" id="zanim"><div class="wrap narrow"><div class="eyebrow muted">Zanim zaczniesz</div><p class="lead">Twoja praca. Rodzina. Pieniądze. Odpoczynek. Relacje. Obowiązki. Plany, które realizujesz, i te, które od dawna czekają na swoją kolej.</p><p>Na tej planszy znajdzie się również jedna szczególnie ważna figura – Ty.</p><p>Zazwyczaj patrzysz na swoje życie od środka. Dzisiaj spróbujesz spojrzeć na nie z góry.</p><p>Nie będziemy rozgrywać partii szachów. Nie musisz znać zasad gry. Nie grozi Ci również szach-mat.</p><p class="rules">Tym razem to Ty ustalasz reguły.</p>
