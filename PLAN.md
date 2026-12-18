@@ -180,3 +180,10 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Strona decyzji (1937): te same zasady w opcjach i notce.
 - Landing (1972): tekst przy cenie i FAQ „Jak wyglądają spotkania?” mówią o wyborze terminów zaraz po zapisie.
 - Hashe zgodne z plikami lokalnymi. Slug TidyCal (zycie-z-wieksza-swoboda) zostaje; widoczna nazwa już nowa.
+
+## 2026-12-18 · Plan maili Procesu w Systeme (na 19.12)
+- Tag zakupu: istniejący „Proces” (id 2267015, ma go tylko Joanna, testowo). Dodatkowe: „Proces – kontynuuję”, „Proces – kończę” (+ ew. „Proces – po sesji I”).
+- Zakup → formularz Systeme na stronie powitalnej (1973) → tag „Proces” → kampania „Proces – część 1” (powitanie + sesja I, mail decyzyjny, przypomnienie po 48 h).
+- Klik „Kontynuuję” w mailu → tag, wypis z części 1, zapis do „Proces – część 2” (tydzień II–VI co 7 dni). Klik „Kończę” → tag, wypis, Joanna potwierdza i zwraca £172.
+- Do decyzji: mail decyzyjny automatycznie (np. 7 dni) czy ręcznie tagiem „po sesji I”.
+- Quiz: tagi Poszukiwaczka/Kreatorka/Obserwatorka/Wojowniczka zostają, wyłączyć reguły, które je nadają, i stronę quizu w lejkach.
