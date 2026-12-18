@@ -64,8 +64,11 @@ SYMJS="{queen:'♛\\uFE0E',pawn:'♟\\uFE0E',knight:'♞\\uFE0E',rook:'♜\\uFE0
 
 # ---------- Tydzień V
 s5=open(os.path.join(P,'Twoj_ruch_Tydzien_5_Strategia_krolowej.html'),encoding='utf-8').read()
+SZAFA=U+'proces-szafa-z-rolami.webp'
+s5=re.sub(r"background-image:url\('data:image/webp;base64,[A-Za-z0-9+/=]+'\)","background-image:url('"+SZAFA+"')",s5)
+assert 'data:image' not in s5[:s5.index('</style>')]
 hero5=f'''<section class="hero"><img src="{IMG5}" alt="Złota szachowa królowa na szachownicy obok otwartego notesu z rozpisanymi partiami" fetchpriority="high"><div class="wrap hero-inner"><div class="eyebrow gold">Tydzień V · sesja IV</div><h1>Strategia <em>królowej.</em></h1><p class="tagline">Jeden ruch może zmienić sytuację. Strategia pomaga zmienić sposób, w jaki układasz swoje życie.</p><p class="intro">Nie chodzi o to, żeby mieć wszystko pod kontrolą. Chodzi o to, żeby Twoje potrzeby, plany i wybory miały na planszy swoje stałe miejsce.</p><a class="button" href="#start">Ułóż swoją strategię <span aria-hidden="true">↓</span></a></div></section>'''
-w5=page(s5,4,5,hero5)
+w5=page(s5,4,5,hero5,mreps=[('class="section wardrobe"','class="zsec wardrobe"')])
 open(os.path.join(HERE,'proces-tydzien-5.txt'),'w').write(w5); print('V',len(w5))
 
 # ---------- Tydzień VI

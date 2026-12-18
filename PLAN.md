@@ -155,3 +155,10 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Do publikacji razem z resztą Procesu (+ noindex w WPCode).
 - 18.12: piksel Meta 1554720809034503 przeniesiony do fragmentu WPCode (regulamin/wpcode-cookies-termsfeed.html), żeby można było wyłączyć Meta for WooCommerce. Strony z własnym fbq('init') są pomijane (bez podwójnego PageView). Test lokalny: 0 żądań do Meta przed zgodą; po zgodzie 1× PageView; na stronie z własnym pikselem PageView+ViewContent bez duplikatu. Po wyłączeniu WooCommerce/FunnelKit/Stripe-wtyczek: usunąć ich wiersze z tabeli cookies w polityce (1943).
 - 18.12 (po wyłączeniu wtyczek): działa WooCommerce + 7 innych. Świeża wersja stron: 0 żądań do Meta przed zgodą, 1× PageView po zgodzie. LiteSpeed trzymał stary cache z kodem Meta for WooCommerce → Joanna ma wyczyścić cache. Polityka 1943: usunięte cookies Stripe i FunnelKit.
+
+## 18.12 – szafa, fakt czy film, landing i powitanie Procesu
+- Joanna opublikowała strony Procesu (1933, 1934, 1936, 1937, 1941, 1951, 1960, 1961); noindex działa.
+- Tydzień 5 (1960, opublikowany): nowa wersja z szafą z rolami (sprite 1968). Hash zgodny.
+- Tydzień 3: pole „Co dopowiedziała moja głowa?” + komentarz „pełnometrażowy film” + „♞ Jakiego ruchu jeszcze nie rozważyłam?”. Zbudowane i przetestowane (stare wpisy się wczytują), NIE wgrane – strona 1941 jest publiczna, czeka na „tak”.
+- Landing Procesu: szkic 1972 /twoj-ruch-proces/ (£247, humor Joanny, nasze grafiki, przycisk płatności wyłączony do czasu linku Stripe). Stary landing 1889 /5-krokow-do-swobody/ – decyzja Joanny.
+- Strona powitalna: szkic 1973 /twoj-ruch-proces-witaj/ (dopisana do noindex). Stara 1724 /witaj-w-procesie/ – decyzja Joanny.

@@ -82,12 +82,23 @@ main=src[src.index('<main>')+6:src.index('</main>')]
 main=(main.replace('class="button','class="zbtn').replace('class="page section"','class="page zsec"').replace('class="section prep"','class="zsec prep"').replace('class="section"','class="zsec"').replace('class="section-head"','class="zhead"')
       .replace('class="footer-quote"','class="zquote"').replace('class="privacy"','class="zprivacy"'))
 main=main.replace('<span class="chess">♛</span>','<span class="chess">♛&#xFE0E;</span>')
+# ---- fakt czy film + kolejny ruch (dodane 18.12)
+OPT_OLD='<label class="field"><span>Jaką inną możliwość widzę?</span><small>Nie musisz jej realizować. Możesz też nie mieć jeszcze odpowiedzi.</small><textarea id="option" placeholder="Np. mogłam zapytać, gdzie ostatnio je widział…" maxlength="10000"></textarea></label>'
+OPT_NEW=('<label class="field"><span>Co dopowiedziała moja głowa?</span><small>Fakt to to, co nagrałaby kamera. Reszta to dopowiedzenia: przypuszczenia, czarne scenariusze, „na pewno pomyśli, że…”.</small><textarea id="story" placeholder="Np. „Na pewno się obrazi i do wieczora będzie cisza.”" maxlength="10000"></textarea></label>'
+ '<p class="film-note">Gratulacje. Twój umysł właśnie wyprodukował pełnometrażowy film na podstawie jednego zdania. Sprawdźmy, czy scenariusz jest zgodny z rzeczywistością.</p>'
+ '<label class="field wide"><span><span class="knight" aria-hidden="true">♞&#xFE0E;</span> Jakiego ruchu jeszcze nie rozważyłam?</span><small>Mogę poczekać. Mogę ustalić konkretną godzinę. Mogę sprawdzić, czy moje przewidywania rzeczywiście się potwierdzą. Nie musisz niczego realizować; możesz też nie mieć jeszcze odpowiedzi.</small><textarea id="option" placeholder="Np. mogłam zapytać, gdzie ostatnio je widział…" maxlength="10000"></textarea></label>')
+assert OPT_OLD in main
+main=main.replace(OPT_OLD,OPT_NEW)
+page_css+='#tr .zk .film-note{grid-column:1/-1;font:italic 21px/1.35 var(--serif);color:var(--wine);background:#f6eee3;border-left:3px solid var(--gold);padding:14px 18px}#tr .zk .field.wide{grid-column:1/-1}#tr .zk .knight{font-family:'+SYM+';color:var(--gold);font-weight:400}@media(max-width:760px){#tr .zk .film-note{font-size:19px}}'
 
 # ---- JS (no ampersands for WordPress)
 js=src[src.index('<script>')+8:src.index('</script>')]
 VALID_OLD=re.search(r'const valid=v=>[^\n]*?;\nlet state',js).group(0)[:-10]
 VALID_NEW="const valid=v=>{if(!v||v.version!==1||!Number.isInteger(v.day)||v.day<0||v.day>6)return false;if(!Array.isArray(v.days)||v.days.length!==7)return false;if(!v.days.every(d=>d?fields.every(f=>str(d[f])):false))return false;if(!Array.isArray(v.selected)||v.selected.length>6)return false;if(!v.selected.every(i=>Number.isInteger(i)?(i>=0?i<cards.length:false):false))return false;if(new Set(v.selected).size!==v.selected.length)return false;if(!['summary','manual','topic'].every(f=>str(v[f])))return false;return v.choice==='manual'||(Number.isInteger(v.choice)?(v.choice>=0?v.choice<7:false):false)};"
 reps=[
+("fields=['situation','reaction','notice','option'],labels=['Co się wydarzyło?','Jak zareagowałam?','Co tym razem zauważyłam?','Jaką inną możliwość widzę?'];","fields=['situation','reaction','notice','story','option'],labels=['Co się wydarzyło?','Jak zareagowałam?','Co tym razem zauważyłam?','Co dopowiedziała moja głowa?','Jakiego ruchu jeszcze nie rozważyłam?'];const norm=v=>{if(v)if(Array.isArray(v.days))v.days.forEach(d=>{if(d)if(typeof d==='object')fields.forEach(f=>{if(d[f]===undefined)d[f]=''})});return v};"),
+("if(valid(v))state=v","if(valid(norm(v)))state=v"),
+("if(!valid(v))throw Error();","if(!valid(norm(v)))throw Error();"),
 ("const str=v=>typeof v==='string'&&v.length<=10000;","const str=v=>typeof v==='string'?v.length<=10000:false;"),
 (VALID_OLD,VALID_NEW),
 ("if(state.choice!=='manual'&&!filled(state.choice))state.choice='manual';","if(state.choice!=='manual'?!filled(state.choice):false)state.choice='manual';"),
