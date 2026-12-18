@@ -174,3 +174,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Luka: po zakupie Procesu nikt automatycznie nie wysyła wiadomości z linkiem TidyCal (strona powitalna mówi „sprawdź wiadomość ode mnie”). Propozycja: przycisk TidyCal na stronie powitalnej + ręczny mail na start.
 - Joanna: nagranie filmiku (niedziela), zdjęcie „Cześć, jestem Joanna” na landingu Procesu.
 - Powitanie 1973 (na żywo): przycisk „Zarezerwuj swoje sesje →” + krok „Zarezerwuj swoje cztery sesje” (rytm: tydz. 1, 2, przerwa, 4, 5) → TidyCal https://tidycal.com/jdorobisz/zycie-z-wieksza-swoboda (pakiet 4 sesji). „Sprawdź skrzynkę” = potwierdzenie TidyCal + ręczny mail Joanny z materiałami tygodnia I. Hash 8a0bceea…
+
+## 2026-12-18 · Rezerwacja wszystkich 4 sesji z góry
+- Regulamin (1934) p.6: terminy II–IV zostają przy kontynuacji, są odwoływane przy rezygnacji, wstrzymane przy braku decyzji przed sesją II. P.9: TidyCal na stronie powitalnej, wszystkie 4 terminy od razu, II–IV wstępne do decyzji po sesji I.
+- Strona decyzji (1937): te same zasady w opcjach i notce.
+- Landing (1972): tekst przy cenie i FAQ „Jak wyglądają spotkania?” mówią o wyborze terminów zaraz po zapisie.
+- Hashe zgodne z plikami lokalnymi. Slug TidyCal (zycie-z-wieksza-swoboda) zostaje; widoczna nazwa już nowa.

@@ -114,6 +114,8 @@ b=rep(b,'<!-- Przed publikacją dodaj tutaj linki do regulaminu i polityki prywa
  '<p class="small">Przed zakupem zapoznaj się z <a href="'+REG+'">regulaminem</a> (warunki uczestnictwa, rezerwacji sesji i zwrotów) oraz <a href="'+PRIV+'">polityką prywatności</a>.</p>')
 b=b.replace('<!-- KONFIGURACJA: wstaw prawdziwy adres Stripe w href, usuń aria-disabled i ustaw data-ready="true". -->','')
 STRIPE='https://buy.stripe.com/4gMbJ27SW8n47PD1sSgMw0f'
+b=rep(b,'Po zapisie otrzymasz wiadomość powitalną oraz instrukcje rezerwacji pierwszej sesji. Kolejne spotkania będziemy planować w trakcie procesu.','Po zapisie od razu wybierzesz terminy wszystkich czterech sesji. Dostaniesz też ode mnie wiadomość powitalną z materiałami pierwszego tygodnia.')
+b=rep(b,'Terminy ustalamy w trakcie procesu.','Terminy wybierasz sama w kalendarzu zaraz po zapisie.')
 b=rep(b,'<a class="button" id="checkout" href="#zapis" aria-disabled="true" data-ready="false">Dołączam do procesu →</a><p id="checkout-note" class="small">Link do płatności zostanie dodany przed uruchomieniem zapisów.</p>',
  '<a class="button" id="checkout" href="'+STRIPE+'" data-ready="true">Dołączam do procesu →</a><p id="checkout-note" class="small" hidden>Link do płatności zostanie dodany przed uruchomieniem zapisów.</p>')
 b=rep(b,'<div class="kicker">Proces indywidualny</div><h2>Twój ruch.</h2>',
