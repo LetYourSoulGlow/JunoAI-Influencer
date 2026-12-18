@@ -153,3 +153,4 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Media: 1954 hero V, 1955 hero VI, 1956 podgląd talii, 1957 PDF talii (osobny plik do pobrania).
 - Poprawka odstępów na telefonie (.page.zsec) dodana też w szkicach 1941 i 1951.
 - Do publikacji razem z resztą Procesu (+ noindex w WPCode).
+- 18.12: piksel Meta 1554720809034503 przeniesiony do fragmentu WPCode (regulamin/wpcode-cookies-termsfeed.html), żeby można było wyłączyć Meta for WooCommerce. Strony z własnym fbq('init') są pomijane (bez podwójnego PageView). Test lokalny: 0 żądań do Meta przed zgodą; po zgodzie 1× PageView; na stronie z własnym pikselem PageView+ViewContent bez duplikatu. Po wyłączeniu WooCommerce/FunnelKit/Stripe-wtyczek: usunąć ich wiersze z tabeli cookies w polityce (1943).

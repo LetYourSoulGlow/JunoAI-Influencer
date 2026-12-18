@@ -11,6 +11,20 @@
   }
 })(window,document);
 </script>
+<script id="lysg-pixel">
+/* Piksel Meta dla calej strony (zamiast wtyczki Meta for WooCommerce).
+   Strony, ktore maja wlasny kod piksela (np. Twoj ruch), sa pomijane, zeby nie liczyc wizyty dwa razy.
+   Nic nie jest wysylane do Meta przed zgoda "targeting". */
+(function(w,d){
+  var ID='1554720809034503';
+  d.addEventListener('DOMContentLoaded',function(){
+    var own=new RegExp("fbq\\(\\s*['\"]init['\"]\\s*,\\s*['\"]"+ID);
+    for(var i=0;i<d.scripts.length;i++){ if(d.scripts[i].id!=='lysg-pixel' && own.test(d.scripts[i].text||'')) return; }
+    w.fbq('init',ID);
+    w.fbq('track','PageView');
+  });
+})(window,document);
+</script>
 <script type="text/plain" data-cookie-consent="targeting">
 (function(w,d){
   if(!w.fbq){return;}
