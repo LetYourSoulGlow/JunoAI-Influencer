@@ -129,3 +129,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Sesja II: dodana warstwa „Zajrzyj za kurtynę” (pytania z innej perspektywy) z nowego pliku Joanny.
 
 - Tydzień III „Pomiędzy ruchami”: szkic WP 1941 (slug proces-tydzien-3), grafika media 1940. Dodać 1941 do snippetu noindex przy publikacji.
+- Nowy ogólny regulamin: szkic WP 1942 (slug regulamin-ogolny), plik regulamin/regulamin-ogolny-wp.txt. Po akceptacji przenieść treść do strony 1242 (/regulamin/). Do potwierdzenia: zasady warsztatów (14 dni), sesje 24 h.
+- Polityka prywatności (strona 3) i „Warunki płatności i zwrotu kosztów” (strona 10) są na żywo puste. Tekstu nie ma w rewizjach WP, na Dysku ani w archiwum internetu.
