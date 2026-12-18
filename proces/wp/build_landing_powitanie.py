@@ -113,13 +113,18 @@ b=rep(b,'<div class="amount">£250</div>','<div class="amount">£247</div><p cla
 b=rep(b,'<!-- Przed publikacją dodaj tutaj linki do regulaminu i polityki prywatności. --><p class="small">Przed zakupem zapoznaj się z warunkami uczestnictwa i zasadami rezerwacji sesji.</p>',
  '<p class="small">Przed zakupem zapoznaj się z <a href="'+REG+'">regulaminem</a> (warunki uczestnictwa, rezerwacji sesji i zwrotów) oraz <a href="'+PRIV+'">polityką prywatności</a>.</p>')
 b=b.replace('<!-- KONFIGURACJA: wstaw prawdziwy adres Stripe w href, usuń aria-disabled i ustaw data-ready="true". -->','')
+STRIPE='https://buy.stripe.com/4gMbJ27SW8n47PD1sSgMw0f'
+b=rep(b,'<a class="button" id="checkout" href="#zapis" aria-disabled="true" data-ready="false">Dołączam do procesu →</a><p id="checkout-note" class="small">Link do płatności zostanie dodany przed uruchomieniem zapisów.</p>',
+ '<a class="button" id="checkout" href="'+STRIPE+'" data-ready="true">Dołączam do procesu →</a><p id="checkout-note" class="small" hidden>Link do płatności zostanie dodany przed uruchomieniem zapisów.</p>')
+b=rep(b,'<div class="kicker">Proces indywidualny</div><h2>Twój ruch.</h2>',
+ '<div class="kicker">6 tygodni świadomej zmiany</div><h2>Twój ruch.</h2><p class="offer-motto">Głęboka praca. Lekka forma.</p><p class="quip">Poważne podejście do człowieka, ale niekoniecznie do całej królewskiej ceremonii.</p>')
 # 6. Zakończenie
 b=rep(b,'<p>Nie musisz przebudowywać całego życia w sześć tygodni. Możesz zacząć od tego, że Twoje wybory znów będą miały w nim swoje miejsce.</p>',
- '<p>Być może przez lata byłaś królową organizacji cudzego życia.</p><p class="crown-line">Sprawdźmy, jak Ci pójdzie z własnym.</p>')
+ '<p>Być może przez lata byłaś królową organizacji cudzego życia.</p><p class="crown-line">Sprawdźmy, jak Ci pójdzie z własnym.</p><p class="rules-line">Proces jest nauką grania według własnych zasad. <span aria-hidden="true">♛&#xFE0E;</span></p>')
 b=b.replace('<footer class="footer">LET YOUR SOUL GLOW · TWÓJ RUCH</footer>','<footer class="footer">LET YOUR SOUL GLOW · TWÓJ RUCH · © 2026 Joanna Dorobisz</footer>')
 assert '£250' not in b and 'DATAIMG' not in b
 js="<script>(function(){var c=document.getElementById('checkout');if(!c)return;var ok=c.dataset.ready==='true'?/^https:\\/\\//i.test(c.getAttribute('href')):false;if(ok){c.removeAttribute('aria-disabled');document.getElementById('checkout-note').hidden=true}else{c.addEventListener('click',function(e){e.preventDefault()})}})()</script>"
-L=wrap(css,b,js); assert '&&' not in js
+L=wrap(css+'#tr .offer-motto{font:28px/1.2 var(--serif);color:var(--gold-light);margin:14px 0 0}#tr .rules-line{margin-top:18px;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}',b,js); assert '&&' not in js
 open(D+'wp/proces-landing.txt','w').write(L)
 
 # ================= POWITANIE =================
