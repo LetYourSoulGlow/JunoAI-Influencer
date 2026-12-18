@@ -122,7 +122,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Do zrobienia: regulamin (Wyzwanie + Proces) na WP + checkbox regulaminu w Stripe (przed płatnością); w formularzu Systeme osobny, NIEzaznaczony checkbox newslettera. Maile z materiałami wyzwania/procesu = realizacja usługi, nie marketing.
 
 ## 18.12 (cd.) – szkice w WordPressie
-- Regulamin: szkic, strona 1934, slug `regulamin-2` (slug `regulamin` zajmuje stara, opublikowana strona 1242 z 2025 r. – do decyzji Joanny).
+- Regulamin: szkic, strona 1934, slug `regulamin-twoj-ruch-proces`. Ogólny regulamin (1242, `/regulamin/`) zostaje – ale jest pusty (sam nagłówek), do uzupełnienia.
 - Proces – Sesja II „Za kurtyną”: szkic, strona 1936 (`proces-sesja-2`), obrazek media 1935. Narzędzie Joanny (karty reguł) bez zmian w treści.
 - Proces – strona decyzji „Czy jesteś gotowa na kolejny ruch?”: szkic, strona 1937 (`proces-decyzja`). Przyciski na razie otwierają gotowy e-mail do contact@ (data decyzji = data maila). Później można podmienić na formularz Systeme z tagami.
 - Przy publikacji: dodać 1933–1937 do snippetu noindex.
+- Sesja II: dodana warstwa „Zajrzyj za kurtynę” (pytania z innej perspektywy) z nowego pliku Joanny.

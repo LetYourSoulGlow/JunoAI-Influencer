@@ -1,5 +1,5 @@
 import re, sys
-SRC='/root/.claude/uploads/75144f64-dc31-5915-b5c5-107f91ba2fd3/d8004b61-Twoj_ruch_Sesja_2_Za_kurtyna.html'
+SRC='/root/.claude/uploads/75144f64-dc31-5915-b5c5-107f91ba2fd3/1a367570-Twoj_ruch_Sesja_2_Za_kurtyna_1.html'
 D1='/home/user/JunoAI-Influencer/wyzwanie/wp/twoj-ruch-dzien-1.txt'
 OUT='/home/user/JunoAI-Influencer/proces/wp/proces-sesja-2.txt'
 IMG=sys.argv[1] if len(sys.argv)>1 else 'https://letyoursoulglow.net/wp-content/uploads/2026/12/proces-sesja-2-za-kurtyna.jpg'
@@ -42,6 +42,7 @@ tc=(tc.replace('Cormorant,Georgia,serif','var(--serif)').replace('Manrope,Arial,
       .replace('Cormorant}','var(--serif)}').replace(' Manrope;',' var(--sans);').replace(' Manrope}',' var(--sans)}')
       .replace('Chess,serif',SYM))
 tc=re.sub(r'(\d)px Cormorant\b',r'\1px var(--serif)',tc); tc=re.sub(r'(\d)px Manrope\b',r'\1px var(--sans)',tc)
+tc=re.sub(r'/[\d.]+ Manrope\b',lambda m:m.group(0).replace('Manrope','var(--sans)'),tc)
 tc=re.sub(r'/1(\.\d+)? Cormorant\b',lambda m:m.group(0).replace('Cormorant','var(--serif)'),tc)
 assert 'Cormorant' not in tc and 'Manrope' not in tc and 'Chess' not in tc, re.findall(r'.{30}(?:Cormorant|Manrope|Chess).{10}',tc)
 # rename classes that clash with the WP base
@@ -84,6 +85,7 @@ main=main.replace('<p class="zprivacy">','<p class="zprivacy">🔒 ')
 # ---- JS (no ampersands for WordPress)
 js=src[src.index('<script>')+8:src.index('</script>')]
 reps=[
+("if(x.depth!==undefined&&(!Array.isArray(x.depth)||!x.depth.every(id=>ids.has(id))))return false;","if(x.depth!==undefined?(!Array.isArray(x.depth)||!x.depth.every(id=>ids.has(id))):false)return false;"),
 ("if(x.focus!==null&&!x.selected.includes(x.focus))return false;","if(x.focus!==null?!x.selected.includes(x.focus):false)return false;"),
 ("return fields.every(id=>typeof x.notes[id]==='string'&&x.notes[id].length<=10000)&&Object.keys(x.answers).every(id=>ids.has(id)&&Array.isArray(x.answers[id])&&x.answers[id].length===5&&x.answers[id].every(v=>typeof v==='string'&&v.length<=10000))",
  "const okS=v=>typeof v==='string'?v.length<=10000:false;if(!fields.every(id=>okS(x.notes[id])))return false;return Object.keys(x.answers).every(id=>ids.has(id)?(Array.isArray(x.answers[id])?(x.answers[id].length===5?x.answers[id].every(okS):false):false):false)"),
