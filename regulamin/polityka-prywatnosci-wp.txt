@@ -1,0 +1,43 @@
+<!-- wp:html -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Manrope:wght@400;700&display=swap" rel="stylesheet"><style>#reg{max-width:760px;margin:0 auto;padding:70px 24px 90px;color:#302620;font-family:Manrope,Arial,sans-serif;font-size:16px;line-height:1.75}#reg h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:clamp(2.6rem,6vw,3.8rem);line-height:1.05;margin:0 0 10px;color:#141110}#reg .eyebrow{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;font-weight:700;color:#632238}#reg h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:1.9rem;line-height:1.15;margin:44px 0 12px;color:#141110;padding-top:22px;border-top:1px solid #d9ccba}#reg p{margin:0 0 14px}#reg ul{margin:0 0 16px;padding-left:22px}#reg li{margin:4px 0}#reg a{color:#632238}#reg .form{background:#faf7f1;border-left:3px solid #bca06d;padding:18px 22px;margin:10px 0 18px;font-size:.95rem}#reg table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:.9rem}#reg th,#reg td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #d9ccba}#reg th{font-weight:700;background:#faf7f1}@media(max-width:600px){#reg table{font-size:.82rem}#reg th,#reg td{padding:6px}}</style><div id="reg"><div class="eyebrow">Let Your Soul Glow</div><h1>Polityka prywatności<br>i plików cookies</h1>
+<p><strong>Obowiązuje od: 29 grudnia 2026</strong></p>
+<p>Tu znajdziesz informacje o tym, jakie dane zbieram, po co, jak długo je przechowuję i jakie masz prawa. Piszę prostym językiem, bo prywatność to Twoja sprawa, a nie zagadka dla prawników.</p>
+<h2>1. Kto odpowiada za Twoje dane</h2>
+<p>Administratorką danych jest Joanna Dorobisz, działająca jako osoba samozatrudniona (self-employed) pod nazwą Let Your Soul Glow.<br>Adres: 41 Churchill Avenue, Basildon, SS14 3SB, Wielka Brytania<br>E-mail: <a href="mailto:contact@letyoursoulglow.net">contact@letyoursoulglow.net</a></p>
+<p>Dane przetwarzam zgodnie z UK GDPR, Data Protection Act 2018 oraz przepisami o plikach cookies (PECR).</p>
+<h2>2. Jakie dane zbieram i po co</h2>
+<table><tr><th>Sytuacja</th><th>Jakie dane</th><th>Po co i na jakiej podstawie</th></tr>
+<tr><td>Zakup (wyzwanie, program, sesja, warsztat, książka, e-book)</td><td>imię i nazwisko, e-mail, adres (przy książkach i rozliczeniach), informacje o zamówieniu</td><td>żeby zrealizować zakup (umowa) i prowadzić księgowość (obowiązek prawny)</td></tr>
+<tr><td>Rezerwacja sesji lub spotkania</td><td>imię, e-mail, termin, to, co sama wpiszesz w formularzu</td><td>żeby umówić i przeprowadzić spotkanie (umowa)</td></tr>
+<tr><td>Sesje, warsztaty, Proces</td><td>to, czym zdecydujesz się podzielić: sprawy rodzinne, emocje, czasem zdrowie</td><td>żeby z Tobą pracować. To dane szczególnie wrażliwe, więc przetwarzam je tylko za Twoją wyraźną zgodą, którą możesz w każdej chwili wycofać</td></tr>
+<tr><td>Newsletter i bezpłatne materiały (e-booki, quiz)</td><td>imię, e-mail, informacja, z czego korzystasz</td><td>żeby wysłać to, o co prosisz, a wiadomości marketingowe tylko za Twoją osobną zgodą</td></tr>
+<tr><td>Wiadomość e-mail do mnie</td><td>dane z wiadomości</td><td>żeby odpowiedzieć (mój uzasadniony interes)</td></tr>
+<tr><td>Korzystanie ze strony</td><td>adres IP, typ przeglądarki, pliki cookies</td><td>żeby strona działała i była bezpieczna (uzasadniony interes), a statystyki i reklamy tylko za Twoją zgodą</td></tr></table>
+<p>Podanie danych jest dobrowolne, ale bez niektórych nie mogę zrealizować zakupu ani umówić spotkania.</p>
+<h2>3. Poufność sesji</h2>
+<p>To, co mówisz na sesji, zostaje między nami. Nie nagrywam sesji bez Twojej wyraźnej zgody. Nie przekazuję nikomu treści naszych rozmów. Wyjątkiem byłaby sytuacja, w której wymaga tego prawo albo gdy chodzi o poważne zagrożenie życia lub zdrowia.</p>
+<p>Notatki, które zapisujesz na interaktywnych stronach wyzwania „Twój ruch” i Procesu, zostają w Twojej przeglądarce na Twoim urządzeniu. Nie są wysyłane do mnie ani nigdzie indziej. Możesz je w każdej chwili usunąć przyciskiem „Usuń dane”.</p>
+<h2>4. Komu powierzam dane</h2>
+<p>Korzystam z firm, które pomagają mi prowadzić działalność. Przetwarzają one dane na moje zlecenie i tylko w niezbędnym zakresie:</p>
+<ul><li><strong>Hostinger</strong>: serwer strony i formularze na stronie,</li><li><strong>Systeme.io</strong>: zapisy, e-maile, newsletter i dostęp do materiałów,</li><li><strong>Stripe</strong> i <strong>PayPal</strong>: płatności. Pełne dane karty widzi tylko operator płatności, nie ja,</li><li><strong>TidyCal</strong> i system rezerwacji na stronie: kalendarz sesji,</li><li><strong>Google</strong> (Google Meet) i <strong>Zoom</strong>: spotkania online,</li><li><strong>Meta</strong> (Facebook, Instagram): reklamy i grupa na Facebooku,</li><li><strong>CookieYes</strong>: zapamiętanie Twoich wyborów dotyczących cookies,</li><li>księgowość i doradcy, jeśli wymagają tego przepisy.</li></ul>
+<p>Nie sprzedaję Twoich danych. Niektóre z tych firm działają poza Wielką Brytanią, na przykład w UE lub w USA. Wtedy przekazanie danych jest zabezpieczone tak, jak wymaga UK GDPR, na przykład przez decyzję o odpowiednim poziomie ochrony albo umowy z klauzulami ochrony danych.</p>
+<p>Gdy dołączasz do mojej grupy na Facebooku albo piszesz do mnie przez Facebooka lub Instagrama, Meta przetwarza Twoje dane według własnych zasad.</p>
+<h2>5. Jak długo przechowuję dane</h2>
+<ul><li>dane zakupów i faktur: tak długo, jak wymagają przepisy podatkowe (zwykle 6 lat),</li><li>dane z sesji i Procesu: do 12 miesięcy po ostatnim spotkaniu, chyba że wcześniej poprosisz o usunięcie,</li><li>newsletter: do czasu wypisania się. Wypisać się możesz jednym kliknięciem w każdej wiadomości,</li><li>korespondencja: do 2 lat od zakończenia sprawy,</li><li>pliki cookies: zgodnie z tabelą w punkcie 7.</li></ul>
+<h2>6. Twoje prawa</h2>
+<p>Masz prawo:</p>
+<ul><li>dostać kopię swoich danych,</li><li>poprawić dane,</li><li>usunąć dane, jeśli nie muszę ich przechowywać z mocy prawa,</li><li>ograniczyć przetwarzanie albo się mu sprzeciwić,</li><li>przenieść dane do innej firmy,</li><li>wycofać zgodę w każdej chwili, bez wpływu na to, co działo się wcześniej.</li></ul>
+<p>Napisz na <a href="mailto:contact@letyoursoulglow.net">contact@letyoursoulglow.net</a>. Odpowiem w ciągu miesiąca. Jeśli uważasz, że przetwarzam Twoje dane niezgodnie z prawem, możesz złożyć skargę do brytyjskiego urzędu ochrony danych: Information Commissioner’s Office (ICO), ico.org.uk, tel. 0303 123 1113.</p>
+<h2>7. Pliki cookies</h2>
+<p>Cookies to małe pliki zapisywane w Twojej przeglądarce. Przy pierwszej wizycie zobaczysz baner. Niezbędne cookies działają zawsze. Pozostałe włączają się dopiero wtedy, gdy się na nie zgodzisz. Zdanie możesz zmienić w każdej chwili, klikając ikonę cookies na dole strony.</p>
+<table><tr><th>Rodzaj</th><th>Do czego</th><th>Przykłady i czas</th></tr>
+<tr><td>Niezbędne</td><td>działanie strony, koszyk, logowanie, bezpieczeństwo płatności, zapamiętanie zgody</td><td>cookieyes-consent (1 rok), cookies WooCommerce i WordPressa (sesja do 2 dni), __stripe_mid (1 rok), __stripe_sid (30 minut)</td></tr>
+<tr><td>Reklamowe (tylko za zgodą)</td><td>mierzenie skuteczności reklam na Facebooku i Instagramie i pokazywanie ich osobom, które odwiedziły stronę</td><td>_fbp (Meta, 3 miesiące), fr (Meta, 3 miesiące)</td></tr>
+<tr><td>Zewnętrzne elementy</td><td>kalendarz rezerwacji i czcionki, które ładują się z serwerów dostawców</td><td>TidyCal, Google Fonts. Dostawca widzi Twój adres IP</td></tr></table>
+<p>Cookies możesz też usunąć albo zablokować w ustawieniach przeglądarki. Część strony może wtedy nie działać.</p>
+<h2>8. Bezpieczeństwo i wiek</h2>
+<p>Strona korzysta z szyfrowanego połączenia (https). Dostęp do danych mam tylko ja. Moje usługi są przeznaczone dla osób dorosłych. Nie zbieram świadomie danych osób poniżej 18 lat.</p>
+<h2>9. Zmiany</h2>
+<p>Gdy zmienię sposób korzystania z danych, zaktualizuję tę stronę i datę na górze. O ważnych zmianach poinformuję osoby zapisane na newsletter.</p>
+</div>
+<!-- /wp:html -->

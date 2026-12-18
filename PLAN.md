@@ -131,3 +131,6 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Tydzień III „Pomiędzy ruchami”: szkic WP 1941 (slug proces-tydzien-3), grafika media 1940. Dodać 1941 do snippetu noindex przy publikacji.
 - Nowy ogólny regulamin: szkic WP 1942 (slug regulamin-ogolny), plik regulamin/regulamin-ogolny-wp.txt. Po akceptacji przenieść treść do strony 1242 (/regulamin/). Do potwierdzenia: zasady warsztatów (14 dni), sesje 24 h.
 - Polityka prywatności (strona 3) i „Warunki płatności i zwrotu kosztów” (strona 10) są na żywo puste. Tekstu nie ma w rewizjach WP, na Dysku ani w archiwum internetu.
+- Nowa polityka prywatności: szkic WP 1943 (slug polityka-prywatnosci-nowa), plik regulamin/polityka-prywatnosci-wp.txt. Po akceptacji przenieść do strony 3 (/polityka-prywatnosci/).
+- UWAGA: CookieYes nie ma skonfigurowanych cookies ani blokowania. Piksel Meta (1554720809034503) ładuje się przed zgodą. Przed publikacją polityki: skan w CookieYes i przypisanie Meta do kategorii „Advertisement”.
+- Tydzień IV: plik od Joanny w proces/. Czeka na decyzję o kartach (propozycja: 3 wersje ruchu z sesji zamiast 6 rodzajów ruchów). Grafika: sesja-3-ruch.jpg.
