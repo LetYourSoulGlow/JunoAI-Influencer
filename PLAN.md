@@ -162,3 +162,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Tydzień 3: pole „Co dopowiedziała moja głowa?” + komentarz „pełnometrażowy film” + „♞ Jakiego ruchu jeszcze nie rozważyłam?”. Zbudowane i przetestowane (stare wpisy się wczytują), NIE wgrane – strona 1941 jest publiczna, czeka na „tak”.
 - Landing Procesu: szkic 1972 /twoj-ruch-proces/ (£247, humor Joanny, nasze grafiki, przycisk płatności wyłączony do czasu linku Stripe). Stary landing 1889 /5-krokow-do-swobody/ – decyzja Joanny.
 - Strona powitalna: szkic 1973 /twoj-ruch-proces-witaj/ (dopisana do noindex). Stara 1724 /witaj-w-procesie/ – decyzja Joanny.
+
+### 18.12 (cd.) – tydzień III na żywo, nowa strona powitalna
+- Strona 1941 (tydzień III) podmieniona na wersję z polem „Co dopowiedziała moja głowa?”, komentarzem o „pełnometrażowym filmie” i ♞ „Jakiego ruchu jeszcze nie rozważyłam?”. Hash zgodny (a7bea10f…), jeden blok (zbędny blok z wcięciami usunięty).
+- Szkic 1973 przemianowany: „Witaj w procesie – Twój ruch. Twoja gra.”, adres /witaj-w-procesie-twoj-ruch/ (do ustawienia w Stripe jako strona po płatności). Stara strona 1724 /witaj-w-procesie/ (Swoboda) – nietknięta, odłożona.
+- Strony Swobody (1889, 1724, 1672, 1861) odłożone – decyzja później.
