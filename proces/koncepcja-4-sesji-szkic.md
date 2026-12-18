@@ -52,3 +52,13 @@ Każda kobieta zaczyna w swoim czasie, więc „tydzień 1” liczy się od jej 
 - Tydzień 6: przerwa – pierwszy nowy ruch w prawdziwym życiu + rozmowa kontrolna na koniec
 
 Zdanie dla klientek (propozycja): „6 tygodni to rama, nie wyścig. Jeśli któraś sesja poruszy więcej, możesz przesunąć kolejną.”
+
+## Struktura Joanny 18.12 (zastępuje propozycję etapów wyżej)
+
+- Sesja I – Twoje miejsce na planszy: gdzie jesteś, gdzie chciałabyś być i co jest pomiędzy. Ustawienie wybranego problemu. HTML: Moja mapa życia (plansza obecna i plansza, którą chcę stworzyć).
+- Sesja II – Za kurtyną: indywidualna praca ustawieniowa (role w rodzinie, odpowiedzialność za innych, lojalności i przekonania, poczucie winy, stosunek do sukcesu, pieniędzy i potrzeb). Temat wybrany na podstawie sesji I. Obrazy z ustawienia = materiał do refleksji, nie dowód nieznanych wydarzeń. HTML: Karty ukrytych reguł (czego się nauczyłam / co nadal potrzebne / co kwestionuję). Potem przerwa.
+- Sesja III – Ruch, którego nie brałaś pod uwagę: co zauważyła w przerwie; praca z jej realnym celem. HTML: Symulator ruchów. Humor: „Zmiana strategii nie wymaga natychmiastowej abdykacji, rozwodu ani zakupu nieruchomości na Bali.”
+- Sesja IV – Strategia królowej: pełna sesja ustawieniowa + indywidualna strategia na najbliższe miesiące. HTML: Moja królewska strategia (cele, decyzje, ruchy, punkty kontrolne).
+
+Uwaga (propozycja): przykłady w sesji III (praca, biznes, relacja) trzymać przy jednym Wielorybie – w każdym obszarze pytamy, co biorę na siebie i co z tego oddaję.
+Grafiki: obecne z Higgsfield „poprawne, bez wow”; podoba się złota figura (zdjęcie z dailyforex.com – tylko inspiracja, nie używać). Plan nowych grafik do akceptacji.
