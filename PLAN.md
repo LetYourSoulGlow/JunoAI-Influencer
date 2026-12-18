@@ -118,3 +118,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Sesja I „Twoje miejsce na planszy”: szkic WP id 1933, slug proces-sesja-1, grafika media 1932. Źródło: proces/wp/proces-sesja-1.txt (build: proces/wp/build_sesja_1.py, narzędzie = szachownica Joanny, localStorage 'lysg-mapa-zycia-v1').
 - Przy publikacji: dopisać 1933 (i kolejne strony Procesu) do snippetu noindex w WPCode.
 - Grafiki sesji II–IV: proces/grafiki/ (do wgrania przy kolejnych stronach).
+- DECYZJA 18.12 (zwroty Procesu): Etap I = sesja I + materiały = £75. Rezygnacja po sesji I → zwrot £172 (z £247), w ciągu 14 dni, tą samą metodą. Strona pośrednia po sesji I: „Czy jesteś gotowa na kolejny ruch?” (tekst Joanny), Kontynuuję / Kończę przez Systeme (tagi), przypomnienie po 48 h, milczenie ≠ zgoda.
+- Do zrobienia: regulamin (Wyzwanie + Proces) na WP + checkbox regulaminu w Stripe (przed płatnością); w formularzu Systeme osobny, NIEzaznaczony checkbox newslettera. Maile z materiałami wyzwania/procesu = realizacja usługi, nie marketing.
