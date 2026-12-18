@@ -127,3 +127,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Proces – strona decyzji „Czy jesteś gotowa na kolejny ruch?”: szkic, strona 1937 (`proces-decyzja`). Przyciski na razie otwierają gotowy e-mail do contact@ (data decyzji = data maila). Później można podmienić na formularz Systeme z tagami.
 - Przy publikacji: dodać 1933–1937 do snippetu noindex.
 - Sesja II: dodana warstwa „Zajrzyj za kurtynę” (pytania z innej perspektywy) z nowego pliku Joanny.
+
+- Tydzień III „Pomiędzy ruchami”: szkic WP 1941 (slug proces-tydzien-3), grafika media 1940. Dodać 1941 do snippetu noindex przy publikacji.
