@@ -11,11 +11,14 @@
 <tr><td>Rezerwacja sesji lub spotkania</td><td>imię, e-mail, termin, to, co sama wpiszesz w formularzu</td><td>żeby umówić i przeprowadzić spotkanie (umowa)</td></tr>
 <tr><td>Sesje, warsztaty, Proces</td><td>to, czym zdecydujesz się podzielić: sprawy rodzinne, emocje, czasem zdrowie</td><td>żeby z Tobą pracować. To dane szczególnie wrażliwe, więc przetwarzam je tylko za Twoją wyraźną zgodą, którą możesz w każdej chwili wycofać</td></tr>
 <tr><td>Newsletter i bezpłatne materiały (e-booki, quiz)</td><td>imię, e-mail, informacja, z czego korzystasz</td><td>żeby wysłać to, o co prosisz, a wiadomości marketingowe tylko za Twoją osobną zgodą</td></tr>
+<tr><td>Reklamy w Meta (Facebook, Instagram)</td><td>adres e-mail w formie zaszyfrowanej (hash)</td><td>żeby pokazać reklamy osobom, które już mnie znają, albo je z reklam wykluczyć (mój uzasadniony interes). Meta usuwa adres po dopasowaniu. Możesz się temu sprzeciwić, pisząc do mnie</td></tr>
 <tr><td>Wiadomość e-mail do mnie</td><td>dane z wiadomości</td><td>żeby odpowiedzieć (mój uzasadniony interes)</td></tr>
 <tr><td>Korzystanie ze strony</td><td>adres IP, typ przeglądarki, pliki cookies</td><td>żeby strona działała i była bezpieczna (uzasadniony interes), a statystyki i reklamy tylko za Twoją zgodą</td></tr></table>
+<p>System do wysyłki e-maili zapisuje, czy wiadomość została otwarta i czy kliknięto link. Dzięki temu wysyłam Ci treści, które Cię interesują. Nie podejmuję wobec Ciebie żadnych decyzji wyłącznie automatycznie.</p>
 <p>Podanie danych jest dobrowolne, ale bez niektórych nie mogę zrealizować zakupu ani umówić spotkania.</p>
 <h2>3. Poufność sesji</h2>
-<p>To, co mówisz na sesji, zostaje między nami. Nie nagrywam sesji bez Twojej wyraźnej zgody. Nie przekazuję nikomu treści naszych rozmów. Wyjątkiem byłaby sytuacja, w której wymaga tego prawo albo gdy chodzi o poważne zagrożenie życia lub zdrowia.</p>
+<p>Obowiązuje mnie zasada poufności. To, co dzieje się na sesji, zostaje na sesji. Sesja odbywa się na żywo, między Tobą a mną, i nie jest nagrywana. Mogę robić krótkie notatki na własny użytek, ale nic poza tym. Nie używam treści sesji jako materiałów marketingowych ani sprzedażowych i nie przekazuję ich nikomu. Wyjątkiem byłaby tylko sytuacja, w której wymaga tego prawo albo gdy chodzi o poważne zagrożenie życia lub zdrowia.</p>
+<p>Ty możesz dzielić się wnioskami z sesji z bliskimi i zaufanymi osobami. To Twoja decyzja. Zachęcam jednak, żeby dać temu, co wypracujemy, czas i miejsce, żeby dojrzało. Zasiewamy ziarenko i pozwalamy mu kiełkować, zamiast co chwilę je odkopywać i sprawdzać, czy rośnie.</p>
 <p>Notatki, które zapisujesz na interaktywnych stronach wyzwania „Twój ruch” i Procesu, zostają w Twojej przeglądarce na Twoim urządzeniu. Nie są wysyłane do mnie ani nigdzie indziej. Możesz je w każdej chwili usunąć przyciskiem „Usuń dane”.</p>
 <h2>4. Komu powierzam dane</h2>
 <p>Korzystam z firm, które pomagają mi prowadzić działalność. Przetwarzają one dane na moje zlecenie i tylko w niezbędnym zakresie:</p>
@@ -37,7 +40,9 @@
 <p>Cookies możesz też usunąć albo zablokować w ustawieniach przeglądarki. Część strony może wtedy nie działać.</p>
 <h2>8. Bezpieczeństwo i wiek</h2>
 <p>Strona korzysta z szyfrowanego połączenia (https). Dostęp do danych mam tylko ja. Moje usługi są przeznaczone dla osób dorosłych. Nie zbieram świadomie danych osób poniżej 18 lat.</p>
-<h2>9. Zmiany</h2>
+<h2>9. Inne strony</h2>
+<p>Ta polityka dotyczy strony letyoursoulglow.net. Strony zewnętrzne, do których prowadzą linki (np. Systeme.io, TidyCal, Facebook), mają własne zasady prywatności.</p>
+<h2>10. Zmiany</h2>
 <p>Gdy zmienię sposób korzystania z danych, zaktualizuję tę stronę i datę na górze. O ważnych zmianach poinformuję osoby zapisane na newsletter.</p>
 </div>
 <!-- /wp:html -->

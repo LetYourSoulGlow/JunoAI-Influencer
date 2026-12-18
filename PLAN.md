@@ -134,3 +134,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Nowa polityka prywatności: szkic WP 1943 (slug polityka-prywatnosci-nowa), plik regulamin/polityka-prywatnosci-wp.txt. Po akceptacji przenieść do strony 3 (/polityka-prywatnosci/).
 - UWAGA: CookieYes nie ma skonfigurowanych cookies ani blokowania. Piksel Meta (1554720809034503) ładuje się przed zgodą. Przed publikacją polityki: skan w CookieYes i przypisanie Meta do kategorii „Advertisement”.
 - Tydzień IV: plik od Joanny w proces/. Czeka na decyzję o kartach (propozycja: 3 wersje ruchu z sesji zamiast 6 rodzajów ruchów). Grafika: sesja-3-ruch.jpg.
+- 18.12: regulamin i polityka prywatności SĄ NA ŻYWO. Stare strony Breakdance (1242 i 3) przeniesione do szkiców (regulamin-breakdance-stary, polityka-prywatnosci-breakdance-stara), bo Breakdance zasłaniał nową treść. Nowe: strona 1942 = /regulamin/, 1943 = /polityka-prywatnosci/.
+- Link w regulaminie do /regulamin-twoj-ruch-proces/ działa dopiero po publikacji szkicu 1934.
+- Cookies: test z przeglądarki pokazał, że _fbp i piksel Meta ładują się przed zgodą. Poza tym bez zgody ustawiają się: sbjs_* (WooCommerce), wffn_* (FunnelKit), breakdance_* (licznik). Do zrobienia: skan CookieYes, przypisanie kategorii, potem dopisać te cookies do tabeli w polityce.
+- Strona events ma inny piksel (1273502144138933) i GA4 (G-KW8G1V81MZ) oraz baner TermsFeed. Zostaje bez zmian.
+- Tydzień IV: szkic WP 1951 (proces-tydzien-4), grafika media 1950 (odbita w poziomie w CSS). Karty: 3 wersje ruchu z sesji (Na rozgrzewkę / Do sprawdzenia / Pełny ruch) + pole „Mój ruch z sesji”.
