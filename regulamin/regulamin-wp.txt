@@ -1,0 +1,46 @@
+<!-- wp:html -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Manrope:wght@400;700&display=swap" rel="stylesheet"><style>#reg{max-width:760px;margin:0 auto;padding:70px 24px 90px;color:#302620;font-family:Manrope,Arial,sans-serif;font-size:16px;line-height:1.75}#reg h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:clamp(2.6rem,6vw,3.8rem);line-height:1.05;margin:0 0 10px;color:#141110}#reg .eyebrow{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;font-weight:700;color:#632238}#reg h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:1.9rem;line-height:1.15;margin:44px 0 12px;color:#141110;padding-top:22px;border-top:1px solid #d9ccba}#reg p{margin:0 0 14px}#reg ul{margin:0 0 16px;padding-left:22px}#reg li{margin:4px 0}#reg a{color:#632238}#reg .form{background:#faf7f1;border-left:3px solid #bca06d;padding:18px 22px;margin:10px 0 18px;font-size:.95rem}</style><div id="reg"><div class="eyebrow">Let Your Soul Glow</div><h1>Regulamin<br>„Twój ruch” i Proces</h1>
+<p><strong>Obowiązuje od: 29 grudnia 2026</strong></p>
+<h2>1. Kto sprzedaje</h2>
+<p>Joanna Dorobisz, działająca jako osoba samozatrudniona (self-employed) pod nazwą Let Your Soul Glow.<br>Adres: 41 Churchill Avenue, Basildon, SS14 3SB, Wielka Brytania<br>E-mail: <a href="mailto:contact@letyoursoulglow.net">contact@letyoursoulglow.net</a><br>Strona: letyoursoulglow.net</p>
+<h2>2. Czego dotyczy ten regulamin</h2>
+<p>Regulamin dotyczy dwóch programów online:</p>
+<p><strong>Wyzwanie „Twój ruch”.</strong> 5-dniowy program online. Codziennie dostajesz e-mail z linkiem do interaktywnej strony danego dnia. Cena: £6.99, płatność jednorazowa.</p>
+<p><strong>Proces.</strong> 6-tygodniowy program indywidualny online. Obejmuje:</p><ul><li>4 indywidualne sesje online z Joanną na Google Meet (60–90 minut każda),</li><li>materiały online do każdego etapu (interaktywne strony i ćwiczenia),</li><li>rozmowę kontrolną na zakończenie, jeśli zechcesz z niej skorzystać. To krótka rozmowa podsumowująca, a nie kolejna sesja, i nie jest obowiązkowa.</li></ul>
+<p>Cena: £247, płatność jednorazowa.</p>
+<h2>3. Czym te programy są, a czym nie są</h2>
+<p>Programy służą rozwojowi osobistemu i refleksji. Pracuję między innymi metodą ustawień systemowych, z ciałem i z tym, co pojawia się w pracy z figurami. Obrazy i skojarzenia, które pojawiają się w ustawieniu, traktujemy jako materiał do refleksji, a nie jako dowód wydarzeń z historii rodziny.</p>
+<p>Ustawienia systemowe są metodą wspomagającą. Programy nie są terapią, leczeniem ani pomocą medyczną czy psychologiczną i nie zastępują terapii ani pracy z psychologiem. Jeśli jesteś w kryzysie lub pod opieką specjalisty, skonsultuj udział w programie z osobą, która Cię prowadzi. Decyzje, które podejmujesz w swoim życiu, należą do Ciebie.</p>
+<h2>4. Zakup i płatność</h2>
+<p>Płacisz online przez Stripe, w funtach brytyjskich (GBP). Umowa zostaje zawarta w chwili, gdy płatność zostanie potwierdzona. Potwierdzenie zakupu i dostęp do programu dostajesz e-mailem.</p>
+<h2>5. Prawo do odstąpienia od umowy (14 dni)</h2>
+<p>Kupując online, masz co do zasady 14 dni na odstąpienie od umowy bez podawania przyczyny. Termin liczy się od dnia zakupu.</p>
+<p><strong>Wyzwanie „Twój ruch” (treść cyfrowa).</strong> Kupując wyzwanie, prosisz o natychmiastowy dostęp do materiałów i przyjmujesz do wiadomości, że w chwili otrzymania dostępu tracisz prawo do odstąpienia od umowy.</p>
+<p><strong>Proces (usługa z materiałami).</strong> Kupując Proces, prosisz, żeby program zaczął się przed upływem 14 dni. Jeśli zrezygnujesz w tym czasie:</p><ul><li>zanim odbędzie się sesja I, zwracam całą kwotę, czyli £247, nawet jeśli zajrzałaś już do materiałów etapu I. Dotyczy to także sesji I zarezerwowanej i odwołanej najpóźniej 24 godziny przed jej terminem;</li><li>po sesji I (także gdy została uznana za odbytą, patrz punkt 9) zatrzymuję £75 za etap I (sesja I i materiały), a zwracam £172.</li></ul>
+<h2>6. Twoja decyzja po pierwszej sesji</h2>
+<p>Niezależnie od 14 dni opisanych wyżej, po sesji I dostajesz stronę „Czy jesteś gotowa na kolejny ruch?”. Możesz na niej zdecydować, czy kontynuujesz Proces.</p>
+<ul><li><strong>Kontynuuję:</strong> dostajesz e-mail z potwierdzeniem, kalendarz do rezerwacji sesji II i kolejne materiały.</li><li><strong>Kończę:</strong> dostajesz potwierdzenie rezygnacji. Zatrzymuję £75 za etap I, a £172 zwracam.</li><li><strong>Brak decyzji:</strong> przed upływem 48 godzin wysyłam jedno przypomnienie. Milczenia nie traktuję jako zgody i nie rezerwuję automatycznie kolejnej sesji.</li></ul>
+<h2>7. Jak zrezygnować</h2>
+<p>Wystarczy wyraźna informacja: przycisk „Kończę” na stronie decyzji albo e-mail na <a href="mailto:contact@letyoursoulglow.net">contact@letyoursoulglow.net</a>. Możesz też użyć wzoru poniżej.</p>
+<div class="form"><strong>Wzór odstąpienia od umowy</strong><br>Do: Joanna Dorobisz, Let Your Soul Glow, 41 Churchill Avenue, Basildon, SS14 3SB, <a href="mailto:contact@letyoursoulglow.net">contact@letyoursoulglow.net</a><br>Niniejszym odstępuję od umowy dotyczącej: [Wyzwanie „Twój ruch” / Proces].<br>Data zakupu: ……<br>Imię i nazwisko: ……<br>E-mail użyty przy zakupie: ……<br>Data: ……</div>
+<h2>8. Zwrot pieniędzy</h2>
+<p>Zwracam pieniądze w ciągu 14 dni od otrzymania Twojej decyzji, tą samą metodą płatności, której użyłaś. Nie pobieram za zwrot żadnych dodatkowych opłat.</p>
+<h2>9. Sesje i terminy</h2>
+<p>Sesje odbywają się na Google Meet. Rezerwujesz je przez kalendarz TidyCal, a link do rezerwacji dostajesz przed każdą sesją.</p>
+<p>Proces trwa zwykle 6 tygodni: 4 sesje i 2 tygodnie przerwy na pracę własną. To rama, a nie wyścig. Jeśli któraś sesja poruszy więcej, możesz przesunąć kolejną.</p>
+<p><strong>Zmiana terminu.</strong> Sesję możesz przełożyć najpóźniej 24 godziny przed jej rozpoczęciem.</p>
+<p><strong>Gdy nie pojawisz się na sesji.</strong> Czekam na Ciebie 15 minut i w tym czasie piszę do Ciebie e-mail. Jeśli się nie odezwiesz, sesję uznaję za odbytą.</p>
+<p><strong>Gdy coś Ci wypadnie.</strong> Jeśli nie dotarłaś z powodu nagłego zdarzenia (choroba, wypadek, sytuacja losowa) i dasz mi znać najpóźniej w ciągu 24 godzin, raz w trakcie Procesu umówimy tę sesję ponownie bez straty.</p>
+<p><strong>Zmiana planów.</strong> Jeśli zmieniają Ci się plany, daj mi znać, jak tylko możesz. Nie zostawiaj sesji wiszącej w powietrzu. Niewykorzystane sesje możesz odbyć w ciągu 3 miesięcy od zakupu, w terminie uzgodnionym ze mną.</p>
+<h2>10. Prawa autorskie</h2>
+<p>Wszystkie materiały programów (teksty, ćwiczenia, strony interaktywne, grafiki, nagrania) są moją własnością intelektualną. Możesz z nich korzystać na własny, prywatny użytek. Nie wolno ich kopiować, udostępniać innym, sprzedawać ani wykorzystywać we własnych programach bez mojej pisemnej zgody.</p>
+<h2>11. Twoje dane</h2>
+<p>Odpowiedzi w ćwiczeniach zapisują się tylko w Twojej przeglądarce, na Twoim urządzeniu. Nie widzę ich, dopóki sama mi ich nie pokażesz.</p>
+<p>Twój e-mail i imię wykorzystuję do realizacji programu, czyli do wysyłania linków, materiałów i informacji o sesjach. Newsletter dostajesz tylko wtedy, gdy zaznaczysz na to osobną zgodę. Możesz się z niego wypisać w każdej chwili.</p>
+<p>Szczegóły znajdziesz w Polityce prywatności: <a href="https://letyoursoulglow.net/polityka-prywatnosci/">letyoursoulglow.net/polityka-prywatnosci/</a></p>
+<h2>12. Reklamacje</h2>
+<p>Jeśli coś nie działa albo nie jest tak, jak powinno, napisz na <a href="mailto:contact@letyoursoulglow.net">contact@letyoursoulglow.net</a>. Odpowiem w ciągu 14 dni.</p>
+<h2>13. Postanowienia końcowe</h2>
+<p>Umowa podlega prawu Anglii i Walii. Ten regulamin nie ogranicza Twoich ustawowych praw konsumenckich. O zmianach regulaminu informuję na tej stronie. Zakupy zawarte wcześniej podlegają regulaminowi obowiązującemu w dniu zakupu.</p>
+</div>
+<!-- /wp:html -->

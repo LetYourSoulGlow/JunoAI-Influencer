@@ -120,3 +120,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Grafiki sesji II–IV: proces/grafiki/ (do wgrania przy kolejnych stronach).
 - DECYZJA 18.12 (zwroty Procesu): Etap I = sesja I + materiały = £75. Rezygnacja po sesji I → zwrot £172 (z £247), w ciągu 14 dni, tą samą metodą. Strona pośrednia po sesji I: „Czy jesteś gotowa na kolejny ruch?” (tekst Joanny), Kontynuuję / Kończę przez Systeme (tagi), przypomnienie po 48 h, milczenie ≠ zgoda.
 - Do zrobienia: regulamin (Wyzwanie + Proces) na WP + checkbox regulaminu w Stripe (przed płatnością); w formularzu Systeme osobny, NIEzaznaczony checkbox newslettera. Maile z materiałami wyzwania/procesu = realizacja usługi, nie marketing.
+
+## 18.12 (cd.) – szkice w WordPressie
+- Regulamin: szkic, strona 1934, slug `regulamin-2` (slug `regulamin` zajmuje stara, opublikowana strona 1242 z 2025 r. – do decyzji Joanny).
+- Proces – Sesja II „Za kurtyną”: szkic, strona 1936 (`proces-sesja-2`), obrazek media 1935. Narzędzie Joanny (karty reguł) bez zmian w treści.
+- Proces – strona decyzji „Czy jesteś gotowa na kolejny ruch?”: szkic, strona 1937 (`proces-decyzja`). Przyciski na razie otwierają gotowy e-mail do contact@ (data decyzji = data maila). Później można podmienić na formularz Systeme z tagami.
+- Przy publikacji: dodać 1933–1937 do snippetu noindex.
