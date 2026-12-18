@@ -168,3 +168,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Szkic 1973 przemianowany: „Witaj w procesie – Twój ruch. Twoja gra.”, adres /witaj-w-procesie-twoj-ruch/ (do ustawienia w Stripe jako strona po płatności). Stara strona 1724 /witaj-w-procesie/ (Swoboda) – nietknięta, odłożona.
 - Strony Swobody (1889, 1724, 1672, 1861) odłożone – decyzja później.
 - Landing 1972 (szkic): podpięty link Stripe £247 (https://buy.stripe.com/4gMbJ27SW8n47PD1sSgMw0f), przycisk aktywny. Nad ofertą „6 tygodni świadomej zmiany”, „Głęboka praca. Lekka forma.”, „Poważne podejście do człowieka, ale niekoniecznie do całej królewskiej ceremonii.”; w zakończeniu „Proces jest nauką grania według własnych zasad. ♛”. Hash zgodny (3bd7c553…).
+- Grafika „Twój ruch. Twoja gra. / 6 tygodni świadomej zmiany” przycięta do 1200×630 → media 1977, obrazek wyróżniający strony 1972. Strona nie ma wtyczki SEO (brak og:), więc podgląd linku daje snippet regulamin/wpcode-og-proces.php (do wklejenia w WPCode).
+- Stripe: regulamin Procesu = ten sam (/regulamin-twoj-ruch-proces/), bez nowego dokumentu.
