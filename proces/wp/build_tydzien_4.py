@@ -79,6 +79,7 @@ page_css='''#tr .hero .eyebrow{display:inline-flex}
 #tr .zk .move-field{display:block;margin:0 0 22px}#tr .zk .move-field textarea{min-height:80px}#tr .zk .journal-bg .move-field small{color:#d5c6bd}
 @media(max-width:600px){#tr .hero h1{font-size:clamp(3rem,12.5vw,4.2rem)}}'''
 
+page_css+='#tr .zk .page.zsec{padding-left:32px;padding-right:32px}@media(max-width:600px){#tr .zk .page.zsec{padding-left:16px;padding-right:16px}}'
 # ---- markup
 main=src[src.index('<main>')+6:src.index('</main>')]
 main=(main.replace('class="button','class="zbtn').replace('class="page section"','class="page zsec"').replace('class="section"','class="zsec"').replace('class="section-head"','class="zhead"')

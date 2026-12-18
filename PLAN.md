@@ -147,3 +147,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Po wklejeniu: wyłączyć CookieYes (cookie-law-info), poprawić tabelę cookies w polityce (strona 1943) i dodać link „Zmień ustawienia cookies” (id open_preferences_center).
 - 18.12: TermsFeed na żywo, CookieYes wyłączony i usunięty, noindex zdjęty z całej strony (strony wyzwania nadal noindex przez WPCode). Polityka 1943 zaktualizowana (TermsFeed, sbjs_*, wffn_*, link open_preferences_center).
 - Nadal aktywne do decyzji: Tutor LMS, Szablony startowe, Hostinger AI, Faktury PDF, FunnelKit (3), Spectra, PayU, 3 wtyczki Stripe. _fbp ustawia serwerowo Meta for WooCommerce.
+
+## Proces – tydzień V i VI (18.12.2026)
+- Szkice: 1960 /proces-tydzien-5/ (Strategia królowej), 1961 /proces-tydzien-6/ (Twoja plansza. Twoja gra.). Hash treści zgodny z plikami.
+- Media: 1954 hero V, 1955 hero VI, 1956 podgląd talii, 1957 PDF talii (osobny plik do pobrania).
+- Poprawka odstępów na telefonie (.page.zsec) dodana też w szkicach 1941 i 1951.
+- Do publikacji razem z resztą Procesu (+ noindex w WPCode).

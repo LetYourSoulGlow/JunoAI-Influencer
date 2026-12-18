@@ -76,6 +76,7 @@ page_css='''#tr .hero .eyebrow{display:inline-flex}
 @media(min-width:851px){#tr .hero img{left:auto;right:0;width:60%}#tr .hero:before{background:linear-gradient(90deg,#141110 0%,#141110 40%,#141110b0 52%,#14111000 70%),linear-gradient(0deg,#141110a0,transparent 35%)}}
 @media print{#tr .topbar,#tr .foot,#tr .hero{display:none!important}}'''
 
+page_css+='#tr .zk .page.zsec{padding-left:32px;padding-right:32px}@media(max-width:600px){#tr .zk .page.zsec{padding-left:16px;padding-right:16px}}'
 # ---- markup
 main=src[src.index('<main>')+6:src.index('</main>')]
 main=(main.replace('class="button','class="zbtn').replace('class="page section"','class="page zsec"').replace('class="section prep"','class="zsec prep"').replace('class="section"','class="zsec"').replace('class="section-head"','class="zhead"')

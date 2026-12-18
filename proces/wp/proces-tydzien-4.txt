@@ -5,7 +5,7 @@
 @media print{#tr .topbar,#tr .foot,#tr .hero{display:none!important}}
 #tr .hero img{transform:scaleX(-1)}#tr .hero h1{font-size:clamp(3.6rem,6.6vw,6.4rem);line-height:.9;max-width:780px}
 #tr .zk .move-field{display:block;margin:0 0 22px}#tr .zk .move-field textarea{min-height:80px}#tr .zk .journal-bg .move-field small{color:#d5c6bd}
-@media(max-width:600px){#tr .hero h1{font-size:clamp(3rem,12.5vw,4.2rem)}}</style>
+@media(max-width:600px){#tr .hero h1{font-size:clamp(3rem,12.5vw,4.2rem)}}#tr .zk .page.zsec{padding-left:32px;padding-right:32px}@media(max-width:600px){#tr .zk .page.zsec{padding-left:16px;padding-right:16px}}</style>
 <div class="tr-wp" id="tr"><header class="topbar"><div class="wrap"><div class="brand">LET YOUR SOUL GLOW</div><div class="dots" aria-label="Tydzień 4 z 6"><em style="font-style:normal;margin-right:6px">Proces</em><i class="on">I</i><i class="on">II</i><i class="on">III</i><i>IV</i></div></div></header><main>
 <section class="hero"><img src="https://letyoursoulglow.net/wp-content/uploads/2026/12/proces-tydzien-4-ruch.jpg" alt="Złota szachowa królowa na brzegu szachownicy, przed nią pusty, jasny stół" fetchpriority="high"><div class="wrap hero-inner"><div class="eyebrow gold">Tydzień IV · sesja III</div><h1>Ruch, którego nie brałaś <em>pod uwagę.</em></h1><p class="tagline">Co, jeśli masz więcej możliwości, niż do tej pory widziałaś?</p><p class="intro">Wiesz już trochę więcej o swojej planszy i regułach, według których grasz. Czas sprawdzić, jakie ruchy są dziś dostępne dla Ciebie.</p><a class="button" href="#situationSection">Sprawdź możliwości <span aria-hidden="true">↓</span></a></div></section>
 <div class="zk"><div class="page">
