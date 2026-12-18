@@ -20,9 +20,9 @@ Regulamin dotyczy dwóch programów online:
 **Wyzwanie „Twój ruch”.** 5-dniowy program online. Codziennie dostajesz e-mail z linkiem do interaktywnej strony danego dnia. Cena: £6.99, płatność jednorazowa.
 
 **Proces.** 6-tygodniowy program indywidualny online. Obejmuje:
-- 4 indywidualne sesje online z Joanną,
+- 4 indywidualne sesje online z Joanną na Google Meet,
 - materiały online do każdego etapu (interaktywne strony i ćwiczenia),
-- rozmowę kontrolną na zakończenie. [DO DECYZJI: czy rozmowa kontrolna wchodzi do programu; długość sesji; na jakiej platformie]
+- rozmowę kontrolną na zakończenie. [DO DECYZJI: czy rozmowa kontrolna wchodzi do programu; ile trwa jedna sesja]
 
 Cena: £247, płatność jednorazowa.
 
@@ -30,7 +30,7 @@ Cena: £247, płatność jednorazowa.
 
 Programy służą rozwojowi osobistemu i refleksji. Pracuję między innymi metodą ustawień systemowych, z ciałem i z tym, co pojawia się w pracy z figurami. Obrazy i skojarzenia, które pojawiają się w ustawieniu, traktujemy jako materiał do refleksji, a nie jako dowód wydarzeń z historii rodziny.
 
-Programy nie są terapią, leczeniem ani pomocą medyczną czy psychologiczną i nie zastępują ich. Jeśli jesteś w kryzysie lub pod opieką specjalisty, skonsultuj udział w programie z osobą, która Cię prowadzi. Decyzje, które podejmujesz w swoim życiu, należą do Ciebie.
+Ustawienia systemowe są metodą wspomagającą. Programy nie są terapią, leczeniem ani pomocą medyczną czy psychologiczną i nie zastępują terapii ani pracy z psychologiem. Jeśli jesteś w kryzysie lub pod opieką specjalisty, skonsultuj udział w programie z osobą, która Cię prowadzi. Decyzje, które podejmujesz w swoim życiu, należą do Ciebie.
 
 ## 4. Zakup i płatność
 
@@ -43,8 +43,8 @@ Kupując online, masz co do zasady 14 dni na odstąpienie od umowy bez podawania
 **Wyzwanie „Twój ruch” (treść cyfrowa).** Kupując wyzwanie, prosisz o natychmiastowy dostęp do materiałów i przyjmujesz do wiadomości, że w chwili otrzymania dostępu tracisz prawo do odstąpienia od umowy.
 
 **Proces (usługa z materiałami).** Kupując Proces, prosisz, żeby program zaczął się przed upływem 14 dni. Jeśli zrezygnujesz w tym czasie:
-- zanim odbędzie się sesja I, zwracam całą kwotę, czyli £247; [DO DECYZJI: także wtedy, gdy materiały etapu I były już otwarte?]
-- po sesji I zatrzymuję £75 za etap I (sesja I i materiały), a zwracam £172.
+- zanim zarezerwujesz sesję I, zwracam całą kwotę, czyli £247, nawet jeśli zajrzałaś już do materiałów etapu I;
+- po zarezerwowaniu sesji I zatrzymuję £75 za etap I (sesja I i materiały), a zwracam £172.
 
 ## 6. Twoja decyzja po pierwszej sesji
 
@@ -72,12 +72,13 @@ Zwracam pieniądze w ciągu 14 dni od otrzymania Twojej decyzji, tą samą metod
 
 ## 9. Sesje i terminy
 
-Sesje rezerwujesz sama przez kalendarz online. Proces trwa zwykle 6 tygodni: 4 sesje i 2 tygodnie przerwy na pracę własną. To rama, a nie wyścig. Jeśli któraś sesja poruszy więcej, możesz przesunąć kolejną.
+Sesje odbywają się na Google Meet. Rezerwujesz je przez kalendarz TidyCal, a link do rezerwacji dostajesz przed każdą sesją.
 
-[DO DECYZJI:
-- ile wcześniej można przełożyć sesję (np. 24 godziny),
-- co, jeśli ktoś nie przyjdzie bez uprzedzenia,
-- do kiedy najpóźniej trzeba wykorzystać sesje (np. 3 miesiące od zakupu).]
+Proces trwa zwykle 6 tygodni: 4 sesje i 2 tygodnie przerwy na pracę własną. To rama, a nie wyścig. Jeśli któraś sesja poruszy więcej, możesz przesunąć kolejną.
+
+**Zmiana terminu.** Sesję możesz przełożyć najpóźniej 24 godziny przed jej rozpoczęciem.
+
+**Gdy coś Ci wypadnie.** Choroba, korek, nieprzewidziane zdarzenie: daj mi znać, jak tylko możesz. Nie zostawiaj sesji wiszącej w powietrzu. Niewykorzystane sesje możesz odbyć w ciągu 3 miesięcy od zakupu, w terminie uzgodnionym ze mną.
 
 ## 10. Prawa autorskie
 
@@ -93,7 +94,7 @@ Szczegóły znajdziesz w Polityce prywatności: letyoursoulglow.net/polityka-pry
 
 ## 12. Reklamacje
 
-Jeśli coś nie działa albo nie jest tak, jak powinno, napisz na contact@letyoursoulglow.net. Odpowiem w ciągu 14 dni. [DO DECYZJI: termin odpowiedzi]
+Jeśli coś nie działa albo nie jest tak, jak powinno, napisz na contact@letyoursoulglow.net. Odpowiem w ciągu 14 dni.
 
 ## 13. Postanowienia końcowe
 
