@@ -170,3 +170,6 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Landing 1972 (szkic): podpięty link Stripe £247 (https://buy.stripe.com/4gMbJ27SW8n47PD1sSgMw0f), przycisk aktywny. Nad ofertą „6 tygodni świadomej zmiany”, „Głęboka praca. Lekka forma.”, „Poważne podejście do człowieka, ale niekoniecznie do całej królewskiej ceremonii.”; w zakończeniu „Proces jest nauką grania według własnych zasad. ♛”. Hash zgodny (3bd7c553…).
 - Grafika „Twój ruch. Twoja gra. / 6 tygodni świadomej zmiany” przycięta do 1200×630 → media 1977, obrazek wyróżniający strony 1972. Strona nie ma wtyczki SEO (brak og:), więc podgląd linku daje snippet regulamin/wpcode-og-proces.php (do wklejenia w WPCode).
 - Stripe: regulamin Procesu = ten sam (/regulamin-twoj-ruch-proces/), bez nowego dokumentu.
+- Dzień 5 (1916) na żywo: „Zobacz Proces →” do /twoj-ruch-proces/, okienko „największe odkrycie” → /lysg/v1/twoj-ruch-odkrycie (snippet wklejony, działa; panel „Odkrycia Twój ruch” + mail). Hash 3665dbcc…
+- Luka: po zakupie Procesu nikt automatycznie nie wysyła wiadomości z linkiem TidyCal (strona powitalna mówi „sprawdź wiadomość ode mnie”). Propozycja: przycisk TidyCal na stronie powitalnej + ręczny mail na start.
+- Joanna: nagranie filmiku (niedziela), zdjęcie „Cześć, jestem Joanna” na landingu Procesu.
