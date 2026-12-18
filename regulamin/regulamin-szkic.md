@@ -1,6 +1,6 @@
 # Regulamin – „Twój ruch” i Proces
 
-*Szkic 18.12.2026 do akceptacji Joanny. Punkty oznaczone [DO DECYZJI] wymagają jej potwierdzenia. To nie jest porada prawna. Przed publikacją warto dać tekst do przejrzenia komuś, kto zna prawo konsumenckie w UK.*
+*Szkic 18.12.2026 do akceptacji Joanny. To nie jest porada prawna. Przed publikacją warto dać tekst do przejrzenia komuś, kto zna prawo konsumenckie w UK.*
 
 ---
 
@@ -20,9 +20,9 @@ Regulamin dotyczy dwóch programów online:
 **Wyzwanie „Twój ruch”.** 5-dniowy program online. Codziennie dostajesz e-mail z linkiem do interaktywnej strony danego dnia. Cena: £6.99, płatność jednorazowa.
 
 **Proces.** 6-tygodniowy program indywidualny online. Obejmuje:
-- 4 indywidualne sesje online z Joanną na Google Meet,
+- 4 indywidualne sesje online z Joanną na Google Meet (60–90 minut każda),
 - materiały online do każdego etapu (interaktywne strony i ćwiczenia),
-- rozmowę kontrolną na zakończenie. [DO DECYZJI: czy rozmowa kontrolna wchodzi do programu; ile trwa jedna sesja]
+- rozmowę kontrolną na zakończenie, jeśli zechcesz z niej skorzystać. To krótka rozmowa podsumowująca, a nie kolejna sesja, i nie jest obowiązkowa.
 
 Cena: £247, płatność jednorazowa.
 
@@ -43,8 +43,8 @@ Kupując online, masz co do zasady 14 dni na odstąpienie od umowy bez podawania
 **Wyzwanie „Twój ruch” (treść cyfrowa).** Kupując wyzwanie, prosisz o natychmiastowy dostęp do materiałów i przyjmujesz do wiadomości, że w chwili otrzymania dostępu tracisz prawo do odstąpienia od umowy.
 
 **Proces (usługa z materiałami).** Kupując Proces, prosisz, żeby program zaczął się przed upływem 14 dni. Jeśli zrezygnujesz w tym czasie:
-- zanim zarezerwujesz sesję I, zwracam całą kwotę, czyli £247, nawet jeśli zajrzałaś już do materiałów etapu I;
-- po zarezerwowaniu sesji I zatrzymuję £75 za etap I (sesja I i materiały), a zwracam £172.
+- zanim odbędzie się sesja I, zwracam całą kwotę, czyli £247, nawet jeśli zajrzałaś już do materiałów etapu I. Dotyczy to także sesji I zarezerwowanej i odwołanej najpóźniej 24 godziny przed jej terminem;
+- po sesji I (także gdy została uznana za odbytą, patrz punkt 9) zatrzymuję £75 za etap I (sesja I i materiały), a zwracam £172.
 
 ## 6. Twoja decyzja po pierwszej sesji
 
@@ -78,7 +78,11 @@ Proces trwa zwykle 6 tygodni: 4 sesje i 2 tygodnie przerwy na pracę własną. T
 
 **Zmiana terminu.** Sesję możesz przełożyć najpóźniej 24 godziny przed jej rozpoczęciem.
 
-**Gdy coś Ci wypadnie.** Choroba, korek, nieprzewidziane zdarzenie: daj mi znać, jak tylko możesz. Nie zostawiaj sesji wiszącej w powietrzu. Niewykorzystane sesje możesz odbyć w ciągu 3 miesięcy od zakupu, w terminie uzgodnionym ze mną.
+**Gdy nie pojawisz się na sesji.** Czekam na Ciebie 15 minut i w tym czasie piszę do Ciebie e-mail. Jeśli się nie odezwiesz, sesję uznaję za odbytą.
+
+**Gdy coś Ci wypadnie.** Jeśli nie dotarłaś z powodu nagłego zdarzenia (choroba, wypadek, sytuacja losowa) i dasz mi znać najpóźniej w ciągu 24 godzin, raz w trakcie Procesu umówimy tę sesję ponownie bez straty.
+
+**Zmiana planów.** Jeśli zmieniają Ci się plany, daj mi znać, jak tylko możesz. Nie zostawiaj sesji wiszącej w powietrzu. Niewykorzystane sesje możesz odbyć w ciągu 3 miesięcy od zakupu, w terminie uzgodnionym ze mną.
 
 ## 10. Prawa autorskie
 
