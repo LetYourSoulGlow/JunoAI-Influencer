@@ -148,5 +148,7 @@ b=rep(b,'Sprawdź wiadomość ode mnie, wybierz termin pierwszej sesji i daj sob
 b=b.replace('<footer class="footer">LET YOUR SOUL GLOW · TWÓJ RUCH</footer>','<footer class="footer">LET YOUR SOUL GLOW · TWÓJ RUCH · © 2026 Joanna Dorobisz</footer>')
 assert 'DATAIMG' not in b and 'Cormorant,' not in b
 W=wrap(css+'#tr .hero-sub{font-size:13px;color:var(--wine);text-decoration:underline;text-underline-offset:3px}#tr .next-steps .book{border-color:var(--gold);box-shadow:0 10px 25px #442c1112}#tr .rhythm{list-style:none;padding:0;margin:12px 0;display:grid;gap:4px;font-size:13px}#tr .rhythm li{display:flex;gap:10px;padding:5px 0;border-bottom:1px dashed var(--line)}#tr .rhythm b{min-width:78px;color:var(--wine);font-weight:700}#tr .rhythm li.off{color:var(--muted);font-style:italic}#tr .rhythm li.off b{color:var(--muted)}#tr .next-steps .tiny{font-size:12px;color:var(--muted)}#tr .next-steps .book .button{margin-top:14px}',b)
+import zapis_ok
+W=zapis_ok.inject(W,zapis_ok.PROCES)
 open(D+'wp/proces-powitanie.txt','w').write(W)
 print(len(L),len(W))
