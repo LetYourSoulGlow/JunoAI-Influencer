@@ -113,7 +113,7 @@ b=rep(b,'<div class="amount">£250</div>','<div class="amount">£247</div><p cla
 b=rep(b,'<!-- Przed publikacją dodaj tutaj linki do regulaminu i polityki prywatności. --><p class="small">Przed zakupem zapoznaj się z warunkami uczestnictwa i zasadami rezerwacji sesji.</p>',
  '<p class="small">Przed zakupem zapoznaj się z <a href="'+REG+'">regulaminem</a> (warunki uczestnictwa, rezerwacji sesji i zwrotów) oraz <a href="'+PRIV+'">polityką prywatności</a>.</p>')
 b=b.replace('<!-- KONFIGURACJA: wstaw prawdziwy adres Stripe w href, usuń aria-disabled i ustaw data-ready="true". -->','')
-STRIPE='https://buy.stripe.com/4gMbJ27SW8n47PD1sSgMw0f'
+STRIPE='https://buy.stripe.com/3cI28sflo32K2vj8VkgMw0h'
 b=rep(b,'Po zapisie otrzymasz wiadomość powitalną oraz instrukcje rezerwacji pierwszej sesji. Kolejne spotkania będziemy planować w trakcie procesu.','Po zapisie od razu wybierzesz terminy wszystkich czterech sesji. Dostaniesz też ode mnie wiadomość powitalną z materiałami pierwszego tygodnia.')
 b=rep(b,'Terminy ustalamy w trakcie procesu.','Terminy wybierasz sama w kalendarzu zaraz po zapisie.')
 b=rep(b,'<a class="button" id="checkout" href="#zapis" aria-disabled="true" data-ready="false">Dołączam do procesu →</a><p id="checkout-note" class="small">Link do płatności zostanie dodany przed uruchomieniem zapisów.</p>',
