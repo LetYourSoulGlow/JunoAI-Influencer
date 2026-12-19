@@ -193,3 +193,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Tekst: wersja z humorem (zasady zwrotu: całość przed sesją I; po sesji I zatrzymuję £75, oddaję resztę) + „Uwaga: ruchy na planszy mogą wywołać lekkie wstrząsy… sami znajdą swoje skarpetki.”
 - Pod spodem oba dodatki: „Skutki uboczne mogą obejmować: więcej czasu dla siebie, mniej »Dobra, zostaw, ja to zrobię« i lekkie zdziwienie rodziny.” oraz „Ostrzeżenie: przesunięcie jednej figury bywa zaraźliwe. Reszta planszy też może zechcieć się ruszyć.”
 - Żarty kursywą, złotym kolorem. Pokazać podgląd przed wgraniem.
+
+## 2026-12-19 · Strona Dziękuję Procesu + formularz Systeme
+- Formularz Systeme 26577353 (reguła: dodaj tag „Proces”, przekierowanie na /witaj-w-procesie-twoj-ruch/, bez podwójnej zgody).
+- Szkic WP 1987 /dziekuje-proces-twoj-ruch/ (źródło proces/wp/proces-dziekuje.txt, hash zgodny). Piksel Purchase 247 GBP. noindex: 1987 dopisane do wpcode-noindex.php (Joanna wkleja).
+- Po publikacji: w Stripe zmienić przekierowanie po płatności na /dziekuje-proces-twoj-ruch/.
+- Zabezpieczenie „zamknęła kartę”: propozycja scenariusza Make (Stripe Watch Events checkout.session.completed, filtr na link Procesu → Systeme: utwórz kontakt + tag Proces). Czeka na zgodę Joanny.
