@@ -202,3 +202,11 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - 19.12: Make: scenariusz 9293452 „Proces – Stripe → Systeme” zbudowany, ale nieaktywny (limit 2 aktywnych scenariuszy na planie). Zostaje wyłączony na przyszłość.
 - Zamiast Make: snippet WPCode regulamin/wpcode-stripe-proces-systeme.php (klucze wkleja Joanna, w repo tylko miejsca na nie), endpoint /?rest_route=/lysg/v1/stripe-proces, podpis Stripe, filtr £247 paid, Systeme: create albo lookup po e-mailu + tag 2267015, mail do admina (sukces/błąd), 500 przy błędzie Systeme → Stripe ponawia. API Systeme przetestowane (422 przy istniejącym, lookup po e-mailu, tag 204).
 - Stripe: dwa linki na Proces (£247): 4gMbJ27SW8n47PD1sSgMw0f (na landingu) i 3cI28sflo32K2vj8VkgMw0h (nowy). Ustalić, który zostaje.
+
+## Proces – maile i automatyzacja (19.12, stan)
+- Stripe → webhook (WPCode, /lysg/v1/stripe-proces) → tag Proces w Systeme. Test: 200 OK.
+- Kampania „Proces – część 1”: powitanie (od razu) → decyzja (7 dni) → przypomnienie (2 dni). Przyciski-obrazki: proces/maile/przyciski.
+- Reguły: klik /proces-kontynuuje/ (mail 2 lub 3) → tag „Proces – kontynuuję”, zapis do „część 2”, wypis z „część 1”; klik /proces-koncze/ → tag „Proces – kończę”, wypis z „część 1”; zwrot £172 ręcznie.
+- Kampania „Proces – część 2”: tygodnie II–VI co 7 dni.
+- Strony 1993 (Gramy dalej) i 1994 (Dziękuję za tę partię) opublikowane, noindex.
+- Do zrobienia: test na sobie (Joanna), ew. zdanie „kliknij w ciągu 2 dni” w mailu z decyzją; tagi quizu usunięte (do odtworzenia w razie potrzeby).
