@@ -199,3 +199,6 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Szkic WP 1987 /dziekuje-proces-twoj-ruch/ (źródło proces/wp/proces-dziekuje.txt, hash zgodny). Piksel Purchase 247 GBP. noindex: 1987 dopisane do wpcode-noindex.php (Joanna wkleja).
 - Po publikacji: w Stripe zmienić przekierowanie po płatności na /dziekuje-proces-twoj-ruch/.
 - Zabezpieczenie „zamknęła kartę”: propozycja scenariusza Make (Stripe Watch Events checkout.session.completed, filtr na link Procesu → Systeme: utwórz kontakt + tag Proces). Czeka na zgodę Joanny.
+- 19.12: Make: scenariusz 9293452 „Proces – Stripe → Systeme” zbudowany, ale nieaktywny (limit 2 aktywnych scenariuszy na planie). Zostaje wyłączony na przyszłość.
+- Zamiast Make: snippet WPCode regulamin/wpcode-stripe-proces-systeme.php (klucze wkleja Joanna, w repo tylko miejsca na nie), endpoint /?rest_route=/lysg/v1/stripe-proces, podpis Stripe, filtr £247 paid, Systeme: create albo lookup po e-mailu + tag 2267015, mail do admina (sukces/błąd), 500 przy błędzie Systeme → Stripe ponawia. API Systeme przetestowane (422 przy istniejącym, lookup po e-mailu, tag 204).
+- Stripe: dwa linki na Proces (£247): 4gMbJ27SW8n47PD1sSgMw0f (na landingu) i 3cI28sflo32K2vj8VkgMw0h (nowy). Ustalić, który zostaje.
