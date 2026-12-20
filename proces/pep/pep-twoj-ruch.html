@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piętrowy Elevator Pitch · Twój ruch. Twoja gra. · Audyt</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+<style>`, bez skryptów) i pokaż go użytkownikowi: jako artefakt, gdy środowisko na to pozwala, w przeciwnym razie jako plik. Wstawiając treść, zamieniaj `&`, `<` i `>` na encje.
+
+**Odpowiedź w rozmowie.** Krótka: co powstało, najważniejszy wniosek w jednym lub dwóch zdaniach i pytanie z „Następnego kroku”. Nie powtarzaj treści raportu.
+
+**Język raportu.** Jedna myśl na zdanie, bez żargonu. Piętro zawsze z nazwą („Piętro III · Rozwiązanie”, nie samo „III”). Treść pięter przenoś dokładnie w brzmieniu ocenianym albo zaakceptowanym przez użytkownika. Nie przeredagowuj jej przy składaniu raportu.
+
+**Tokeny DESIGN5:**
+
+```
+tło #0A0A0A · atrament #FFFFFF · żółty #FFD60A (jedyny akcent) · lead rgba(255,255,255,0.55)
+hairline rgba(255,255,255,0.06) · sekcja #0d0d0d · karta #111111 · ramka 0.07
+display 'DM Sans' – tytuły ZAWSZE italic 700 · body 'Segoe UI'
+eyebrow 14px 600 italic 0.06em UPPERCASE żółty · margines 88px (mobile 24) · radius 16
+```
+
+**Struktura raportu roboczego** (audyt, szkic, wersja po poprawkach):
+
+```
+eyebrow „PIĘTROWY ELEVATOR PITCH · AUDYT” (albo · SZKIC, · PO POPRAWKACH)
+tytuł italic: werdykt w jednym zdaniu, np. gdzie odbiorca wysiada z windy
+meta: marka albo obszar, etap pracy, data, liczba pięter X/8, do potwierdzenia N; odbiorca w pełnej szerokości
+WYNIK: wielka żółta liczba pięter „Mocne” z 8, obok rozkład statusów, pod spodem jedno zdanie o gotowości
+OŚ KOMUNIKACJI: oś, problem, kierunek rozwiązania (tak, jak je odczytujesz)
+WINDA: 8 pięter od dołu (I) do góry (VIII) ze statusami; między piętrami pasek tam, gdzie urywa się przepływ
+PIĘTRA: karta na piętro: nazwa, pytanie odbiorcy, status, treść, Diagnoza, Propozycja (opcjonalnie)
+LUKI I ELEMENTY DO DOPRACOWANIA: przepływ, oś, niepodmienialność, konkret
+CO POPRAWIĆ NAJPIERW: priorytety, numerowane
+DO POTWIERDZENIA: otwarte hipotezy i braki danych; gdy nic nie zostało, „Pusto.”
+NASTĘPNY KROK: jedno pytanie w żółtej ramce z lewej
+stopka
+```
+
+Winda pokazuje to, czego nie widać w pojedynczych kartach: w którym miejscu odbiorca wysiada. Dlatego pasek przerwy stawiasz tylko tam, gdzie test przepływu wykazał zgrzyt, i opisujesz go jednym zdaniem.
+
+**Struktura raportu gotowego PEP:**
+
+```
+eyebrow „PIĘTROWY ELEVATOR PITCH”
+tytuł italic: oś komunikacji
+meta: marka albo obszar, data, status: Gotowy, 8/8 pięter; odbiorca w pełnej szerokości
+PIĘTRA: karta na piętro: nazwa, pytanie odbiorcy, treść. Bez statusów, diagnoz, propozycji i historii poprawek.
+stopka
+```
+
+Piętro IX dodaj jako ostatnią kartę tylko wtedy, gdy powstało.
+
+**Szablon.** Użyj tego CSS bez zmian i składaj stronę z poniższych elementów. Sekcje, których dany etap nie potrzebuje, pomijasz.
+
+```html
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piętrowy Elevator Pitch · [marka] · [etap]</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--ink:#fff;--y:#FFD60A;--lead:rgba(255,255,255,.55);--hair:rgba(255,255,255,.06);--sec:#0d0d0d;--card:#111;--frame:rgba(255,255,255,.07)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Segoe UI',system-ui,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:72px 88px}
+h1,h2{font-family:'DM Sans',sans-serif;font-style:italic;font-weight:700;margin:0}
+h1{font-size:44px;line-height:1.1;margin:10px 0 18px}
+h2{font-size:28px;margin-bottom:20px}
+.eb{font-size:14px;font-weight:600;font-style:italic;letter-spacing:.06em;text-transform:uppercase;color:var(--y);margin-bottom:14px}
+.lead{color:var(--lead)}
+section{border-top:1px solid var(--hair);padding:48px 0}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 24px;color:var(--lead);font-size:14px}
+.meta b{color:var(--ink);font-weight:600}
+.meta .full{grid-column:1/-1}
+.score{display:flex;gap:48px;flex-wrap:wrap;align-items:center}
+.big{font-family:'DM Sans',sans-serif;font-style:italic;font-weight:700;font-size:120px;line-height:1;color:var(--y)}
+.big small{font-size:40px;color:var(--lead)}
+.bands div{display:flex;justify-content:space-between;gap:32px;padding:4px 0;border-bottom:1px solid var(--hair);min-width:260px}
+.row{display:grid;grid-template-columns:160px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--hair)}
+.row>div:first-child{font-size:13px;color:var(--lead);text-transform:uppercase;letter-spacing:.05em}
+.lift{display:flex;flex-direction:column-reverse;background:var(--sec);border:1px solid var(--frame);border-radius:16px;overflow:hidden}
+.lift>*+*{border-bottom:1px solid var(--hair)}
+.fl{display:grid;grid-template-columns:56px 1fr auto;gap:16px;align-items:center;padding:14px 20px}
+.fl .no{font-family:'DM Sans',sans-serif;font-style:italic;font-weight:700;color:var(--y)}
+.fl .q{display:block;font-size:13px;color:var(--lead)}
+.lift .gap{padding:10px 20px 10px 92px;font-size:13px;font-style:italic;color:var(--y);background:rgba(255,214,10,.06);border-top:1px dashed var(--y);border-bottom:1px dashed var(--y)}
+.st{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--frame);border-radius:6px;padding:2px 8px;color:var(--lead);white-space:nowrap}
+.st.mocne{background:var(--y);border-color:var(--y);color:#0A0A0A}
+.st.dop{border-color:rgba(255,214,10,.6);color:var(--y)}
+.st.slabe{border-color:rgba(255,255,255,.4);color:var(--ink)}
+.st.brakd{border-style:dashed}
+.st.brakp{text-decoration:line-through}
+.card{background:var(--card);border:1px solid var(--frame);border-radius:16px;padding:32px;margin-bottom:24px}
+.chead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:14px;color:var(--lead);margin-bottom:18px}
+.chead .n{color:var(--y);font-weight:700}
+.chead .st{margin-left:auto}
+.txt{font-size:18px;line-height:1.6;border-left:3px solid var(--y);padding-left:18px;margin:0 0 20px}
+.txt.hook{font-family:'DM Sans',sans-serif;font-style:italic;font-weight:700;font-size:28px;line-height:1.25}
+.txt p{margin:0 0 10px}.txt p:last-child{margin:0}.txt ul,.txt ol{margin:0;padding-left:20px}
+.tw{overflow-x:auto;margin:0 0 20px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--hair)}
+th{color:var(--lead);font-weight:600;font-size:13px}
+td:first-child{font-weight:700}
+ol.pri{list-style:none;counter-reset:p;margin:0;padding:0}
+ol.pri li{counter-increment:p;display:grid;grid-template-columns:48px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--hair)}
+ol.pri li:before{content:counter(p,decimal-leading-zero);font-family:'DM Sans',sans-serif;font-style:italic;font-weight:700;color:var(--y)}
+.t{display:block;font-weight:700}
+.mk{display:inline-block;font:400 11px/1.6 'Segoe UI',system-ui,sans-serif;letter-spacing:.04em;border:1px solid var(--frame);border-radius:6px;padding:1px 6px;margin-left:6px;color:var(--lead);vertical-align:2px}
+.mk.hip{color:var(--y);border-color:rgba(255,214,10,.4)}
+.mk.brak{border-style:dashed}
+.mk.demo{color:var(--ink);border-color:rgba(255,255,255,.35)}
+.h{border-bottom:1px dashed rgba(255,214,10,.6)}
+.call{border-left:3px solid var(--y);padding:6px 0 6px 20px;margin:0;font-family:'DM Sans',sans-serif;font-style:italic;font-weight:700;font-size:22px;line-height:1.35}
+footer{border-top:1px solid var(--hair);padding-top:28px;font-size:13px;color:var(--lead)}
+@media(max-width:700px){.wrap{padding:40px 24px}h1{font-size:34px}.big{font-size:88px}.row{grid-template-columns:1fr}.fl{grid-template-columns:40px 1fr}.fl .st{grid-column:2;justify-self:start}.lift .gap{padding-left:20px}}
+@media print{:root{--bg:#fff;--ink:#0A0A0A;--lead:#555;--hair:#ddd;--sec:#fff;--card:#fff;--frame:#ccc}.eb,.chead .n,.fl .no,.big,ol.pri li:before,.lift .gap,.mk.hip{color:#0A0A0A}.card{break-inside:avoid}}
+</style>
+</head>
+<body><div class="wrap">
+<div class="eb">Piętrowy Elevator Pitch · Audyt</div>
+<h1>Odbiorczyni wsiada pewnie, ale może wysiąść przy Dowodzie i przy Starcie, który prowadzi do innego produktu.</h1>
+<div class="meta">
+<div>Marka <b>Let Your Soul Glow · Twój ruch. Twoja gra.</b></div><div>Etap <b>Audyt szkicu v1</b></div><div>Data <b>20.12.2026</b></div>
+<div>Piętra <b>8/8</b></div><div>Do potwierdzenia <b>4</b></div>
+<div class="full">Odbiorca <b>Kobieta sprawnie funkcjonująca w pracy i domu, która odkłada własne zamierzenia na rzecz spraw innych, dostrzega koszt i chce zmiany.</b></div>
+</div>
+<section>
+<div class="eb">Wynik</div>
+<div class="score">
+<div class="big">2<small>/8</small></div>
+<div class="bands">
+<div><span>Mocne</span><b>2</b></div><div><span>Do dopracowania</span><b>6</b></div>
+<div><span>Słabe</span><b>0</b></div><div><span>Brak danych</span><b>0</b></div>
+<div><span>Brak piętra</span><b>0</b></div>
+</div>
+</div>
+<p class="lead">PEP nie jest jeszcze gotowy. Wszystkie piętra istnieją i trzymają jedną oś, ale Dowód jest węższy niż obietnica, a Proces i Start mieszają się z wyzwaniem.</p>
+</section>
+<section>
+<div class="eb">Oś komunikacji</div>
+<div class="row"><div>Oś</div><div>Sprawna kobieta automatycznie przejmuje cudze sprawy, więc jej własne plany przegrywają z każdym nowym obowiązkiem.</div></div>
+<div class="row"><div>Problem</div><div>Własny plan wypada z kalendarza za każdym razem, gdy pojawia się cudza potrzeba. Przyczyną jest dawna reguła („pułapka dawnego bezpieczeństwa”), a nie brak organizacji.</div></div>
+<div class="row"><div>Kierunek</div><div>Odzyskać wpływ na to, czemu daje się pierwszeństwo, i zacząć realizować jedną własną sprawę obok obowiązków.</div></div>
+</section>
+<section>
+<div class="eb">Winda</div>
+<div class="lift"><div class="fl"><span class="no">I</span><div>Połączenie<span class="q">Czym się zajmujesz?</span></div><span class="st dop">Do dopracowania</span></div><div class="fl"><span class="no">II</span><div>Wyzwanie widowni<span class="q">Okej, powiedz mi więcej.</span></div><span class="st mocne">Mocne</span></div><div class="fl"><span class="no">III</span><div>Rozwiązanie<span class="q">Jak rozwiązujesz ten problem?</span></div><span class="st dop">Do dopracowania</span></div><div class="gap">Tu odbiorczyni może wysiąść: obietnica dotyczy jej zmiany, a dowód pokazuje tylko zmianę autorki.</div><div class="fl"><span class="no">IV</span><div>Dowód<span class="q">Możesz to potwierdzić?</span></div><span class="st dop">Do dopracowania</span></div><div class="fl"><span class="no">V</span><div>Proces<span class="q">Jak do tego dochodzisz?</span></div><span class="st dop">Do dopracowania</span></div><div class="fl"><span class="no">VI</span><div>Wdrożenie<span class="q">Co konkretnie robicie?</span></div><span class="st dop">Do dopracowania</span></div><div class="fl"><span class="no">VII</span><div>Korzyści<span class="q">Co mi to da?</span></div><span class="st mocne">Mocne</span></div><div class="gap">Tu odbiorczyni może wysiąść: zamiast startu Procesu dostaje inny produkt, a po wyzwaniu widzi w Procesie te same nazwy kroków.</div><div class="fl"><span class="no">VIII</span><div>Start<span class="q">Jak zaczynamy?</span></div><span class="st dop">Do dopracowania</span></div></div>
+<p class="lead" style="font-size:13px">Czytaj od dołu: odbiorca wsiada na Piętrze I i jedzie do Startu.</p>
+</section>
+<section>
+<h2>Piętra</h2>
+<div class="card"><div class="chead"><span class="n">Piętro I · Połączenie</span><span>„Czym się zajmujesz?”</span><span class="st dop">Do dopracowania</span></div><div class="txt hook"><p>Dobra, zostaw, ja to zrobię.</p><p>A kiedy ostatnio zrobiłaś coś, co od dawna planowałaś dla siebie?</p></div><div class="row"><div>Diagnoza</div><div>Pierwsze zdanie jest bardzo mocne. Odbiorczyni słyszy w nim samą siebie i od razu wie, że chodzi o przejmowanie, a nie o zmęczenie. Drugie zdanie przesuwa oś. „Kiedy ostatnio zrobiłaś coś dla siebie?” to pytanie, którym otwiera się połowa komunikatów o dbaniu o siebie. Przenosi uwagę z automatu przejmowania na ogólną troskę o siebie. Przez to Połączenie traci niepodmienialność, którą dało mu pierwsze zdanie.</div></div><div class="row"><div>Propozycja</div><div>„Dobra, zostaw, ja to zrobię.” Mówisz to innym. A swoim planom mówisz: „jeszcze nie teraz”.<span class="mk demo">Przykład demonstracyjny — do weryfikacji</span></div></div></div><div class="card"><div class="chead"><span class="n">Piętro II · Wyzwanie widowni</span><span>„Okej, powiedz mi więcej.”</span><span class="st mocne">Mocne</span></div><div class="txt"><p>Od miesięcy chcesz zapisać się na kurs, wrócić do swojej pasji albo regularnie robić coś dla siebie. Ale gdy tylko pojawia się kolejna sprawa w domu, Twój plan znów wypada z kalendarza. Łatwiej zrobić samej, niż prosić, czekać i przypominać. Inni wiedzą, że mogą na Ciebie liczyć. A Ty kolejny rok odkładasz to, co naprawdę chcesz zrobić.</p><p>Możesz kupić jeszcze jeden planer i sprawniej organizować wszystkie obowiązki. Ale jeśli Twoje plany nadal jako pierwsze ustępują miejsca potrzebom innych, będziesz po prostu bardziej wydajna w odkładaniu siebie na później.</p></div><div class="row"><div>Diagnoza</div><div>Widać scenę, napięcie i koszt („kolejny rok odkładasz”). Kontrast z planerem jest celny: nazywa typową błędną próbę i jej skutek („bardziej wydajna w odkładaniu siebie na później”). Dwie drobne rzeczy. Odbiorca to kobieta „w pracy i w domu”, a scena dzieje się tylko w domu, więc jedno zdanie o pracy (nadgodziny, cudze zadania) poszerzy rozpoznanie. Na końcu brakuje też sygnału przyczyny: jednego zdania, które zapowie, że to nie brak organizacji, tylko reguła. Wtedy Piętro III nie musi jej wprowadzać od zera.</div></div></div><div class="card"><div class="chead"><span class="n">Piętro III · Rozwiązanie</span><span>„Jak rozwiązujesz ten problem?”</span><span class="st dop">Do dopracowania</span></div><div class="txt"><p>Zamiast sprawniej ogarniać wszystko, odzyskaj wpływ na to, czemu dajesz pierwszeństwo.</p><p>Nazywam to pułapką dawnego bezpieczeństwa: sposób działania, który kiedyś mógł pomagać utrzymać spokój albo akceptację, może dziś ograniczać Twoje wybory.</p><p>• Rozpoznanie ukrytej reguły pozwala oddzielić to, co rzeczywiście trzeba zrobić, od tego, co bierzesz na siebie z przyzwyczajenia.<br>• Uwzględnienie własnych planów w decyzjach daje Ci inne możliwości niż automatyczne „ja to zrobię”.<br>• Sprawdzenie nowych reakcji w życiu pokazuje, co jest wykonalne w Twojej sytuacji.</p><p>Nie każda trudność wynika z dawnej reguły. Uwzględniamy również rzeczywisty brak czasu i wsparcia.</p></div><div class="row"><div>Diagnoza</div><div>Kierunek jest dobry i stoi w kontrapunkcie do Piętra II: nie sprawniej ogarniać, tylko odzyskać wpływ na pierwszeństwo. Są jednak dwa problemy. Po pierwsze, trzy punkty (rozpoznanie, uwzględnienie, sprawdzenie) to w praktyce kroki drogi, więc Piętro III zaczyna dublować Piętro V. Punkty powinny tłumaczyć, dlaczego ten kierunek działa, a nie w jakiej kolejności się idzie. Po drugie, zdanie „Nie każda trudność wynika z dawnej reguły” jest uczciwe, ale osłabia tezę na końcu piętra. Lepiej wpisać warunek w samą tezę, niż rozmiękczać ją dopiskiem.</div></div><div class="row"><div>Propozycja</div><div>Nie chodzi o to, żebyś robiła mniej dla innych. Chodzi o to, żeby o tym, czyja sprawa idzie pierwsza, decydował Twój wybór, a nie dawna reguła.<span class="mk demo">Przykład demonstracyjny — do weryfikacji</span></div></div></div><div class="card"><div class="chead"><span class="n">Piętro IV · Dowód</span><span>„Możesz to potwierdzić?”</span><span class="st dop">Do dopracowania</span></div><div class="txt"><p>Kiedyś brałam nadgodziny, pomagałam kolegom kończyć ich obowiązki i wracałam do domu bez energii na własne plany. Bycie potrzebną i pomocną łączyłam z przejmowaniem coraz większej odpowiedzialności.</p><p>Podczas własnej pracy rozwojowej, między innymi sesji, przyjrzałam się tej regule. Obecnie nadal pracuję i pomagam innym, ale nie robię tego automatycznie kosztem siebie. Zaczęłam malować, częściej pływać, ukończyłam triatlon, pływam w morzu i rozwijam własny biznes.</p><p>Doba nadal ma 24 godziny. Sprawdzałam.</p><p>To moja osobista historia, nie wynik uczestniczki nowego programu. Twoim celem może być fortepian, taniec, garncarstwo albo zupełnie coś innego.</p></div><div class="row"><div>Diagnoza</div><div>Historia jest prawdziwa, konkretna i dotyczy dokładnie tej osi. Jest kontrast przed i po, i jest humor („Sprawdzałam.”). Zakres dowodu jest jednak węższy niż obietnica. Piętro III obiecuje zmianę u odbiorczyni, a Piętro IV pokazuje zmianę u autorki. Zdanie „To moja osobista historia, nie wynik uczestniczki” jest uczciwe, ale w tym miejscu działa jak hamulec. Zdanie o fortepianie i garncarstwie nie jest dowodem, tylko zapowiedzią Korzyści, więc lepiej przenieść je na Piętro VII. Dowodu od klientek nie dopisuję, bo go jeszcze nie ma.</div></div><div class="row"><div>Propozycja</div><div>Tak to zadziałało u mnie. Proces jest nowy, więc nie pokażę Ci jeszcze wyników uczestniczek. Dlatego pierwszy tydzień możesz sprawdzić, zanim zdecydujesz o reszcie.<span class="mk demo">Przykład demonstracyjny — do weryfikacji</span></div></div></div><div class="card"><div class="chead"><span class="n">Piętro V · Proces</span><span>„Jak do tego dochodzisz?”</span><span class="st dop">Do dopracowania</span></div><div class="txt"><p>Twój ruch. Twoja gra. – 6 tygodni świadomej zmiany.</p><p>1. Twoja pozycja – przyglądasz się temu, co dziś zajmuje Twoje życie i gdzie znikają własne plany.<br>2. Ukryte reguły – rozpoznajesz, według czego podejmujesz decyzje.<br>3. Pole możliwości – dostrzegasz inne reakcje, które uwzględniają również Ciebie.<br>4. Nowy ruch – wybierasz i sprawdzasz konkretną zmianę w codzienności.<br>5. Twoja gra – robisz miejsce na wybrane własne zamierzenie.</p></div><div class="row"><div>Diagnoza</div><div>Kolejność jest logiczna i pokazuje przemianę, a nie etapy projektu. Nazwy kroków to jednak prawie dokładnie nazwy dni wyzwania: Twoja pozycja, Ukryte reguły, Nowy ruch, Twoja gra. Strony Procesu mają inne nazwy: Twoje miejsce na planszy, Za kurtyną, Pomiędzy ruchami, Ruch, którego nie brałaś pod uwagę, Strategia królowej, Twoja plansza. Twoja gra. Jeśli Start prowadzi przez wyzwanie, odbiorczyni po wyzwaniu zobaczy w Procesie te same nazwy i zapyta, za co płaci £247. To najważniejszy zgrzyt w całym PEP.</div></div><div class="row"><div>Propozycja</div><div>1. Twoje miejsce na planszy: widzisz, gdzie dziś stoisz i w którym momencie znikają Twoje plany.<br>2. Za kurtyną: odkrywasz regułę, która decyduje za Ciebie.<br>3. Pomiędzy ruchami: przyglądasz się jej w codzienności, zanim cokolwiek zmienisz.<br>4. Ruch, którego nie brałaś pod uwagę: wybierasz i sprawdzasz inną reakcję.<br>5. Strategia królowej: układasz miejsce dla swojej sprawy obok ról, które pełnisz.<span class="mk demo">Przykład demonstracyjny — do weryfikacji</span></div></div></div><div class="card"><div class="chead"><span class="n">Piętro VI · Wdrożenie</span><span>„Co konkretnie robicie?”</span><span class="st dop">Do dopracowania</span></div><div class="tw"><table><tr><th>Krok</th><th>Opis</th><th>Rezultat cząstkowy</th></tr><tr><td>Twoja pozycja</td><td>Sprawdzasz, jakie sprawy przejmujesz i kiedy własne plany ustępują miejsca innym.</td><td>Wybrana konkretna sytuacja i jedno własne zamierzenie, do którego chcesz wrócić.</td></tr><tr><td>Ukryte reguły</td><td>Przyglądasz się temu, co kieruje Twoją reakcją i jakie znaczenie miało wcześniej.</td><td>Nazwana reguła i rozróżnienie rzeczywistego obowiązku od tego, co przejmujesz automatycznie.</td></tr><tr><td>Pole możliwości</td><td>Rozważasz inne reakcje, uwzględniając wsparcie, zobowiązania i rzeczywiste możliwości.</td><td>Realna alternatywa dla dotychczasowej reakcji.</td></tr><tr><td>Nowy ruch</td><td>Podczas sesji przygotowujesz konkretną próbę i następnie sprawdzasz ją w codzienności.</td><td>Obserwacja tego, co nastąpiło po świadomie wybranej reakcji.</td></tr><tr><td>Twoja gra</td><td>Przyglądasz się rolom, które przejmujesz, i planujesz miejsce dla wybranej własnej sprawy.</td><td>Pierwszy wykonalny krok oraz plan powrotu do niego, kiedy pojawią się kolejne obowiązki.</td></tr></table></div><div class="txt"><p>Cztery indywidualne sesje online w sześciu tygodniach, ustawienia systemowe, interaktywne materiały i karty do pracy własnej. W tygodniach trzecim i szóstym jest czas na pracę własną. Po pierwszym tygodniu podejmujesz decyzję, czy kontynuujesz.</p></div><div class="row"><div>Diagnoza</div><div>Układ krok, opis, rezultat jest dobry, a rezultaty cząstkowe są konkretne i różne od kroków. Dwie rzeczy do poprawy. Po pierwsze, kolumna opisu opisuje czynność („Sprawdzasz…”, „Przyglądasz się…”), a powinna odpowiadać na pytanie, dlaczego ten obszar ma znaczenie. Po drugie, kroki mają te same nazwy co Piętro V, więc Wdrożenie powtarza Proces zamiast pokazać obszary pracy. Akapit o formacie (sesje, tygodnie, decyzja po tygodniu I) jest potrzebny, ale decyzja po pierwszym tygodniu to element bezpieczeństwa, który lepiej pracuje na Piętrze VIII.</div></div><div class="row"><div>Propozycja</div><div>Opis dla pierwszego kroku: „Twoje plany nie znikają naraz. Wypadają w konkretnych momentach. Dopóki ich nie widzisz, każda zmiana jest zgadywaniem.”<span class="mk demo">Przykład demonstracyjny — do weryfikacji</span></div></div></div><div class="card"><div class="chead"><span class="n">Piętro VII · Korzyści</span><span>„Co mi to da?”</span><span class="st mocne">Mocne</span></div><div class="txt"><p>Celem jest, żeby wybrana przez Ciebie sprawa przestała być tylko pomysłem. Żebyś zaczęła ją realizować obok codziennych obowiązków.</p><p>Kiedy ktoś potrzebuje pomocy, możesz najpierw sprawdzić, czy masz na to przestrzeń, zamiast od razu odwoływać własny plan. Możesz troszczyć się o innych bez automatycznego rezygnowania z tego, co ważne dla Ciebie.</p><p>Nie musisz mieć samych doskonałych ruchów. Chodzi o to, żeby coraz częściej były to Twoje ruchy.</p></div><div class="row"><div>Diagnoza</div><div>Korzyść wynika z Piętra II i rozwiązuje to samo napięcie: pojawia się cudza potrzeba, a własny plan nie musi zniknąć. Jest konkret („najpierw sprawdzić, czy masz przestrzeń”) i dobra puenta w języku marki. Można ją wzmocnić jednym obrazem z życia, na przykład zapisanym kursem albo pierwszą lekcją, czyli zdaniem przeniesionym z Piętra IV (fortepian, taniec, garncarstwo).</div></div></div><div class="card"><div class="chead"><span class="n">Piętro VIII · Start</span><span>„Jak zaczynamy?”</span><span class="st dop">Do dopracowania</span></div><div class="txt"><p>Zacznij od pięciodniowego wyzwania „Twój ruch”.</p><p>1. Wejdź na stronę wyzwania i dołącz.<br>2. Po zakupie otrzymasz mail z dostępem do strony powitalnej.<br>3. Przez pięć dni przyglądasz się własnym decyzjom i sprawdzasz jeden inny ruch. Po wyzwaniu możesz zdecydować, czy chcesz pracować dalej indywidualnie.</p></div><div class="row"><div>Diagnoza</div><div>Start jest prosty, ale prowadzi do innego produktu. Odbiorczyni, która przeszła Piętra I–VII o Procesie, chce wiedzieć, jak zacząć Proces, a dostaje kolejny krok pośredni. Twój Proces ma już świetny bezpiecznik zmniejszający ryzyko: rezerwację terminów od razu, decyzję po sesji I i zwrot £172. To jest naturalny Start. Wyzwanie lepiej pasuje do Piętra IX (Doświadczenie): odbiorczyni sama sprawdza fragment rozwiązania, zanim podejmie decyzję. Tak zresztą sama to nazwałaś.</div></div><div class="row"><div>Propozycja</div><div>1. Dołączasz do Procesu.<br>2. Od razu wybierasz terminy czterech sesji.<br>3. Po pierwszej sesji decydujesz, czy grasz dalej. Jeśli nie, zwracam £172.<br><br>Piętro IX · Doświadczenie: Nie wiesz jeszcze? Sprawdź jeden ruch w pięciodniowym wyzwaniu za £6.99.<span class="mk demo">Przykład demonstracyjny — do weryfikacji</span></div></div></div>
+</section>
+<section>
+<div class="eb">Luki i elementy do dopracowania</div>
+<ol class="pri"><li><div><span class="t">Przepływ: Piętro III · Rozwiązanie → Piętro IV · Dowód</span><span class="lead">Obietnica dotyczy zmiany u odbiorczyni, a dowód pokazuje zmianę u autorki. Część odbiorczyń zatrzyma się na pytaniu: „a u innych też działa?”.</span></div></li><li><div><span class="t">Przepływ: Piętro VII · Korzyści → Piętro VIII · Start</span><span class="lead">Odbiorczyni gotowa na Proces dostaje inny produkt. Po wyzwaniu widzi w Procesie te same nazwy kroków i traci poczucie, że Proces daje coś więcej.</span></div></li><li><div><span class="t">Funkcje pięter: Piętro III · Rozwiązanie, Piętro V · Proces, Piętro VI · Wdrożenie</span><span class="lead">Wszystkie trzy opowiadają tę samą sekwencję tymi samymi słowami. Piętro III powinno mówić, dlaczego to działa, Piętro V w jakiej kolejności, a Piętro VI nad czym konkretnie pracujecie i dlaczego to ważne.</span></div></li><li><div><span class="t">Oś: Piętro I · Połączenie</span><span class="lead">Drugie zdanie przesuwa oś z automatu przejmowania na ogólne dbanie o siebie. W tej formie pasowałoby też do salonu spa albo aplikacji do medytacji.</span></div></li><li><div><span class="t">Spójność z ofertą: Piętro V · Proces</span><span class="lead">Nazwy kroków w PEP różnią się od nazw tygodni na stronach Procesu. Komunikacja i produkt mówią dwoma językami.</span></div></li></ol>
+</section>
+<section>
+<div class="eb">Co poprawić najpierw</div>
+<ol class="pri"><li><div><span class="t">Piętro V · Proces: nazwy kroków z tygodni Procesu, nie z dni wyzwania</span><span class="lead">Ta jedna zmiana porządkuje też Piętro VI i usuwa zgrzyt przy Starcie. Nazwy już istnieją na Twoich stronach.</span></div></li><li><div><span class="t">Piętro VIII · Start → Start Procesu z bezpiecznikiem po sesji I; wyzwanie jako Piętro IX · Doświadczenie</span><span class="lead">Odbiorczyni gotowa na Proces nie dostaje kroku pośredniego, a niezdecydowana ma swoje tańsze wejście.</span></div></li><li><div><span class="t">Piętro IV · Dowód: zebrać dowód od klientek i przestawić zdanie o granicy</span><span class="lead">Bez tego przejście do Procesu opiera się wyłącznie na zaufaniu do autorki.</span></div></li><li><div><span class="t">Piętro VI · Wdrożenie: kolumna opisu jako „dlaczego to ważne”</span><span class="lead">Wtedy Wdrożenie przestaje powtarzać Proces.</span></div></li><li><div><span class="t">Piętro III · Rozwiązanie: punkty jako logika, warunek w tezie</span><span class="lead">Rozdziela Piętro III od Piętra V i usuwa osłabiający dopisek.</span></div></li><li><div><span class="t">Piętro I · Połączenie: drugie zdanie na osi przejmowania</span><span class="lead">Drobna zmiana, ale wzmacnia niepodmienialność od pierwszego kontaktu.</span></div></li></ol>
+</section>
+<section>
+<div class="eb">Do potwierdzenia</div>
+<ol class="pri"><li><div><span class="t">Rezultaty klientek<span class="mk brak">Brak danych — do uzupełnienia</span></span><span class="lead">Czy masz już jakąkolwiek zmianę u klientki na tej samej osi, na przykład z wcześniejszych ustawień, warsztatów albo z wyzwania? Liczy się konkret przed i po, nawet jeden przypadek.</span></div></li><li><div><span class="t">Rola wyzwania<span class="mk hip">Hipoteza robocza — do potwierdzenia</span></span><span class="lead">Wyzwanie jako Piętro IX (Doświadczenie), a nie Piętro VIII (Start). Do Twojej decyzji.</span></div></li><li><div><span class="t">Stawka: upływające lata i odkładane plany<span class="mk hip">Hipoteza robocza — do potwierdzenia</span></span><span class="lead">Czy to stawka, która skłania do zakupu? Do sprawdzenia w rozmowach.</span></div></li><li><div><span class="t">Oś komunikacji<span class="mk hip">Hipoteza robocza — do potwierdzenia</span></span><span class="lead">Potwierdź, że odczytuję ją tak samo jak Ty (sekcja Oś komunikacji).</span></div></li></ol>
+</section>
+<section>
+<div class="eb">Następny krok</div>
+<p class="call">Zaczynamy od Piętra V · Proces: czy kroki mają nosić nazwy tygodni z Twoich stron Procesu (Twoje miejsce na planszy, Za kurtyną…), żeby wyraźnie odróżnić je od dni wyzwania?</p>
+</section>
+<footer>Piętrowy Elevator Pitch · Twój ruch. Twoja gra. · Audyt szkicu v1 · 20.12.2026</footer>
+</div></body></html>
