@@ -210,3 +210,15 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Kampania „Proces – część 2”: tygodnie II–VI co 7 dni.
 - Strony 1993 (Gramy dalej) i 1994 (Dziękuję za tę partię) opublikowane, noindex.
 - Do zrobienia: test na sobie (Joanna), ew. zdanie „kliknij w ciągu 2 dni” w mailu z decyzją; tagi quizu usunięte (do odtworzenia w razie potrzeby).
+
+## 2026-12-21 · Mentoring 5/8 (PEP) – uwagi Izzy'ego do PEP Joanny
+- Piętra 1–3: bardzo mocne („medal”). Od 4–5 komunikat skręca w metodę i formę (szachy, plansza, kurtyna, strategia królowej): „jesteś już w sprzedaży, a ja jeszcze nie w zakupie”. Sara zgubiła się na piętrze 5 („gdzie dziś stoisz…” za abstrakcyjne dla kogoś, kto widzi to pierwszy raz). Znika kobieta, zostaje metoda (to samo co u behawiorysty: pies zamiast właściciela).
+- Proces (5) prościej, w osi „pierwszeństwa”, 3 kroki: świadome zauważenie reguły → rozpuszczenie reguły → nadanie właściwego pierwszeństwa.
+- Wdrożenie (6): „reguła stojąca za ‘ja to zrobię’” brzmi jak praca.
+- Korzyści (7) = lustro piętra 2 (każda bolączka z 2 odbita na 7). „Możesz najpierw sprawdzić, czy masz przestrzeń” – dla „ratowniczki” dziś nie do wyobrażenia, może straszyć.
+- Słownictwo do sprawdzenia u kobiet: „schemat” zamiast „reguła”, „priorytet” zamiast „pierwszeństwo”.
+- Zadanie: wyznaczyć role (podkategorie) problemu, jak u mentorki kobiet w nierównych relacjach.
+- Dowód: pilotaż + własny przykład + samotest OK. Kadr z życia (np. kolega o 15:45 w piątek „nie wyrobiłem się”).
+- Zasady z PEP behawiorysty: najpierw uczucia człowieka (wstyd, strach o konsekwencje, brak kontroli); termin najpierw opisać, potem nazwać; bez marketingowego żargonu i nazw metod.
+- Test windy: rozmawiać z ludźmi, zapisywać piętro, na którym wysiadają, potem analizator PEP. Kolejne spotkanie 4.01 (Przynęta na Wieloryby, treści).
+- Joanna poprawia PEP sama; potem: analiza + przeniesienie na landing Procesu (1972).
