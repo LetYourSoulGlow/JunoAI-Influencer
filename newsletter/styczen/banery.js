@@ -1,8 +1,10 @@
 const {chromium}=require('playwright');const path=require('path');
 const D='file://'+__dirname+'/';
 const H=[
- ['styczen-1-2-zostaw','Newsletter · styczeń','Zostaw,<br><em>ja to zrobię.</em>','…powiedziała królowa. Po raz 4712.','foto-krolowa-pranie.jpg'],
- ['styczen-ministerstwo','Newsletter · styczeń','Ministerstwo<br><em>Cudzych Obowiązków</em>','Wydział Spraw Odłożonych. Okienko czynne do odwołania.','foto-ministerstwo.jpg'],
+ ['tydzien-1-zostaw','Newsletter · styczeń','Zostaw,<br><em>ja to zrobię.</em>','Powiedziane po raz 4712. W tym roku.','foto-krolowa-pranie.jpg'],
+ ['tydzien-2-teczka','Newsletter · styczeń','Teczka:<br><em>moje plany</em>','Status: na później. Termin: kiedyś.','foto-ministerstwo.jpg'],
+ ['tydzien-3-instrukcja','Newsletter · styczeń','Instrukcja<br><em>obsługi życia</em>','Do pralki dołączono. Do życia – nie.','foto-instrukcja.jpg'],
+ ['tydzien-4-warsztat','Zaproszenie na warsztat','Jedno krzesło<br><em>jest wolne.</em>','Herbata już nalana.','foto-herbata.jpg'],
 ];
 const css=`@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;700&display=swap');
 *{margin:0;box-sizing:border-box}body{width:600px;height:260px;background:#141110}

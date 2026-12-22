@@ -222,3 +222,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Zasady z PEP behawiorysty: najpierw uczucia człowieka (wstyd, strach o konsekwencje, brak kontroli); termin najpierw opisać, potem nazwać; bez marketingowego żargonu i nazw metod.
 - Test windy: rozmawiać z ludźmi, zapisywać piętro, na którym wysiadają, potem analizator PEP. Kolejne spotkanie 4.01 (Przynęta na Wieloryby, treści).
 - Joanna poprawia PEP sama; potem: analiza + przeniesienie na landing Procesu (1972).
+
+## 2026-12-22 · Newsletter styczeń + influencerka (decyzje)
+- Banery 1200×520 w newsletter/styczen (tydz. 1 „Zostaw, ja to zrobię”, 2 „Teczka: moje plany”, 3 „Instrukcja obsługi życia”, 4 warsztat „Jedno krzesło jest wolne”). Skrypt: banery.js.
+- Koncepcja influencerki-królowej i „Ministerstwa Cudzych Obowiązków” (humor Monty Pythona) – NIE pokazywać publicznie, dopóki postać nie jest gotowa. Oznaczać jako postać z AI; nie udaje klientki.
+- Zdjęcie Joanny (twarz w połowie zasłonięta figurą) – prawdziwe zdjęcie, nie AI.
