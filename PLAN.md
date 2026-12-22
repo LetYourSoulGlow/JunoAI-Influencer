@@ -227,3 +227,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Banery 1200×520 w newsletter/styczen (tydz. 1 „Zostaw, ja to zrobię”, 2 „Teczka: moje plany”, 3 „Instrukcja obsługi życia”, 4 warsztat „Jedno krzesło jest wolne”). Skrypt: banery.js.
 - Koncepcja influencerki-królowej i „Ministerstwa Cudzych Obowiązków” (humor Monty Pythona) – NIE pokazywać publicznie, dopóki postać nie jest gotowa. Oznaczać jako postać z AI; nie udaje klientki.
 - Zdjęcie Joanny (twarz w połowie zasłonięta figurą) – prawdziwe zdjęcie, nie AI.
+
+## 2026-12-22 · Landingi wg PEP v2.1 – opublikowane
+- 1972 /twoj-ruch-proces/: piętra II–VII z PEP, „Trzy kroki” z rezultatami, historia Joanny („Doba nadal ma 24 godziny. Sprawdzałam.”), sekcja „Piątek”, blok „Bez gwarancji. Z zasadami.”, link do wyzwania (?src=proces-landing). Źródło: proces/wp/proces-landing.txt.
+- 1853 /twoj-ruch-zapisy/: dopisane zdanie o planerze i „Doba nadal ma 24 godziny…”. Uwaga: wersja na stronie zawiera Meta Pixel (init + ViewContent + InitiateCheckout), którego nie ma w wyzwanie/wp/twoj-ruch-zapisy.txt – przy kolejnej edycji brać treść ze strony (pages-get, context=edit), nie z pliku.
+- Zasada komunikacji (Joanna, po odkryciu Wieloryba): piszemy językiem Kasi z Basildon (praca w restauracji/szpitalu, „nie mam czasu dla siebie”), nie żargonem ustawień („traumy rodowe”, „lojalności”, „schematy rodzinne”). Najpierw sytuacja z życia, potem ewentualnie nazwa metody.
