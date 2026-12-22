@@ -239,3 +239,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Regulaminy: 1934 – sekcja „Prawa autorskie” z nazwami produktów; 1942 – wersja ogólna. Obie z dopiskiem, że dokument uzupełnia regulamin.
 - Edycje: page-sections-list/insert/replace (bez przepisywania całych stron).
 - 2026-12-22, później: do sekcji „Prawa autorskie” w regulaminach 1934 i 1942 dodany akapit PL/EN o odpowiedzialności cywilnej (zaprzestanie naruszeń, usunięcie skutków, naprawienie szkody) i prawie Anglii i Walii (z zastrzeżeniem przepisów konsumenckich). Bez wskazywania konkretnego sądu/organu – świadomie.
+
+## Pomysł na później (22.12, koncepcja Joanny – NIE publicznie)
+- 5-sekundowe rolki z grafik serii królowej: delikatny ruch (pralka wiruje, para nad herbatą, wskazówki zegarów, kołysanie leżaka), tekst z grafiki. Pętla.
+- Później: influencerka-królowa (robocze imię „Krystyna”), oznaczona jako postać AI. Część rolek z nią (np. delikatny uśmiech), część z rekwizytami (pralka, szachy).
+- Termin: 4 wolne dni Joanny. Przed wydaniem kredytów Higgsfield najpierw plan scen (kredyty odnawiają się ok. 7.01).
