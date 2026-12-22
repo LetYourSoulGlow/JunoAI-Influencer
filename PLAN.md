@@ -238,3 +238,4 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Krótka nota PL/EN (prawne/nota-stopka.html, bez linii ©) dodana jako osobny blok wp:html na końcu stron: 1853, 1911–1916, 1929, 1972, 1973, 1987, 1933, 1936, 1941, 1951, 1960, 1961, 1937, 1993, 1994.
 - Regulaminy: 1934 – sekcja „Prawa autorskie” z nazwami produktów; 1942 – wersja ogólna. Obie z dopiskiem, że dokument uzupełnia regulamin.
 - Edycje: page-sections-list/insert/replace (bez przepisywania całych stron).
+- 2026-12-22, później: do sekcji „Prawa autorskie” w regulaminach 1934 i 1942 dodany akapit PL/EN o odpowiedzialności cywilnej (zaprzestanie naruszeń, usunięcie skutków, naprawienie szkody) i prawie Anglii i Walii (z zastrzeżeniem przepisów konsumenckich). Bez wskazywania konkretnego sądu/organu – świadomie.
