@@ -232,3 +232,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - 1972 /twoj-ruch-proces/: piętra II–VII z PEP, „Trzy kroki” z rezultatami, historia Joanny („Doba nadal ma 24 godziny. Sprawdzałam.”), sekcja „Piątek”, blok „Bez gwarancji. Z zasadami.”, link do wyzwania (?src=proces-landing). Źródło: proces/wp/proces-landing.txt.
 - 1853 /twoj-ruch-zapisy/: dopisane zdanie o planerze i „Doba nadal ma 24 godziny…”. Uwaga: wersja na stronie zawiera Meta Pixel (init + ViewContent + InitiateCheckout), którego nie ma w wyzwanie/wp/twoj-ruch-zapisy.txt – przy kolejnej edycji brać treść ze strony (pages-get, context=edit), nie z pliku.
 - Zasada komunikacji (Joanna, po odkryciu Wieloryba): piszemy językiem Kasi z Basildon (praca w restauracji/szpitalu, „nie mam czasu dla siebie”), nie żargonem ustawień („traumy rodowe”, „lojalności”, „schematy rodzinne”). Najpierw sytuacja z życia, potem ewentualnie nazwa metody.
+
+## 2026-12-22 · Prawa autorskie
+- Strona /prawa-autorskie/ (2007), PL + EN: tekst Joanny. Poprawki: proces „Twój ruch. Twoja gra.” (6 tygodni świadomej zmiany), „warsztatów i spotkań”, „funkcji udostępniania dostępnych na danej platformie”. Źródło: prawne/prawa-autorskie-wp.html.
+- Krótka nota PL/EN (prawne/nota-stopka.html, bez linii ©) dodana jako osobny blok wp:html na końcu stron: 1853, 1911–1916, 1929, 1972, 1973, 1987, 1933, 1936, 1941, 1951, 1960, 1961, 1937, 1993, 1994.
+- Regulaminy: 1934 – sekcja „Prawa autorskie” z nazwami produktów; 1942 – wersja ogólna. Obie z dopiskiem, że dokument uzupełnia regulamin.
+- Edycje: page-sections-list/insert/replace (bez przepisywania całych stron).
