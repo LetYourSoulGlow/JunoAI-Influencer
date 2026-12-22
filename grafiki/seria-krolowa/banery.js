@@ -5,6 +5,7 @@ const H=[
  ['fb-wniosek','Wniosek o wolne<br>popołudnie.','W trakcie rozpatrywania.','foto-wniosek.jpg','70%'],
  ['fb-lezak','Królestwo<br>przetrwało.','Sprawdzono empirycznie.','foto-lezak.jpg','45%'],
  ['fb-szafa','Nie wszystkie role','są w Twoim rozmiarze.','foto-szafa.jpg','50%'],
+ ['fb-pralka','Pralka wiruje.','Królowa <em>nie musi.</em>','foto-pralka.jpg','50%'],
  ['fb-walizka','Cudze oczekiwania.','Nadbagaż.','foto-walizka.jpg','75%'],
 ];
 const css=`@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;700&display=swap');
