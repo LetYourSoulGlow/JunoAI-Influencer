@@ -266,3 +266,4 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - PRZYPOMNIENIE 31.01.2027: koniec Early Bird → nowy link Stripe £125 i podmiana ceny na stronie.
 - Podgląd linku na FB/WhatsApp (og:image) – wymaga wtyczki SEO; tylko za zgodą Joanny.
 - Grafiki od Joanny: warsztat/grafiki/ (kwadrat „Twój ruch – warsztat” + baner FB Events z fotelem i herbatą).
+- 23.12: hero strony warsztatu = baner z fotelem (media 2042 warsztat-hero-fotel.webp, wycięty z banera FB bez tekstu). Kwadrat „Twój ruch” jest tylko do Stripe.
