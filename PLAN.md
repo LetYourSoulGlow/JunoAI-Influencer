@@ -256,4 +256,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - 3 opcje: reprezentantka £65, Twój temat £97 (Early Bird do 31.01, potem £125), depozyt £45. Usunięte: asystent AI, zniżka £10 z koleżanką (test bez nich; ew. później, jeśli sprzedaż słaba).
 - Grafika herbata/wolne krzesło: media 2036 (warsztat-herbata.jpg). Pixel + InitiateCheckout na przyciskach.
 - Zdjęcie Joanny tymczasowe (sukienka_roz.jpg) – podmienić, gdy będzie nowe.
-- DO ZROBIENIA: przycisk ♞ na dniu 5 (1916) ma jeszcze href="#warsztat" + „Strona zapisów już wkrótce.” → podmienić na /warsztat-strona/?src=dzien5.
+- Dzień 5 (1916): przycisk ♞ → /warsztat-strona/?src=dzien5 + zdanie „Przez pięć dni patrzyłaś na swoją planszę na kartce…”, nota Early Bird (2026-12-23T18:29:52, block_hash a6ddeffc7e30).
+- STRATEGIA: reklamy płatne tylko na wyzwanie (£6.99) od 29.12; warsztat sprzedawany przez dzień 5, newsletter, posty. Ok. 20.01 przegląd sprzedaży; ew. mała reklama warsztatu na ciepłą publiczność (kwota tylko za „TAK” Joanny). Zniżka z koleżanką w zapasie na luty.
