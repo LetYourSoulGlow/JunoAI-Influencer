@@ -258,3 +258,10 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Zdjęcie Joanny tymczasowe (sukienka_roz.jpg) – podmienić, gdy będzie nowe.
 - Dzień 5 (1916): przycisk ♞ → /warsztat-strona/?src=dzien5 + zdanie „Przez pięć dni patrzyłaś na swoją planszę na kartce…”, nota Early Bird (2026-12-23T18:29:52, block_hash a6ddeffc7e30).
 - STRATEGIA: reklamy płatne tylko na wyzwanie (£6.99) od 29.12; warsztat sprzedawany przez dzień 5, newsletter, posty. Ok. 20.01 przegląd sprzedaży; ew. mała reklama warsztatu na ciepłą publiczność (kwota tylko za „TAK” Joanny). Zniżka z koleżanką w zapasie na luty.
+
+## 2026-12-23 (wieczór) – poprawki strony warsztatu i strona „Dziękuję”
+- /warsztat-strona/ (1751): tytuł „Więcej własnego życia w swoim życiu – warsztat 28 lutego 2027”; dodany plan dnia, drugi przycisk pod tematami, 9 pytań FAQ, zdanie o kryzysie/opiece psychiatrycznej; usunięty powtórzony punkt „Pracujesz coraz więcej…”. Bez licznika miejsc (decyzja Joanny: zostaje „10 miejsc”).
+- /witaj-na-warsztacie/ (1753): nowy wygląd w stylu warsztatu (herbata, krem, złoto); notka depozyt/reprezentantka po ?o=dep / ?o=rep; usunięta zniżka £10 za koleżankę; Purchase w Pixelu wg opcji.
+- DO SPRAWDZENIA W STRIPE: każdy z 3 linków musi po zapłacie przekierować na: £97 → /witaj-na-warsztacie/?o=own, £65 → ?o=rep, £45 → ?o=dep.
+- PRZYPOMNIENIE 31.01.2027: koniec Early Bird → nowy link Stripe £125 i podmiana ceny na stronie.
+- Podgląd linku na FB/WhatsApp (og:image) – wymaga wtyczki SEO; tylko za zgodą Joanny.
