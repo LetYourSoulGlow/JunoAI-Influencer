@@ -34,4 +34,6 @@ await p.screenshot({path:path.join(__dirname,f+'.png')});}
 p=await b.newPage({viewport:{width:540,height:960},deviceScaleFactor:2});
 await p.setContent(`<style>${ov}</style><div class="v"><div class="g"></div><div class="t"><h1>Pralka wiruje.</h1><p>Królowa <em>nie musi.</em></p><div class="o">Wyzwanie „Twój ruch” <span>·</span> 5 dni <span>·</span> £6.99</div><div class="br">LET YOUR SOUL GLOW</div></div></div>`,{waitUntil:'networkidle'});await p.waitForTimeout(700);
 await p.screenshot({path:path.join(__dirname,'rolka-1-pralka-napis.png'),omitBackground:true});
+await p.setContent(`<style>${ov}</style><div class="v"><div class="g"></div><div class="t"><h1>Czas dla siebie.</h1><p>Przewidywany termin realizacji: <em>nieustalony.</em></p><div class="o">Wyzwanie „Twój ruch” <span>·</span> 5 dni <span>·</span> £6.99</div><div class="br">LET YOUR SOUL GLOW</div></div></div>`,{waitUntil:'networkidle'});await p.waitForTimeout(700);
+await p.screenshot({path:path.join(__dirname,'rolka-2-zegary-napis.png'),omitBackground:true});
 await b.close()})();
