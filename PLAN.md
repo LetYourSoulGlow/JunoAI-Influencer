@@ -267,3 +267,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Podgląd linku na FB/WhatsApp (og:image) – wymaga wtyczki SEO; tylko za zgodą Joanny.
 - Grafiki od Joanny: warsztat/grafiki/ (kwadrat „Twój ruch – warsztat” + baner FB Events z fotelem i herbatą).
 - 23.12: hero strony warsztatu = baner z fotelem (media 2042 warsztat-hero-fotel.webp, wycięty z banera FB bez tekstu). Kwadrat „Twój ruch” jest tylko do Stripe.
+
+## Zaproszenia na warsztat w wyzwaniu (opublikowane 23.12)
+- Strony 1929 (Dziękuję), 1913–1915 (dni 2–4): osobny blok HTML (index 1) z sekcją P.S. / zaproszeniem; skrypt przenosi ją przed stopkę #tr. Pliki: wyzwanie/wp/*-warsztat.txt.
+- Linki do /warsztat-strona/ ze znacznikami ?src=dziekuje / dzien2 / dzien3 / dzien4 – sprawdzić przy przeglądzie ~20.01.
+- 31.01: w dniu 4 zmienić linijkę „Early Bird £97 do 31 stycznia”.
