@@ -262,6 +262,7 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 ## 2026-12-23 (wieczór) – poprawki strony warsztatu i strona „Dziękuję”
 - /warsztat-strona/ (1751): tytuł „Więcej własnego życia w swoim życiu – warsztat 28 lutego 2027”; dodany plan dnia, drugi przycisk pod tematami, 9 pytań FAQ, zdanie o kryzysie/opiece psychiatrycznej; usunięty powtórzony punkt „Pracujesz coraz więcej…”. Bez licznika miejsc (decyzja Joanny: zostaje „10 miejsc”).
 - /witaj-na-warsztacie/ (1753): nowy wygląd w stylu warsztatu (herbata, krem, złoto); notka depozyt/reprezentantka po ?o=dep / ?o=rep; usunięta zniżka £10 za koleżankę; Purchase w Pixelu wg opcji.
-- DO SPRAWDZENIA W STRIPE: każdy z 3 linków musi po zapłacie przekierować na: £97 → /witaj-na-warsztacie/?o=own, £65 → ?o=rep, £45 → ?o=dep.
+- STRIPE SPRAWDZONE przez Joannę 23.12 (przekierowania OK): każdy z 3 linków musi po zapłacie przekierować na: £97 → /witaj-na-warsztacie/?o=own, £65 → ?o=rep, £45 → ?o=dep.
 - PRZYPOMNIENIE 31.01.2027: koniec Early Bird → nowy link Stripe £125 i podmiana ceny na stronie.
 - Podgląd linku na FB/WhatsApp (og:image) – wymaga wtyczki SEO; tylko za zgodą Joanny.
+- Grafiki od Joanny: warsztat/grafiki/ (kwadrat „Twój ruch – warsztat” + baner FB Events z fotelem i herbatą).
