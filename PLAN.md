@@ -272,3 +272,11 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Strony 1929 (Dziękuję), 1913–1915 (dni 2–4): osobny blok HTML (index 1) z sekcją P.S. / zaproszeniem; skrypt przenosi ją przed stopkę #tr. Pliki: wyzwanie/wp/*-warsztat.txt.
 - Linki do /warsztat-strona/ ze znacznikami ?src=dziekuje / dzien2 / dzien3 / dzien4 – sprawdzić przy przeglądzie ~20.01.
 - 31.01: w dniu 4 zmienić linijkę „Early Bird £97 do 31 stycznia”.
+
+## Nowa strona główna (opublikowana 23.12, strona 1045)
+- Źródło: strona-glowna/strona-glowna.txt (jeden blok wp:html, #lg). 10 sekcji wg planu Joanny; quiz usunięty (decyzja Joanny: nie sprawdził się).
+- Nowe media: 2048 home-joanna (kadr z download-5-3), 2049 home-krolowa-drzwi, 2050 home-krolowa-fotel-ksiazka (Higgsfield), 2051 home-krolowa-pranie.
+- Do zrobienia: formularz newslettera Systeme (osobny, niezaznaczony checkbox zgody) → wstawić w <div id="newsletter-formularz">; nowe portrety Joanny (hero zamiast różowej sukienki + sekcja „Mam na imię Joanna”).
+- Sprawdzić z Joanną datę Romford „To, co niewidzialne” (plakat: poniedziałek 19 stycznia = 2026; 19.01.2027 to wtorek). Na stronie bez dnia tygodnia.
+- 31.01: w kafelku wydarzenia zmienić „Early Bird £97 do 31 stycznia”.
+- Poprzednia wersja strony głównej: w rewizjach WP (modyfikacja 2026-11-20).
