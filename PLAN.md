@@ -244,3 +244,9 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - 5-sekundowe rolki z grafik serii królowej: delikatny ruch (pralka wiruje, para nad herbatą, wskazówki zegarów, kołysanie leżaka), tekst z grafiki. Pętla.
 - Później: influencerka-królowa (robocze imię „Krystyna”), oznaczona jako postać AI. Część rolek z nią (np. delikatny uśmiech), część z rekwizytami (pralka, szachy).
 - Termin: 4 wolne dni Joanny. Przed wydaniem kredytów Higgsfield najpierw plan scen (kredyty odnawiają się ok. 7.01).
+
+## 2026-12-23 · Trzy ścieżki i „Dlaczego właśnie szachy?” – opublikowane
+- Dzień 5 (1916): sekcja „Co dalej?” zastąpiona „♛ A teraz… Twój ruch.” – 3 równe karty na ciemnym tle z efektem latarki: ♙ zostaję (→ formularz #odk), ♞ warsztat 28.02.2027 Essex £97 (link pusty #warsztat + „Strona zapisów już wkrótce.” – PODMIENIĆ, gdy będzie strona warsztatu), ♛ Proces „Twój ruch. Twoja gra.” → /twoj-ruch-proces/?src=dzien5.
+- Zapisy (1853): #szachy = historia Joanny (bilet do Anglii, pionek → królowa), link do książki /cisza-ksiazka/#film; w „Cześć, jestem Joanna” usunięte zdanie o książce (dublowało się).
+- #film działa (test desktop + iPhone, także po kliknięciu linku). Jeśli u Joanny nie działało: podejrzenie – przeglądarka w aplikacji FB albo stara wersja z cache.
+- Źródła: wyzwanie/wp/sciezki/ (sekcje + build.py), pliki twoj-ruch-dzien-5.txt i twoj-ruch-zapisy.txt = dokładnie to, co jest na stronie (hash sprawdzony).
