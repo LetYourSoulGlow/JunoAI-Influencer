@@ -10,7 +10,7 @@ Status: przygotowane, NIE uruchomione. Uruchomienie tylko po „TAK” Joanny i 
 | 1 | statyczna-1-zostaw.png | 4:5 | feed FB/IG |
 | 2 | statyczna-2-role.png | 4:5 | feed FB/IG |
 | 3 | rolka-1-pralka.mp4 (8 s) | 9:16 | Reels / Stories |
-| 4 | rolka-2-zegary-A.mp4 albo -B.mp4 (5 s, Higgsfield, 70 kredytów za obie) | 9:16 | Reels / Stories |
+| 4 | rolka-2-zegary-B.mp4 (WYBRANA przez Joannę; A w zapasie) (5 s, Higgsfield, 70 kredytów za obie) | 9:16 | Reels / Stories |
 
 ## Tekst główny – wersja A („Zostaw, ja to zrobię”)
 „Dobra, zostaw, ja to zrobię.”
