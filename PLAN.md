@@ -250,3 +250,10 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Zapisy (1853): #szachy = historia Joanny (bilet do Anglii, pionek → królowa), link do książki /cisza-ksiazka/#film; w „Cześć, jestem Joanna” usunięte zdanie o książce (dublowało się).
 - #film działa (test desktop + iPhone, także po kliknięciu linku). Jeśli u Joanny nie działało: podejrzenie – przeglądarka w aplikacji FB albo stara wersja z cache.
 - Źródła: wyzwanie/wp/sciezki/ (sekcje + build.py), pliki twoj-ruch-dzien-5.txt i twoj-ruch-zapisy.txt = dokładnie to, co jest na stronie (hash sprawdzony).
+
+## 2026-12-23 – strona warsztatu „Więcej własnego życia w swoim życiu” (opublikowana)
+- Strona 1751 /warsztat-strona/ podmieniona (modified 2026-12-23T18:21:31, block_hash d4b19489847d = warsztat/wp/warsztat-plansza.txt). Stara wersja: warsztat/wp/kopia/ + rewizje WP.
+- 3 opcje: reprezentantka £65, Twój temat £97 (Early Bird do 31.01, potem £125), depozyt £45. Usunięte: asystent AI, zniżka £10 z koleżanką (test bez nich; ew. później, jeśli sprzedaż słaba).
+- Grafika herbata/wolne krzesło: media 2036 (warsztat-herbata.jpg). Pixel + InitiateCheckout na przyciskach.
+- Zdjęcie Joanny tymczasowe (sukienka_roz.jpg) – podmienić, gdy będzie nowe.
+- DO ZROBIENIA: przycisk ♞ na dniu 5 (1916) ma jeszcze href="#warsztat" + „Strona zapisów już wkrótce.” → podmienić na /warsztat-strona/?src=dzien5.
