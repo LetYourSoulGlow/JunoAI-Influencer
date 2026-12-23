@@ -277,6 +277,6 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Źródło: strona-glowna/strona-glowna.txt (jeden blok wp:html, #lg). 10 sekcji wg planu Joanny; quiz usunięty (decyzja Joanny: nie sprawdził się).
 - Nowe media: 2048 home-joanna (kadr z download-5-3), 2049 home-krolowa-drzwi, 2050 home-krolowa-fotel-ksiazka (Higgsfield), 2051 home-krolowa-pranie.
 - Do zrobienia: formularz newslettera Systeme (osobny, niezaznaczony checkbox zgody) → wstawić w <div id="newsletter-formularz">; nowe portrety Joanny (hero zamiast różowej sukienki + sekcja „Mam na imię Joanna”).
-- Sprawdzić z Joanną datę Romford „To, co niewidzialne” (plakat: poniedziałek 19 stycznia = 2026; 19.01.2027 to wtorek). Na stronie bez dnia tygodnia.
+- Romford „To, co niewidzialne”: wtorek 19.01.2027 (potwierdzone). Nowy plakat: media 2054 (romford-plakat-4x5-1.webp) na /spotkania-autorskie/; kafel bez napisów 2053 (romford-karta.webp) na stronie głównej.
 - 31.01: w kafelku wydarzenia zmienić „Early Bird £97 do 31 stycznia”.
 - Poprzednia wersja strony głównej: w rewizjach WP (modyfikacja 2026-11-20).
