@@ -280,3 +280,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Romford „To, co niewidzialne”: wtorek 19.01.2027 (potwierdzone). Nowy plakat: media 2054 (romford-plakat-4x5-1.webp) na /spotkania-autorskie/; kafel bez napisów 2053 (romford-karta.webp) na stronie głównej.
 - 31.01: w kafelku wydarzenia zmienić „Early Bird £97 do 31 stycznia”.
 - Poprzednia wersja strony głównej: w rewizjach WP (modyfikacja 2026-11-20).
+- 23.12: Andrzejki (28.11, minione) usunięte z „Najbliższych wydarzeń” na /spotkania-autorskie/; został sam Romford, kafel wyśrodkowany.
+- Spotkanie dla kobiet 30.01.2027: zajawka dopiero, gdy Joanna poda miejsce, godzinę i sposób zapisu.
