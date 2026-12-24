@@ -43,3 +43,13 @@ Królową poznajemy po jej ruchach, a nie po koronie. ♛
 
 ## Opis (krótki)
 Kilkanaście minut dziennie. Bez egzaminu z roszady.
+
+## Teksty Joanny (24.12) – seria Ziglar + Monty Python
+Autorka tekstów: Joanna. Grafiki 4:5 zrobiła sama (zmywarka, mapa i walizka, kasa fiskalna).
+1. Zmywarka – nagłówek: „Zmywarka działała. To nie w niej był problem.”
+2. Azetka i Londyn – nagłówek: „Kto właściwie wybrał tę trasę?”
+3. Paragon za dzisiejszą zaradność – nagłówek: „Ile kosztuje Cię Twoja zaradność?”
+4. Rolka pralka (pauza) – nagłówek: „Pralka wiruje. Królowa nie musi.”
+5. Rolka zegary – nagłówek: „Kto korzysta z czasu, który oszczędzasz?”
+   Wersja z dwoma napisami: rolka-2-zegary-B-dwa-napisy.mp4 (10 s). Napis 1 (0–5 s): „Czas dla siebie. Przewidywany termin realizacji: nieustalony.” Napis 2 (5–10 s): „Kalendarz wszystkich: dopięty. Twój: w poczekalni.”
+Przycisk we wszystkich: „Dowiedz się więcej”. Status: NIE uruchomione, czeka na „TAK” + kwotę.
