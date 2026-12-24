@@ -54,3 +54,10 @@ Autorka tekstów: Joanna. Grafiki 4:5 zrobiła sama (zmywarka, mapa i walizka, k
    Wersja z dwoma napisami: rolka-2-zegary-B-dwa-napisy.mp4 (10 s). Napis 1 (0–5 s): „Czas dla siebie. Przewidywany termin realizacji: nieustalony.” Napis 2 (5–10 s): „Kalendarz wszystkich: dopięty. Twój: w poczekalni.”
 Przycisk we wszystkich: „Dowiedz się więcej”. Status: NIE uruchomione, czeka na „TAK” + kwotę.
 6. Pełnoletnie plany (tekst Joanny) – nagłówki do testu: „Ile lat mają już Twoje plany?”, „Niektóre marzenia osiągnęły już pełnoletność.”, „Kiedy właściwie zaczyna się „kiedyś”?”, „A kiedy w Twoim kalendarzu przychodzi kolej na Ciebie?”, „Teczka „Moje plany”. Status — nadal w kolejce.” Opis: „5 dni, by przyjrzeć się temu, dlaczego Twoje sprawy tak często trafiają na później.” Grafika: do zrobienia.
+   Poprawka w tekście reklamy 5: „Dlatego powstało wyzwanie „Twój ruch”.” (było: „Dlatego powstało „Twój ruch”.”)
+7. Piąty kalendarz (tekst i grafika Joanny, na koniec roku / początek stycznia) – nagłówki: „Nowy rok. Nowy kalendarz. Te same plany.”, „Ile kalendarzy przetrwały już Twoje postanowienia?”, „W przepisywaniu postanowień osiągnęłam mistrzostwo.”, „A gdyby w tym roku zmienić coś więcej niż kalendarz?”, „Rok się zmienia. A reguły gry?” PS: „Zakup kolejnego kalendarza nie jest wymagany.” Rolka: pióro pisze (Higgsfield, 42 kr.).
+
+## Plan kolejności (propozycja Joanny)
+- Start (koniec roku, 1.–2. tydzień stycznia): 7 Piąty kalendarz + 6 Pełnoletnie plany + 1–2 inne.
+- Po 2–3 tygodniach (gdy reklamy zaczną się powtarzać): podmiana na zmywarkę, paragon, trasę, rolki pralka/zegary.
+Grafiki Joanny: reklamy/twoj-ruch-joanna/ (3-paragon.webp = z poprawionym „TWÓJ”).
