@@ -1,8 +1,8 @@
 const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:540,height:675},deviceScaleFactor:2});
-const img=fs.readFileSync('6-plany-tlo.png').toString('base64');
+const img=fs.readFileSync('6-plany-tlo.jpg').toString('base64');
 await p.setContent(`<style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@500;700&display=swap');
 *{margin:0;box-sizing:border-box}body{width:540px;height:675px}
-.c{position:relative;width:540px;height:675px;overflow:hidden;background:url(data:image/png;base64,${img}) center/cover}
+.c{position:relative;width:540px;height:675px;overflow:hidden;background:url(data:image/jpeg;base64,${img}) center/cover}
 .c:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d0605f2 0%,#0d0605c0 22%,#0d060500 38%,#0d060500 78%,#0d0605d0 92%,#0d0605f0 100%)}
 .top{position:absolute;top:26px;left:0;right:0;text-align:center;color:#f3e2bd}
 .k{font:700 12px Manrope;letter-spacing:.42em}
