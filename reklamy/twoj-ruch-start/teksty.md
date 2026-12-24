@@ -62,9 +62,11 @@ Przycisk we wszystkich: „Dowiedz się więcej”. Status: NIE uruchomione, cze
 - Po 2–3 tygodniach (gdy reklamy zaczną się powtarzać): podmiana na zmywarkę, paragon, trasę, rolki pralka/zegary.
 Grafiki Joanny: reklamy/twoj-ruch-joanna/ (3-paragon.webp = z poprawionym „TWÓJ”).
 
-## Kampania Meta – SZKIC (24.12, nieopublikowana)
+## Kampania Meta – OPUBLIKOWANA 24.12 (start 29.12, 7:00)
 - Konto 241505181, kampania 52565235621858 „Twój ruch – Nowy rok – Basildon 25 mil (start 29.12)”: Ruch (Traffic), CBO £7/dzień.
 - Zestaw 52565235630258: start 29.12.2026 7:00 (UK), kobiety, j. polski, wiek 25+ (sugestia 25–65, Advantage+ Audience), Basildon promień 25 mil, optymalizacja: wyświetlenia strony docelowej, placements Advantage+.
 - Reklamy: 52565235756258 (7 grafika, nagłówek „Nowy rok. Nowy kalendarz. Te same plany.”), 52565235756058 (7 rolka, „Ile kalendarzy przetrwały już Twoje postanowienia?”), 52565235821458 (6 grafika, „Ile lat mają już Twoje plany?”).
 - Link: https://letyoursoulglow.net/twoj-ruch-zapisy/?src=fb, przycisk „Dowiedz się więcej”.
-- Status: czeka na ostateczne „TAK, £7 dziennie” od Joanny przed publikacją.
+- Dodatkowo: 52565236167858 (6b krótka „babeczka”, tekst Joanny z 24.12: „Dzisiaj obchodzimy osiemnaste urodziny mojego planu zapisania się na kurs tańca…”).
+- Status: Joanna zatwierdziła „TAK, 7 funtów dziennie” (24.12). Opublikowano 24.12; reklamy w przeglądzie Meta (IN_PROCESS). Emisja od 29.12 7:00.
+- Przegląd wyników: ok. 5.01.
