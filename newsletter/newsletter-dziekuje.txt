@@ -1,0 +1,29 @@
+<!-- wp:html -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Manrope:wght@400;700&display=swap" rel="stylesheet"><style>#nd{--black:#141110;--gold:#bca06d;--gold2:#e2c48f;--cream:#f5efe5;--ink:#302620;--mut:#6b5d52;--burg:#632238;--serif:"Cormorant Garamond",Georgia,serif;--sans:Manrope,Arial,sans-serif;font-family:var(--sans);font-size:17px;line-height:1.75;color:var(--cream);background:var(--black);margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);text-align:left}
+#nd *{box-sizing:border-box}#nd h1,#nd h2,#nd h3,#nd p,#nd figure,#nd ol{margin:0;padding:0}#nd p+p{margin-top:1em}#nd a{text-decoration:none;background-image:none}#nd img{display:block;max-width:100%;height:auto;border-radius:0}
+#nd h1,#nd h2,#nd h3{font-family:var(--serif);font-weight:400;line-height:1.05;text-transform:none;letter-spacing:-.01em;color:#f6ead6}
+#nd .w{width:min(1100px,calc(100% - 80px));margin:auto}
+#nd .ey{font-size:.7rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+#nd .hero{padding:100px 0 90px;background:radial-gradient(circle at 78% 30%,#3a2219 0,#141110 62%)}
+#nd .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+#nd h1{font-size:clamp(3rem,6vw,5rem);margin-bottom:26px}#nd h1 em{color:var(--gold2)}
+#nd .ld{font-size:1.12rem;color:#e6d8c6;max-width:540px}
+#nd .steps{list-style:none;margin:34px 0 0;display:grid;gap:14px;counter-reset:s}
+#nd .steps li{position:relative;padding:16px 18px 16px 62px;border:1px solid #bca06d40;background:#1d1714;color:#d8ccbd;counter-increment:s}
+#nd .steps li:before{content:counter(s);position:absolute;left:18px;top:13px;font-family:var(--serif);font-size:1.9rem;line-height:1;color:var(--gold)}
+#nd .steps b{color:#f3e6d0}
+#nd figure img{width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid #bca06d80;padding:10px;background:#1b1512}
+#nd .next{background:var(--cream);color:var(--ink);padding:90px 0}
+#nd .next h2{font-size:clamp(2.2rem,4vw,3.2rem);color:var(--ink);margin-bottom:20px}#nd .next h2 em{color:var(--burg)}
+#nd .next p{color:var(--mut);max-width:640px}
+#nd .tiles{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+#nd .tile{display:flex;flex-direction:column;background:#faf7f1;border:1px solid #e2d6c4;transition:transform .3s,box-shadow .3s}#nd .tile:hover{transform:translateY(-4px);box-shadow:0 20px 50px #30262018}
+#nd .tile img{width:100%;aspect-ratio:16/9;object-fit:cover}#nd .tile .b{padding:24px 26px 26px}
+#nd .tile h3{font-size:1.9rem;color:var(--ink);margin-bottom:8px}#nd .tile h3 span{color:var(--gold)}#nd .tile p{font-size:.95rem}#nd .tile .go{display:inline-block;margin-top:14px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--burg)}
+#nd .sg{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--burg);margin-top:40px}
+@media(max-width:900px){#nd .w{width:calc(100% - 44px)}#nd .hero{padding:64px 0 70px}#nd .grid{grid-template-columns:1fr;gap:40px}#nd figure{max-width:340px}#nd .tiles{grid-template-columns:1fr}#nd .next{padding:64px 0}}</style><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n; n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0; t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init','1554720809034503');fbq('trackSingle','1554720809034503','PageView');fbq('trackSingle','1554720809034503','Lead',{content_name:'newsletter'});</script>
+<div id="nd">
+<section class="hero"><div class="w grid"><div><div class="ey">Jesteś na liście</div><h1>Dziękuję. <em>Do zobaczenia w Twojej skrzynce.</em></h1><p class="ld">Cieszę się, że chcesz dostawać moje listy. Zanim przyjdzie pierwszy, zrób jeszcze trzy małe rzeczy:</p><ol class="steps"><li><b>Sprawdź skrzynkę.</b> Jeśli w mailu jest prośba o potwierdzenie zapisu, kliknij przycisk. Bez tego listy do Ciebie nie dotrą.</li><li><b>Nie widzisz maila?</b> Zajrzyj do folderu Spam albo Oferty i przenieś go do głównej skrzynki.</li><li><b>Dodaj mój adres do kontaktów,</b> żeby kolejne listy trafiały tam, gdzie trzeba.</li></ol></div><figure><img src="https://letyoursoulglow.net/wp-content/uploads/2026/12/home-krolowa-fotel-ksiazka.webp" alt="Szachowa królowa w fotelu z książką, obok filiżanka herbaty" fetchpriority="high"></figure></div></section>
+<section class="next"><div class="w"><div class="ey" style="color:#9a7a45">Zanim przyjdzie pierwszy list</div><h2>Jeśli masz ochotę, <em>rozejrzyj się</em></h2><p>Nic nie musisz. Ale jeśli chcesz już teraz zobaczyć, jak wygląda Twoja plansza, możesz zacząć od pięciu krótkich dni.</p><div class="tiles"><a class="tile" href="https://letyoursoulglow.net/twoj-ruch-zapisy/?src=newsletter"><img loading="lazy" src="https://letyoursoulglow.net/wp-content/uploads/2026/12/twoj-ruch-hero-szachownica.webp" alt=""><div class="b"><h3><span>♟</span> Twój ruch</h3><p>Pięciodniowe wyzwanie, podczas którego poznasz swoją planszę i sprawdzisz, jakie inne ruchy są możliwe.</p><span class="go">Zobacz wyzwanie →</span></div></a><a class="tile" href="https://letyoursoulglow.net/?src=newsletter"><img loading="lazy" src="https://letyoursoulglow.net/wp-content/uploads/2026/12/home-krolowa-drzwi.webp" alt=""><div class="b"><h3>Strona główna</h3><p>Moja historia, książka, warsztaty i najbliższe spotkania.</p><span class="go">Wróć na stronę →</span></div></a></div><p class="sg">Joanna</p></div></section>
+</div>
+<!-- /wp:html -->

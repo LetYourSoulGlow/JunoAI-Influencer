@@ -291,3 +291,7 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - /sesja-1-1/ (1742): bez „terapeutka” i „9 lat” (niepotwierdzone), bez e-booka; zamiast quizu link do wyzwania (?src=sesja). Kopia: sesja/wp/sesja-1-1.html.
 - Linki do quizu usunięte z /ksiazki/ (też sekcja e-booków „Cień”) i /cisza-ksiazka/. Kopie: ksiazka/wp/.
 - Do zrobienia: /wyzwanie-dziekuje/ (1856, stara) wciąż poleca „Dwie godziny później”; menu – Joanna doda „Twój ruch” sama.
+- 24.12 (wieczór): „od 9 lat” wróciło – Joanna: ustawieniami zajmuje się 9 lat, szkolenie ukończyła ok. 2 lata temu, wcześniej intensywnie pracowała tą metodą jako klientka. Dodane na /sesja-1-1/ i w „Cześć, jestem Joanna” na Procesie.
+- Proces: sesja 60–90 minut (oferta + FAQ); nowe pytanie FAQ „Ile czasu tygodniowo zajmuje praca między sesjami?” (słowa Joanny: dużo dzieje się po procesie, gdy plansza się przeorganizuje).
+- /wyzwanie-dziekuje/ (1856) zostaje bez zmian – nigdzie nie jest podlinkowana. „5 kroków do swobody” w poczekalni na nowego Wieloryba.
+- Newsletter: strona „Dziękuję” 2070 /newsletter-dziekuje/ – SZKIC (czeka na „tak”). Pixel: Lead. Źródło: newsletter/newsletter-dziekuje.txt. Ustawić noindex ręcznie (Jetpack SEO) – API nie przyjęło. Formularz Systeme → #newsletter-formularz na stronie głównej, gdy Joanna przyśle kod.
