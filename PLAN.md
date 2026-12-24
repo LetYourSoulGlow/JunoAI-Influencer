@@ -282,3 +282,4 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Poprzednia wersja strony głównej: w rewizjach WP (modyfikacja 2026-11-20).
 - 23.12: Andrzejki (28.11, minione) usunięte z „Najbliższych wydarzeń” na /spotkania-autorskie/; został sam Romford, kafel wyśrodkowany.
 - Spotkanie dla kobiet 30.01.2027: zajawka dopiero, gdy Joanna poda miejsce, godzinę i sposób zapisu.
+- 24.12: /ksiazki/ – usunięty e-book „Dwie godziny później” (prośba Joanny). Audyt „oczami klientki”: audyt/oczami-klientki-2026-12-24.md. Nowa scena okładki „Cisza” – czeka na zgodę na plan.
