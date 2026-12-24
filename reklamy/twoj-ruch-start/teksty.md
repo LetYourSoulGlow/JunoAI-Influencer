@@ -53,3 +53,4 @@ Autorka tekstów: Joanna. Grafiki 4:5 zrobiła sama (zmywarka, mapa i walizka, k
 5. Rolka zegary – nagłówek: „Kto korzysta z czasu, który oszczędzasz?”
    Wersja z dwoma napisami: rolka-2-zegary-B-dwa-napisy.mp4 (10 s). Napis 1 (0–5 s): „Czas dla siebie. Przewidywany termin realizacji: nieustalony.” Napis 2 (5–10 s): „Kalendarz wszystkich: dopięty. Twój: w poczekalni.”
 Przycisk we wszystkich: „Dowiedz się więcej”. Status: NIE uruchomione, czeka na „TAK” + kwotę.
+6. Pełnoletnie plany (tekst Joanny) – nagłówki do testu: „Ile lat mają już Twoje plany?”, „Niektóre marzenia osiągnęły już pełnoletność.”, „Kiedy właściwie zaczyna się „kiedyś”?”, „A kiedy w Twoim kalendarzu przychodzi kolej na Ciebie?”, „Teczka „Moje plany”. Status — nadal w kolejce.” Opis: „5 dni, by przyjrzeć się temu, dlaczego Twoje sprawy tak często trafiają na później.” Grafika: do zrobienia.
