@@ -283,3 +283,11 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - 23.12: Andrzejki (28.11, minione) usunięte z „Najbliższych wydarzeń” na /spotkania-autorskie/; został sam Romford, kafel wyśrodkowany.
 - Spotkanie dla kobiet 30.01.2027: zajawka dopiero, gdy Joanna poda miejsce, godzinę i sposób zapisu.
 - 24.12: /ksiazki/ – usunięty e-book „Dwie godziny później” (prośba Joanny). Audyt „oczami klientki”: audyt/oczami-klientki-2026-12-24.md. Nowa scena okładki „Cisza” – czeka na zgodę na plan.
+
+## 24.12 – poprawki „oczami klientki” (opublikowane)
+- Nowa scena książki „Cisza” (prawdziwa okładka + królowa na szachownicy): media 2059 cisza-scena.webp; podmieniona na stronie głównej (bok + kafel), /ksiazki/, /cisza-ksiazka/ (hero). Pliki: ksiazka/.
+- /twoj-ruch-zapisy/ (1853): sekcja „Po pięciu dniach będziesz mieć” + plansza na telefonie (media 2060), nowa kolejność sekcji; zdanie „Masz ochotę stworzyć własny program?” przeniesione na /prawa-autorskie/ (2007, PL i EN).
+- Proces (1972): „pierwsza edycja”, nowe, autorskie podejście; bardziej konkretne rezultaty. DO USTALENIA z Joanną: długość sesji i ile czasu tygodniowo.
+- /sesja-1-1/ (1742): bez „terapeutka” i „9 lat” (niepotwierdzone), bez e-booka; zamiast quizu link do wyzwania (?src=sesja). Kopia: sesja/wp/sesja-1-1.html.
+- Linki do quizu usunięte z /ksiazki/ (też sekcja e-booków „Cień”) i /cisza-ksiazka/. Kopie: ksiazka/wp/.
+- Do zrobienia: /wyzwanie-dziekuje/ (1856, stara) wciąż poleca „Dwie godziny później”; menu – Joanna doda „Twój ruch” sama.
