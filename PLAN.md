@@ -298,6 +298,7 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - 24.12: formularz newslettera Systeme (form-script-tag-26631549, imię + e-mail) wstawiony na stronę główną w #newsletter-formularz + notka z linkiem do polityki prywatności. Sprawdzone na żywo 1280/390.
 - Pomysły Joanny (do zaplanowania): nowa grafika sesji 1:1 (jej prawdziwe zdjęcie + figura szachowa; potrzebny oryginał zdjęcia w skórzanej kurtce), spotkanie 30.01 (temat?), roll-up z Vistaprint (ponadczasowy), pionki szachowe zamiast wizytówek.
 - 24.12: strona /newsletter-dziekuje/ (2070) OPUBLIKOWANA.
-- Nowa grafika sesji 1:1 (sesja/grafika/, prawdziwe zdjęcie Joanny, SVG królowej, „Przyjrzyjmy się tej jednej sytuacji”, 60 min · £55) – czeka na „tak” do podmiany na /sesja-1-1/ i kafelku strony głównej. Stara grafika zostaje w mediach.
-- Zapisy wyzwania: sekcja „Zajrzyj przez szybę” – 3 zrzuty (dzień II reguła, III paragon, IV pięć ruchów; media 2074–2076) – lokalnie w twoj-ruch-zapisy.txt, NIE opublikowane, czeka na „tak”.
+- Nowa grafika sesji 1:1 (sesja/grafika/, prawdziwe zdjęcie Joanny, SVG królowej, „Przyjrzyjmy się tej jednej sytuacji”, 60 min · £55) – OPUBLIKOWANA 24.12 na /sesja-1-1/ (hero) i w kafelku strony głównej (media 2077). Stara grafika zostaje w mediach.
+- Zapisy wyzwania: sekcja „Zajrzyj przez szybę” – 3 zrzuty (dzień II reguła, III paragon, IV pięć ruchów; media 2074–2076) – OPUBLIKOWANE 24.12.
 - Joanna czyta Ziga Ziglara „Do zobaczenia na szczycie” – inspiracja stylem: krótka historia → jedno zdanie morału → pytanie do czytelniczki (do newslettera).
+- Ramka formularza Systeme nieedytowalna – na stronie głównej przycięta CSS (clip-path:inset(3px) na iframe).
