@@ -295,3 +295,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Proces: sesja 60–90 minut (oferta + FAQ); nowe pytanie FAQ „Ile czasu tygodniowo zajmuje praca między sesjami?” (słowa Joanny: dużo dzieje się po procesie, gdy plansza się przeorganizuje).
 - /wyzwanie-dziekuje/ (1856) zostaje bez zmian – nigdzie nie jest podlinkowana. „5 kroków do swobody” w poczekalni na nowego Wieloryba.
 - Newsletter: strona „Dziękuję” 2070 /newsletter-dziekuje/ – SZKIC (czeka na „tak”). Pixel: Lead. Źródło: newsletter/newsletter-dziekuje.txt. Ustawić noindex ręcznie (Jetpack SEO) – API nie przyjęło. Formularz Systeme → #newsletter-formularz na stronie głównej, gdy Joanna przyśle kod.
+- 24.12: formularz newslettera Systeme (form-script-tag-26631549, imię + e-mail) wstawiony na stronę główną w #newsletter-formularz + notka z linkiem do polityki prywatności. Sprawdzone na żywo 1280/390.
+- Pomysły Joanny (do zaplanowania): nowa grafika sesji 1:1 (jej prawdziwe zdjęcie + figura szachowa; potrzebny oryginał zdjęcia w skórzanej kurtce), spotkanie 30.01 (temat?), roll-up z Vistaprint (ponadczasowy), pionki szachowe zamiast wizytówek.
