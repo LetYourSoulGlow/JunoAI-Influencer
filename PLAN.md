@@ -317,3 +317,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Do decyzji: przycisk na /spotkania/ prowadzący do biletu.
 - 25.12: /spotkania/ ma przycisk „Odbierz darmowy bilet” (góra, dół, FAQ). /warsztaty/ (id 1047) w nowym stylu, opublikowane: bez quizu, zdjęcie spod choinki, plakaty Sesja 1:1 + Twój ruch (media 2100) + spotkanie 30.01 (media 2099), Early Bird £97 do 31.01. Kopia starej wersji: warsztaty/warsztaty-kopia-przed-zmiana.html.
 - PO 31.01: na /warsztaty/ zmienić £97 Early Bird na £125.
+
+## 25.12 – Video Studio (program do rolek) działa w chmurze
+- Zip od Joanny (Video-Studio 1.1) rozpakowany w /home/user/vs/Video-Studio (poza repo, 70 MB). Test /start przeszedł: transkrypcja, maska (cpu), render, porównanie z wzorcem = TAK SAMO.
+- Chrome: silnik/chrome-chmura.sh (chromium z --no-sandbox). Render ok. 25 s pracy na 1 s rolki (60 s rolka ≈ 25 min).
+- Kontener jest tymczasowy: w nowej sesji trzeba znów rozpakować zip i zainstalować (ok. 5 min). Joanna wgrywa nagrania z telefonu przez aplikację Claude.
