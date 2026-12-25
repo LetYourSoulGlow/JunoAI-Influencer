@@ -322,3 +322,8 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Zip od Joanny (Video-Studio 1.1) rozpakowany w /home/user/vs/Video-Studio (poza repo, 70 MB). Test /start przeszedł: transkrypcja, maska (cpu), render, porównanie z wzorcem = TAK SAMO.
 - Chrome: silnik/chrome-chmura.sh (chromium z --no-sandbox). Render ok. 25 s pracy na 1 s rolki (60 s rolka ≈ 25 min).
 - Kontener jest tymczasowy: w nowej sesji trzeba znów rozpakować zip i zainstalować (ok. 5 min). Joanna wgrywa nagrania z telefonu przez aplikację Claude.
+
+## 25.12 – Karuzela i rolka „Ukryte zasady”
+- Karuzela 8 slajdów: grafiki/karuzela-ukryte-zasady/gotowe/. Joanna zaakceptowała tekst (łagodna wersja o domu).
+- Rolka 36 s: 4 klipy Higgsfield (szachy, Londyn, motyl, drzwi; ok. 140 kr.), twarze bez AI. rolki/ukryte-zasady-rolka.mp4.
+- Media WP: 2103 ukryte-zasady-strona.mp4, 2104 okładka. Strona główna: blok „Moja historia w kilku kadrach” pod sekcją #historia – CZEKA na „tak” (kopia przed: strona-glowna-przed-rolka.txt).

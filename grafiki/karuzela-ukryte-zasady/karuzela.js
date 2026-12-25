@@ -4,6 +4,8 @@ const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
 const D = __dirname;
+const OV = process.env.OVERLAY === '1'; // nakładki do rolki: przezroczysta góra na wideo
+const VID = { '02': 1, '04': 1, '05': 1, '07': 1 };
 const img = n => 'file://' + path.join(D, 'src', `foto-${n}.jpg`);
 
 const H = { '01': 700, '02': 620, '04': 620, '05': 560, '07': 560, '08': 500 };
@@ -34,6 +36,7 @@ const S = [
 
 const css = `
 *{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent}
 body{width:1080px;height:1350px;font-family:Lato,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .s{position:relative;width:1080px;height:1350px;overflow:hidden;background:#170f0d;color:#f2e8dc}
 .s.j{background:#f6ead8;color:#3a2a22}
@@ -62,12 +65,13 @@ const key = `<svg class="ik" viewBox="0 0 100 100" fill="none" stroke="#b08a4e" 
   const b = await chromium.launch();
   const pg = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
   fs.mkdirSync(path.join(D, 'gotowe'), { recursive: true });
+  fs.mkdirSync(path.join(D, 'rolka/nakladki'), { recursive: true });
   for (let i = 0; i < S.length; i++) {
     const s = S[i], nr = String(i + 1).padStart(2, '0');
     const html = `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Lato:wght@400;700&display=block" rel="stylesheet">
-<style>${css}</style></head><body><div class="s ${s.jasny ? 'j' : ''}">
-${s.foto ? `<div class="f" style="height:${H[s.foto]}px;background-image:url('${img(s.foto)}')"></div>` : ''}
+<style>${css}</style></head><body><div class="s ${s.jasny ? 'j' : ''}" style="${OV && VID[s.foto] ? 'background:transparent' : ''}">
+${s.foto && OV && VID[s.foto] ? `<div class="f" style="height:608px"></div><div style="position:absolute;left:0;right:0;top:607px;bottom:0;background:#170f0d"></div>` : s.foto ? `<div class="f" style="height:${H[s.foto]}px;background-image:url('${img(s.foto)}')"></div>` : ''}
 ${s.ikona ? key : ''}
 <div class="t"><div class="eb">${s.eb}</div><h1>${s.h}<em>${s.em}</em></h1><div class="p">${s.p.map(x => `<p>${x}</p>`).join('')}</div></div>
 <div class="ft"><span>Let Your Soul Glow</span><b>${nr} / ${String(S.length).padStart(2, '0')}</b></div>
@@ -76,7 +80,7 @@ ${s.ikona ? key : ''}
     fs.writeFileSync(f, html);
     await pg.goto('file://' + f, { waitUntil: 'load' });
     await pg.evaluate(() => document.fonts.ready);
-    await pg.screenshot({ path: path.join(D, 'gotowe', `${nr}.png`) });
+    await pg.screenshot({ path: path.join(D, OV ? 'rolka/nakladki' : 'gotowe', `${nr}.png`), omitBackground: OV });
   }
   fs.unlinkSync(path.join(D, 'gotowe', '_tmp.html'));
   await b.close();
