@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Let Your Soul Glow//Spotkania//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spotkanie-2027-01-30@letyoursoulglow.net
+DTSTAMP:20261225T150000Z
+DTSTART:20270130T180000Z
+DTEND:20270130T210000Z
+SUMMARY:Kawa i rozmowa – spotkanie dla Polek
+LOCATION:Orleto Lounge\, Basildon (obok kina Vue)
+DESCRIPTION:Spotkanie dla Polek w Essex. Wstęp wolny\, płacisz tylko za swoją kawę. Szczegóły: https://letyoursoulglow.net/spotkanie-30-stycznia/
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Dziś spotkanie przy kawie o 18:00
+END:VALARM
+END:VEVENT
+END:VCALENDAR

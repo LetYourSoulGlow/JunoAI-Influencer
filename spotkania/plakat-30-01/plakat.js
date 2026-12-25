@@ -3,7 +3,7 @@ function html(w,h,story){
 let dots='';let seed=7;const rnd=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
 for(let i=0;i<(story?70:55);i++){const s=(2+rnd()*6).toFixed(1),o=(.25+rnd()*.75).toFixed(2);dots+=`<i style="left:${(rnd()*100).toFixed(1)}%;top:${(rnd()*100).toFixed(1)}%;width:${s}px;height:${s}px;opacity:${o}"></i>`}
 return `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;700&display=swap" rel="stylesheet"><style>
-*{box-sizing:border-box;margin:0;padding:0}body{width:${w}px;height:${h}px;overflow:hidden;background:#141110;font-family:Manrope,sans-serif;color:#f3e6d0}
+*{box-sizing:border-box;margin:0;padding:0}body{font-variant-numeric:lining-nums;font-feature-settings:"lnum";width:${w}px;height:${h}px;overflow:hidden;background:#141110;font-family:Manrope,sans-serif;color:#f3e6d0}
 .bg{position:absolute;inset:-60px;background:url(https://letyoursoulglow.net/wp-content/uploads/2026/11/andrzejki-02.jpg) center 45%/cover;filter:blur(34px) saturate(1.25);opacity:.5}
 .veil{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 45%,#14111066,#141110e8 75%),linear-gradient(0deg,#141110 0%,transparent 35%)}
 .l i{position:absolute;border-radius:50%;background:#ffd99a;box-shadow:0 0 10px 3px #ffcf7aa6,0 0 26px 8px #ffcf7a33}
