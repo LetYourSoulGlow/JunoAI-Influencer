@@ -315,3 +315,5 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 - Podziękowanie: https://letyoursoulglow.net/spotkanie-30-stycznia-dziekuje/ (id 2096, noindex), odliczanie, kalendarz Google/Outlook/Apple (.ics z przeglądarki), WhatsApp, grupa FB. Piksel: Lead + SpotkanieTicket.
 - Bilet: media 2094 (bilet-spotkanie-30-01.jpg). Pliki: spotkania/spotkanie-30-01/.
 - Do decyzji: przycisk na /spotkania/ prowadzący do biletu.
+- 25.12: /spotkania/ ma przycisk „Odbierz darmowy bilet” (góra, dół, FAQ). /warsztaty/ (id 1047) w nowym stylu, opublikowane: bez quizu, zdjęcie spod choinki, plakaty Sesja 1:1 + Twój ruch (media 2100) + spotkanie 30.01 (media 2099), Early Bird £97 do 31.01. Kopia starej wersji: warsztaty/warsztaty-kopia-przed-zmiana.html.
+- PO 31.01: na /warsztaty/ zmienić £97 Early Bird na £125.
