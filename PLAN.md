@@ -332,4 +332,4 @@ Rozwinięcie Joanny (9.12): na planszy są ukryte reguły, których nikt nam nie
 
 ## 26.12 – Mapy drogi i manifest jako książka (OPUBLIKOWANE)
 - Mapy „Jesteś tutaj” (media 2137–2149) jako zwijany blok #mapa-drogi pod nagłówkiem: 1911–1916 (wyzwanie-0..5), 1973 + 1933/1936/1941/1951/1960/1961 (proces-0..6). Generator: mapy/buduj.py.
-- /o-mnie/ (1046): osobny blok z o-mnie/ksiazka/blok-ksiazka.txt zamienia manifest w przewijaną książkę (3D, szelest kartki z Web Audio, przycisk dźwięku, swipe).
+- /o-mnie/ (1046): osobny blok z o-mnie/ksiazka/blok-ksiazka.txt zamienia manifest w przewijaną książkę (3D, swipe, bez dźwięku – Joanna zdecydowała 26.12; karta max wysokość ekranu).
