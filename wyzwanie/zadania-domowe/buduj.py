@@ -34,6 +34,8 @@ for d in range(1,6):
      '<p>Dzisiejsze zadanie domowe czeka na Ciebie w naszej prywatnej grupie. Wykonaj je i podziel się swoimi przemyśleniami.</p>'
      '<p>Bo jeśli tylko w głowie zobaczymy swoją planszę i rozwiążemy zadania w myślach, nic się w naszym życiu nie zmieni. Wszystko zostanie w głowie. Chodzi o to, żeby coś wydarzyło się naprawdę: żeby te kroki zrobić w zwykłym, codziennym dniu.</p>'
      '<p>Nawet jeśli wydają się śmieszne i banalne. Zmiana przychodzi tylko przez działanie. Jeśli zostaniemy w głowie, nasz świat też zostanie tylko w głowie.</p>'
+     '<p>Wrzuć do grupy zdjęcie albo kilka słów. Nie musi być ładnie ani mądrze. Liczy się to, że zrobiłaś, a nie to, jak to wygląda.</p>'
+     '<p>A potem zajrzyj do innych i zostaw komentarz pod wpisem przynajmniej jednej uczestniczki. Wystarczy „u mnie też tak jest” albo uśmiech. Czasem jedno zdanie od kogoś, kto rozumie, znaczy więcej niż cały poradnik.</p>'
      +('<p class="wink">Spokojnie. Nikt nie będzie sprawdzał zeszytów czerwonym długopisem.</p>' if d in (1,3,5) else '<p class="wink">Ja też odrabiam. W końcu ktoś musi dawać dobry przykład.</p>')
      +BTN+NOTE)
     open(f"{OUT}/dzien-{d}.txt","w").write(wrap(inner,"#tr section.closing","after"))
